@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-11-27T18:11:40Z`  
+Generated: `2026-11-28T13:11:17Z`  
 Collection: `UNIV-BOURGOGNE`  
-Run window: `2026-11-27T18:11:39Z` → `2026-11-27T18:11:40Z`
+Run window: `2026-11-28T13:11:16Z` → `2026-11-28T13:11:17Z`
 
 ## Goal
 
@@ -119,6 +119,7 @@ repository root `README.md`.
 - **DOI prefix 10.35381**: 1
 - **DOI prefix 10.3897**: 1
 - **DOI prefix 10.4324**: 1
+- **DOI prefix 10.46298**: 1
 - **DOI prefix 10.5194**: 1
 - **DOI prefix 10.52497**: 1
 - **DOI prefix 10.57088**: 1
@@ -131,7 +132,6 @@ repository root `README.md`.
 - **Portail Data INRAE**: 1
 - **Recherche Data Gouv → HAL notice**: 1
 - **Science Data Bank**: 1
-- **Unknown (DOI not in DataCite)**: 1
 - **data.InDoRES**: 1
 
 ### By landing host
