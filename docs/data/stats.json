@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:56:59Z",
+  "generated_at": "2026-11-30T15:38:54Z",
   "collection": "UNIV-COTEDAZUR",
   "collection_url": "https://hal.science/UNIV-COTEDAZUR",
   "harvest": {
@@ -364,7 +364,7 @@
           "UJM",
           "UJM EPE"
         ],
-        "modifiedDate_tdate": "2026-11-29T03:22:07Z",
+        "modifiedDate_tdate": "2026-11-30T15:42:08Z",
         "producedDateY_i": 2025,
         "repositories": [
           "NAKALA"
@@ -4820,7 +4820,7 @@
               "title_s": "The XXL Survey LV. Pressure profile and $Y_{\\rm SZ}$-$M$ scaling relation in three low-mass galaxy clusters at $z\\sim1$ observed with NIKA2",
               "uri_s": "https://hal.science/hal-04258700v1",
               "producedDateY_i": 2024,
-              "producedDateM_i": 10
+              "producedDateM_i": 11
             }
           ]
         }
