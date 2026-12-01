@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:25:19Z",
+  "generated_at": "2026-12-01T22:46:45Z",
   "collection": "UNIV-COTEDAZUR",
   "hal_api": "https://api.archives-ouvertes.fr/search/UNIV-COTEDAZUR/",
   "hal_query": "(relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)",
@@ -9,11 +9,11 @@
     "seeAlso_s"
   ],
   "expected_dataset_field": "relatedData_s",
-  "since": "2026-11-28T21:25:18Z",
-  "watermark_modified": "2026-11-30T19:48:02Z",
+  "since": "2026-11-29T22:46:44Z",
+  "watermark_modified": "2026-12-01T03:26:15Z",
   "datacite_api": "https://api.datacite.org/dois/{doi}",
-  "started_at": "2026-11-30T21:25:18Z",
-  "finished_at": "2026-11-30T21:25:19Z",
+  "started_at": "2026-12-01T22:46:44Z",
+  "finished_at": "2026-12-01T22:46:45Z",
   "artifacts": {
     "publications_jsonl": "data/census/publications_related_data.jsonl",
     "doi_resolutions_jsonl": "data/census/doi_resolutions.jsonl",
