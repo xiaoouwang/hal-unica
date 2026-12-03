@@ -6,6 +6,37 @@
   },
   "publications": [
     {
+      "halId_s": "hal-04906415",
+      "uri_s": "https://agroparistech.hal.science/hal-04906415v1",
+      "title_s": "Do semi-natural habitats enhance overwintering of generalist predators in arable cropping systems? A meta-analysis",
+      "docType_s": "ART",
+      "doiId_s": "10.1016/j.biocontrol.2025.105700",
+      "laboratories": [
+        "INRAE",
+        "Institut Agro",
+        "UBE",
+        "Agronomie"
+      ],
+      "modifiedDate_tdate": "2026-12-02T11:24:34Z",
+      "producedDateY_i": 2025,
+      "repositories": [
+        "Recherche Data Gouv"
+      ],
+      "datasets": [
+        {
+          "doi": "10.57745/5BU8MG",
+          "repository": "Recherche Data Gouv",
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/5BU8MG",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "Dataset and R script from \"Do semi-natural habitats enhance overwintering of generalist predators in arable cropping systems? A meta-analysis\"",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
       "halId_s": "hal-04267953",
       "uri_s": "https://hal.inrae.fr/hal-04267953v1",
       "title_s": "SNP discovery by exome capture and resequencing in a pea genetic resource collection",
@@ -2677,37 +2708,6 @@
           "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/3VMB3Y",
           "landing_host": "entrepot.recherche.data.gouv.fr",
           "dataset_title": "Mobi-Switch : a boardgame about urban mobility sustainability",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-04906415",
-      "uri_s": "https://agroparistech.hal.science/hal-04906415v1",
-      "title_s": "Do semi-natural habitats enhance overwintering of generalist predators in arable cropping systems? A meta-analysis",
-      "docType_s": "ART",
-      "doiId_s": "10.1016/j.biocontrol.2025.105700",
-      "laboratories": [
-        "INRAE",
-        "Institut Agro",
-        "UBE",
-        "Agronomie"
-      ],
-      "modifiedDate_tdate": "2026-05-05T15:53:12Z",
-      "producedDateY_i": 2025,
-      "repositories": [
-        "Recherche Data Gouv"
-      ],
-      "datasets": [
-        {
-          "doi": "10.57745/5BU8MG",
-          "repository": "Recherche Data Gouv",
-          "publisher": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/5BU8MG",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "dataset_title": "Dataset and R script from \"Do semi-natural habitats enhance overwintering of generalist predators in arable cropping systems? A meta-analysis\"",
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false

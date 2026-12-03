@@ -660,7 +660,7 @@
             "title_s": "Sub-Torque-Balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1",
             "uri_s": "https://hal.science/hal-05743968v1",
             "producedDateY_i": 2026,
-            "producedDateM_i": 11
+            "producedDateM_i": 12
           }
         ]
       },
@@ -779,7 +779,7 @@
             "title_s": "GWTC-4.0: Searches for Gravitational-Wave Lensing Signatures",
             "uri_s": "https://hal.science/hal-05503589v1",
             "producedDateY_i": 2026,
-            "producedDateM_i": 11
+            "producedDateM_i": 12
           }
         ]
       },
@@ -1509,7 +1509,7 @@
             "title_s": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes",
             "uri_s": "https://hal.science/hal-05249760v1",
             "producedDateY_i": 2025,
-            "producedDateM_i": 11
+            "producedDateM_i": 12
           }
         ]
       },
@@ -4936,8 +4936,8 @@
       3,
       5,
       5,
-      4,
-      0
+      2,
+      2
     ],
     "series": [
       {
@@ -4954,8 +4954,8 @@
           2,
           4,
           2,
-          2,
-          0
+          0,
+          2
         ]
       },
       {
@@ -5218,7 +5218,7 @@
         "month": 10
       }
     ],
-    "2026-11|Zenodo": [
+    "2026-12|Zenodo": [
       {
         "dataset_doi": "10.5281/zenodo.21997204",
         "dataset_title": "Data release for paper \"Sub-Torque-Balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1\"",
@@ -5232,10 +5232,10 @@
             "title_s": "Sub-Torque-Balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1",
             "uri_s": "https://hal.science/hal-05743968v1",
             "producedDateY_i": 2026,
-            "producedDateM_i": 11
+            "producedDateM_i": 12
           }
         ],
-        "month": 11
+        "month": 12
       },
       {
         "dataset_doi": "10.5281/zenodo.18163632",
@@ -5250,10 +5250,10 @@
             "title_s": "GWTC-4.0: Searches for Gravitational-Wave Lensing Signatures",
             "uri_s": "https://hal.science/hal-05503589v1",
             "producedDateY_i": 2026,
-            "producedDateM_i": 11
+            "producedDateM_i": 12
           }
         ],
-        "month": 11
+        "month": 12
       }
     ],
     "2026-07|Zenodo": [

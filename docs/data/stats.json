@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:47:05Z",
+  "generated_at": "2026-12-03T03:56:43Z",
   "collection": "UNIV-COTEDAZUR",
   "collection_url": "https://hal.science/UNIV-COTEDAZUR",
   "harvest": {
@@ -364,7 +364,7 @@
           "UJM",
           "UJM EPE"
         ],
-        "modifiedDate_tdate": "2026-12-01T03:26:15Z",
+        "modifiedDate_tdate": "2026-12-03T02:27:20Z",
         "producedDateY_i": 2025,
         "repositories": [
           "NAKALA"
@@ -377,6 +377,54 @@
             "landing_url": "https://nakala.fr/10.34847/nkl.e63a22n9",
             "landing_host": "nakala.fr",
             "dataset_title": "Fichier de métadonnées enrichies d'une base de données photographiques obliques sur le fleuve Rhône et ses affluents (1919-1961)",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-01633879",
+        "uri_s": "https://inria.hal.science/hal-01633879v1",
+        "title_s": "Two genomes of highly polyphagous lepidopteran pests (Spodoptera frugiperda, Noctuidae) with different host-plant ranges",
+        "docType_s": "ART",
+        "doiId_s": "10.1038/s41598-017-10461-4",
+        "laboratories": [
+          "GenScale",
+          "Inria",
+          "IRISA-D7",
+          "IRISA",
+          "UR",
+          "INSA Rennes",
+          "UBS",
+          "ENS Rennes",
+          "CNRS",
+          "IMT Atlantique"
+        ],
+        "modifiedDate_tdate": "2026-12-02T15:21:57Z",
+        "producedDateY_i": 2017,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/D4TG2M",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/D4TG2M",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Curated sequences of cytochrome P450 from Spodoptera frugiperda corn strain",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          },
+          {
+            "doi": "10.57745/XDVEQW",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/XDVEQW",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Curated sequences of cytochrome P450 from Spodoptera frugiperda rice strain",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -695,54 +743,6 @@
             "landing_url": "https://data.inrae.fr/citation?persistentId=doi:10.15454/TRBJTB",
             "landing_host": "data.inrae.fr",
             "dataset_title": "BRC4Env, the Biological Resource Centre for the Environment",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-01633879",
-        "uri_s": "https://inria.hal.science/hal-01633879v1",
-        "title_s": "Two genomes of highly polyphagous lepidopteran pests (Spodoptera frugiperda, Noctuidae) with different host-plant ranges",
-        "docType_s": "ART",
-        "doiId_s": "10.1038/s41598-017-10461-4",
-        "laboratories": [
-          "GenScale",
-          "Inria",
-          "IRISA-D7",
-          "IRISA",
-          "UR",
-          "INSA Rennes",
-          "UBS",
-          "ENS Rennes",
-          "CNRS",
-          "IMT Atlantique"
-        ],
-        "modifiedDate_tdate": "2026-10-28T11:40:03Z",
-        "producedDateY_i": 2017,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/D4TG2M",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/D4TG2M",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Curated sequences of cytochrome P450 from Spodoptera frugiperda corn strain",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          },
-          {
-            "doi": "10.57745/XDVEQW",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/XDVEQW",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Curated sequences of cytochrome P450 from Spodoptera frugiperda rice strain",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -2993,7 +2993,7 @@
               "title_s": "Sub-Torque-Balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1",
               "uri_s": "https://hal.science/hal-05743968v1",
               "producedDateY_i": 2026,
-              "producedDateM_i": 11
+              "producedDateM_i": 12
             }
           ]
         },
@@ -3112,7 +3112,7 @@
               "title_s": "GWTC-4.0: Searches for Gravitational-Wave Lensing Signatures",
               "uri_s": "https://hal.science/hal-05503589v1",
               "producedDateY_i": 2026,
-              "producedDateM_i": 11
+              "producedDateM_i": 12
             }
           ]
         },
@@ -3842,7 +3842,7 @@
               "title_s": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes",
               "uri_s": "https://hal.science/hal-05249760v1",
               "producedDateY_i": 2025,
-              "producedDateM_i": 11
+              "producedDateM_i": 12
             }
           ]
         },
@@ -7269,8 +7269,8 @@
         3,
         5,
         5,
-        4,
-        0
+        2,
+        2
       ],
       "series": [
         {
@@ -7287,8 +7287,8 @@
             2,
             4,
             2,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
@@ -7551,7 +7551,7 @@
           "month": 10
         }
       ],
-      "2026-11|Zenodo": [
+      "2026-12|Zenodo": [
         {
           "dataset_doi": "10.5281/zenodo.21997204",
           "dataset_title": "Data release for paper \"Sub-Torque-Balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1\"",
@@ -7565,10 +7565,10 @@
               "title_s": "Sub-Torque-Balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1",
               "uri_s": "https://hal.science/hal-05743968v1",
               "producedDateY_i": 2026,
-              "producedDateM_i": 11
+              "producedDateM_i": 12
             }
           ],
-          "month": 11
+          "month": 12
         },
         {
           "dataset_doi": "10.5281/zenodo.18163632",
@@ -7583,10 +7583,10 @@
               "title_s": "GWTC-4.0: Searches for Gravitational-Wave Lensing Signatures",
               "uri_s": "https://hal.science/hal-05503589v1",
               "producedDateY_i": 2026,
-              "producedDateM_i": 11
+              "producedDateM_i": 12
             }
           ],
-          "month": 11
+          "month": 12
         }
       ],
       "2026-07|Zenodo": [
