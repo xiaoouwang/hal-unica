@@ -23,7 +23,7 @@
         "UJM",
         "UJM EPE"
       ],
-      "modifiedDate_tdate": "2026-12-03T02:27:20Z",
+      "modifiedDate_tdate": "2026-12-04T02:25:40Z",
       "producedDateY_i": 2025,
       "repositories": [
         "NAKALA"
@@ -36,6 +36,43 @@
           "landing_url": "https://nakala.fr/10.34847/nkl.e63a22n9",
           "landing_host": "nakala.fr",
           "dataset_title": "Fichier de métadonnées enrichies d'une base de données photographiques obliques sur le fleuve Rhône et ses affluents (1919-1961)",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
+      "halId_s": "hal-05221870",
+      "uri_s": "https://hal.science/hal-05221870v2",
+      "title_s": "Enquête sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
+      "docType_s": "REPORT",
+      "doiId_s": null,
+      "laboratories": [
+        "Comue de Toulouse",
+        "ADBU",
+        "UBE",
+        "dat@UBFC",
+        "UTBM",
+        "SUPMICROTECH - ENSMM",
+        "BSB",
+        "Institut Agro",
+        "UMLP",
+        "UPPA"
+      ],
+      "modifiedDate_tdate": "2026-12-03T12:50:52Z",
+      "producedDateY_i": 2025,
+      "repositories": [
+        "Recherche Data Gouv"
+      ],
+      "datasets": [
+        {
+          "doi": "10.57745/JYWUIY",
+          "repository": "Recherche Data Gouv",
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/JYWUIY",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "Données de l'enquête ADBU sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false
@@ -84,43 +121,6 @@
           "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/XDVEQW",
           "landing_host": "entrepot.recherche.data.gouv.fr",
           "dataset_title": "Curated sequences of cytochrome P450 from Spodoptera frugiperda rice strain",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-05221870",
-      "uri_s": "https://hal.science/hal-05221870v2",
-      "title_s": "Enquête sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
-      "docType_s": "REPORT",
-      "doiId_s": null,
-      "laboratories": [
-        "Comue de Toulouse",
-        "ADBU",
-        "UBE",
-        "dat@UBFC",
-        "UTBM",
-        "SUPMICROTECH - ENSMM",
-        "BSB",
-        "Institut Agro",
-        "UMLP",
-        "UPPA"
-      ],
-      "modifiedDate_tdate": "2026-11-27T14:04:26Z",
-      "producedDateY_i": 2025,
-      "repositories": [
-        "Recherche Data Gouv"
-      ],
-      "datasets": [
-        {
-          "doi": "10.57745/JYWUIY",
-          "repository": "Recherche Data Gouv",
-          "publisher": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/JYWUIY",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "dataset_title": "Données de l'enquête ADBU sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false

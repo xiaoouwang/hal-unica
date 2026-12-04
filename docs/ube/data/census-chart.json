@@ -1,10 +1,10 @@
 {
-  "unique_datasets": 180,
-  "publications_with_dataset": 151,
+  "unique_datasets": 190,
+  "publications_with_dataset": 161,
   "by_repository": {
     "Recherche Data Gouv": 83,
+    "Zenodo": 34,
     "NAKALA": 27,
-    "Zenodo": 24,
     "Portail Data Inra": 13,
     "Dryad": 9,
     "Figshare": 6,
@@ -132,11 +132,11 @@
       1,
       0,
       0,
-      0,
-      3,
+      2,
+      6,
       4,
-      9,
-      13,
+      12,
+      15,
       18,
       9,
       27,
@@ -176,8 +176,37 @@
         ]
       },
       {
-        "repository": "NAKALA",
+        "repository": "Zenodo",
         "color": "#f4a261",
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          0,
+          3,
+          2,
+          0,
+          0,
+          1,
+          2,
+          1,
+          13,
+          7
+        ]
+      },
+      {
+        "repository": "NAKALA",
+        "color": "#e76f51",
         "counts": [
           0,
           0,
@@ -202,35 +231,6 @@
           4,
           3,
           0
-        ]
-      },
-      {
-        "repository": "Zenodo",
-        "color": "#e76f51",
-        "counts": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          2,
-          1,
-          13,
-          7
         ]
       },
       {
@@ -527,6 +527,184 @@
     "period_kind": "year"
   },
   "cell_details": {
+    "2016|Zenodo": [
+      {
+        "dataset_doi": "10.5281/zenodo.23352763",
+        "dataset_title": "Analyse du forum de discussion du MOOC Culture & Writing",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23352763",
+        "landing_host": "zenodo.org",
+        "year": 2016,
+        "publications": [
+          {
+            "halId_s": "halshs-05798411",
+            "title_s": "Analyse du forum de discussion du MOOC Culture & Writing",
+            "uri_s": "https://shs.hal.science/halshs-05798411v1",
+            "producedDateY_i": 2016,
+            "producedDateM_i": 6
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.5281/zenodo.23353763",
+        "dataset_title": "Le projet SemanSciences : une plateforme documentaire de formation en ligne pour l'enseignement des sciences",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353763",
+        "landing_host": "zenodo.org",
+        "year": 2016,
+        "publications": [
+          {
+            "halId_s": "halshs-01144750",
+            "title_s": "Vers une plateforme sémantique pour l'enseignement des sciences et de la culture numérique",
+            "uri_s": "https://shs.hal.science/halshs-01144750v1",
+            "producedDateY_i": 2016,
+            "producedDateM_i": 12
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.5281/zenodo.23354497",
+        "dataset_title": "Les mots dans les réponses au questionnaire « Galerie numérique »",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23354497",
+        "landing_host": "zenodo.org",
+        "year": 2016,
+        "publications": [
+          {
+            "halId_s": "hal-05893819",
+            "title_s": "Les mots dans les réponses au questionnaire « Galerie numérique »",
+            "uri_s": "https://hal.science/hal-05893819v1",
+            "producedDateY_i": 2016,
+            "producedDateM_i": 5
+          }
+        ]
+      }
+    ],
+    "2019|Zenodo": [
+      {
+        "dataset_doi": "10.5281/zenodo.23353723",
+        "dataset_title": "De la fracture numérique à l'inclusion numérique",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353723",
+        "landing_host": "zenodo.org",
+        "year": 2019,
+        "publications": [
+          {
+            "halId_s": "hal-05893828",
+            "title_s": "De la fracture numérique à l'inclusion numérique",
+            "uri_s": "https://hal.science/hal-05893828v1",
+            "producedDateY_i": 2019,
+            "producedDateM_i": 5
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.5281/zenodo.23353753",
+        "dataset_title": "Design et industrialisation dans l'éducation et la formation",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353753",
+        "landing_host": "zenodo.org",
+        "year": 2019,
+        "publications": [
+          {
+            "halId_s": "hal-05893830",
+            "title_s": "Design et industrialisation dans l'éducation et la formation",
+            "uri_s": "https://hal.science/hal-05893830v1",
+            "producedDateY_i": 2019,
+            "producedDateM_i": 5
+          }
+        ]
+      }
+    ],
+    "2018|Zenodo": [
+      {
+        "dataset_doi": "10.5281/zenodo.23353719",
+        "dataset_title": "Le design dans la formation et l'éducation",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353719",
+        "landing_host": "zenodo.org",
+        "year": 2018,
+        "publications": [
+          {
+            "halId_s": "hal-05893827",
+            "title_s": "Le design dans la formation et l'éducation",
+            "uri_s": "https://hal.science/hal-05893827v1",
+            "producedDateY_i": 2018,
+            "producedDateM_i": 11
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.5281/zenodo.23353717",
+        "dataset_title": "Les épistémè du design pédagogique",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353717",
+        "landing_host": "zenodo.org",
+        "year": 2018,
+        "publications": [
+          {
+            "halId_s": "hal-05893825",
+            "title_s": "Les épistémè du design pédagogique",
+            "uri_s": "https://hal.science/hal-05893825v1",
+            "producedDateY_i": 2018,
+            "producedDateM_i": 11
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.5281/zenodo.23353095",
+        "dataset_title": "Quelle culture numérique au XXIe siècle ?",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353095",
+        "landing_host": "zenodo.org",
+        "year": 2018,
+        "publications": [
+          {
+            "halId_s": "hal-05893821",
+            "title_s": "Quelle culture numérique au XXIe siècle ?",
+            "uri_s": "https://hal.science/hal-05893821v1",
+            "producedDateY_i": 2018,
+            "producedDateM_i": 5
+          }
+        ]
+      }
+    ],
+    "2015|Zenodo": [
+      {
+        "dataset_doi": "10.5281/zenodo.23353024",
+        "dataset_title": "Former à la culture numérique : une opportunité pour les bibliothèques ?",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353024",
+        "landing_host": "zenodo.org",
+        "year": 2015,
+        "publications": [
+          {
+            "halId_s": "halshs-05798412",
+            "title_s": "Former à la culture numérique, une opportunité pour les bibliothèques",
+            "uri_s": "https://shs.hal.science/halshs-05798412v1",
+            "producedDateY_i": 2015,
+            "producedDateM_i": 3
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.5281/zenodo.23354480",
+        "dataset_title": "La communication numérique dans le domaine de la santé publique : l'exemple du « Pass Santé Jeunes » de la région Bourgogne",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23354480",
+        "landing_host": "zenodo.org",
+        "year": 2015,
+        "publications": [
+          {
+            "halId_s": "halshs-05798423",
+            "title_s": "Communication numérique et santé publique : l’exemple du « Pass Santé Jeunes » de la région Bourgogne",
+            "uri_s": "https://shs.hal.science/halshs-05798423v1",
+            "producedDateY_i": 2015,
+            "producedDateM_i": 5
+          }
+        ]
+      }
+    ],
     "2024|NAKALA": [
       {
         "dataset_doi": "10.34847/nkl.8f0a0nm9/70868f81bfe0cfeee0dbd086ceb428ad913551e3",
@@ -3929,26 +4107,8 @@
         ]
       },
       {
-        "repository": "NAKALA",
-        "color": "#f4a261",
-        "counts": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
         "repository": "Zenodo",
-        "color": "#e76f51",
+        "color": "#f4a261",
         "counts": [
           2,
           1,
@@ -3960,6 +4120,24 @@
           0,
           0,
           3,
+          0,
+          0
+        ]
+      },
+      {
+        "repository": "NAKALA",
+        "color": "#e76f51",
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0
         ]
