@@ -6,6 +6,43 @@
   },
   "publications": [
     {
+      "halId_s": "hal-02517350",
+      "uri_s": "https://hal.inrae.fr/hal-02517350v1",
+      "title_s": "Composition nutritionnelle des plats complets végétariens et non-végétariens proposés en restauration scolaire : une étude du collectif EnScol",
+      "docType_s": "UNDEFINED",
+      "doiId_s": null,
+      "laboratories": [
+        "UMR MOISA",
+        "Cirad",
+        "CIHEAM-IAMM",
+        "CIHEAM",
+        "Montpellier SupAgro",
+        "INRAE",
+        "SNRC",
+        "CENA",
+        "AFDN",
+        "ADHEN"
+      ],
+      "modifiedDate_tdate": "2026-12-04T13:36:09Z",
+      "producedDateY_i": 2020,
+      "repositories": [
+        "Recherche Data Gouv"
+      ],
+      "datasets": [
+        {
+          "doi": "10.15454/YRD4JC",
+          "repository": "Recherche Data Gouv",
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/YRD4JC",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "Composition nutritionnelle et impacts environnementaux de plats servis en restauration scolaire en France",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
       "halId_s": "hal-05221870",
       "uri_s": "https://hal.science/hal-05221870v2",
       "title_s": "Enquête sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
@@ -984,43 +1021,6 @@
           "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/GVXDND",
           "landing_host": "entrepot.recherche.data.gouv.fr",
           "dataset_title": "Dataset of aroma release in vitro (Digimouth)",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-02517350",
-      "uri_s": "https://hal.inrae.fr/hal-02517350v1",
-      "title_s": "Composition nutritionnelle des plats complets végétariens et non-végétariens proposés en restauration scolaire : une étude du collectif EnScol",
-      "docType_s": "UNDEFINED",
-      "doiId_s": null,
-      "laboratories": [
-        "UMR MOISA",
-        "Cirad",
-        "CIHEAM-IAMM",
-        "CIHEAM",
-        "Montpellier SupAgro",
-        "INRAE",
-        "SNRC",
-        "CENA",
-        "AFDN",
-        "ADHEN"
-      ],
-      "modifiedDate_tdate": "2026-10-16T10:52:27Z",
-      "producedDateY_i": 2020,
-      "repositories": [
-        "Recherche Data Gouv"
-      ],
-      "datasets": [
-        {
-          "doi": "10.15454/YRD4JC",
-          "repository": "Recherche Data Gouv",
-          "publisher": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/YRD4JC",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "dataset_title": "Composition nutritionnelle et impacts environnementaux de plats servis en restauration scolaire en France",
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false
