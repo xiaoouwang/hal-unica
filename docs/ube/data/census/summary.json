@@ -1,26 +1,26 @@
 {
   "collection": "UNIV-BOURGOGNE",
-  "started_at": "2026-12-04T17:00:28Z",
-  "finished_at": "2026-12-04T17:00:35Z",
-  "since": "2026-12-02T17:00:28Z",
-  "hal_publications_with_relatedData": 282,
-  "related_tokens": 407,
-  "unique_dois_resolved": 321,
-  "publications_with_dataset_repo_landing": 161,
-  "misfiled_dataset_links": 32,
-  "publications_with_misfiled_dataset_link": 31,
+  "started_at": "2026-12-05T13:27:52Z",
+  "finished_at": "2026-12-05T13:27:54Z",
+  "since": "2026-12-03T13:27:52Z",
+  "hal_publications_with_relatedData": 283,
+  "related_tokens": 408,
+  "unique_dois_resolved": 322,
+  "publications_with_dataset_repo_landing": 162,
+  "misfiled_dataset_links": 33,
+  "publications_with_misfiled_dataset_link": 32,
   "expected_dataset_field": "relatedData_s",
   "incremental": {
-    "pubs_fetched": 12,
-    "pubs_updated": 12,
-    "pubs_inserted": 0,
-    "dois_resolved_live": 0,
+    "pubs_fetched": 14,
+    "pubs_updated": 13,
+    "pubs_inserted": 1,
+    "dois_resolved_live": 1,
     "dois_from_cache": 321,
-    "watermark_modified": "2026-12-04T13:36:09Z"
+    "watermark_modified": "2026-12-05T08:24:03Z"
   },
   "by_repository": {
     "Recherche Data Gouv": 104,
-    "Zenodo": 35,
+    "Zenodo": 36,
     "NAKALA": 28,
     "Journal DOI (10.4000)": 24,
     "dataUBFC - Atelier de la donnée de Bourgogne-Franche-Comté": 16,
@@ -86,7 +86,7 @@
     "data.InDoRES": 1
   },
   "by_object_kind": {
-    "dataset_repo": 216,
+    "dataset_repo": 217,
     "other": 42,
     "publication_landing": 68,
     "unresolved": 32
@@ -94,7 +94,7 @@
   "by_doi_prefix": {
     "10.57745": 65,
     "10.15454": 51,
-    "10.5281": 35,
+    "10.5281": 36,
     "10.25666": 26,
     "10.34847": 26,
     "10.5061": 10,
@@ -119,7 +119,7 @@
   },
   "by_landing_host": {
     "entrepot.recherche.data.gouv.fr": 77,
-    "zenodo.org": 35,
+    "zenodo.org": 36,
     "nakala.fr": 26,
     "search-data.ubfc.fr": 26,
     "data.inrae.fr": 21,
@@ -146,18 +146,18 @@
     "scidb.cn": 1
   },
   "by_token_kind": {
-    "doi": 358,
+    "doi": 359,
     "hal_id": 11,
     "url": 38
   },
   "by_source_field": {
     "relatedData_s": 213,
-    "relatedPublication_s": 140,
+    "relatedPublication_s": 141,
     "seeAlso_s": 54
   },
   "by_dataset_source_field": {
     "relatedData_s": 179,
-    "relatedPublication_s": 30,
+    "relatedPublication_s": 31,
     "seeAlso_s": 7
   }
 }

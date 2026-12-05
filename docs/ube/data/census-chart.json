@@ -1,9 +1,9 @@
 {
-  "unique_datasets": 190,
-  "publications_with_dataset": 161,
+  "unique_datasets": 191,
+  "publications_with_dataset": 162,
   "by_repository": {
     "Recherche Data Gouv": 83,
-    "Zenodo": 34,
+    "Zenodo": 35,
     "NAKALA": 27,
     "Portail Data Inra": 13,
     "Dryad": 9,
@@ -132,7 +132,7 @@
       1,
       0,
       0,
-      2,
+      3,
       6,
       4,
       12,
@@ -190,7 +190,7 @@
           0,
           0,
           0,
-          2,
+          3,
           3,
           0,
           3,
@@ -527,6 +527,59 @@
     "period_kind": "year"
   },
   "cell_details": {
+    "2015|Zenodo": [
+      {
+        "dataset_doi": "10.5281/zenodo.23353024",
+        "dataset_title": "Former à la culture numérique : une opportunité pour les bibliothèques ?",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353024",
+        "landing_host": "zenodo.org",
+        "year": 2015,
+        "publications": [
+          {
+            "halId_s": "halshs-05798412",
+            "title_s": "Former à la culture numérique, une opportunité pour les bibliothèques",
+            "uri_s": "https://shs.hal.science/halshs-05798412v1",
+            "producedDateY_i": 2015,
+            "producedDateM_i": 3
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.5281/zenodo.23354480",
+        "dataset_title": "La communication numérique dans le domaine de la santé publique : l'exemple du « Pass Santé Jeunes » de la région Bourgogne",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23354480",
+        "landing_host": "zenodo.org",
+        "year": 2015,
+        "publications": [
+          {
+            "halId_s": "halshs-05798423",
+            "title_s": "Communication numérique et santé publique : l’exemple du « Pass Santé Jeunes » de la région Bourgogne",
+            "uri_s": "https://shs.hal.science/halshs-05798423v1",
+            "producedDateY_i": 2015,
+            "producedDateM_i": 5
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.5281/zenodo.23354181",
+        "dataset_title": "Pratique et sémantique de la culture informationnelle",
+        "repository": "Zenodo",
+        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23354181",
+        "landing_host": "zenodo.org",
+        "year": 2015,
+        "publications": [
+          {
+            "halId_s": "halshs-01144879",
+            "title_s": "Pratique et sémantique de la culture informationnelle",
+            "uri_s": "https://shs.hal.science/halshs-01144879v2",
+            "producedDateY_i": 2015,
+            "producedDateM_i": 12
+          }
+        ]
+      }
+    ],
     "2016|Zenodo": [
       {
         "dataset_doi": "10.5281/zenodo.23352763",
@@ -664,42 +717,6 @@
             "title_s": "Quelle culture numérique au XXIe siècle ?",
             "uri_s": "https://hal.science/hal-05893821v1",
             "producedDateY_i": 2018,
-            "producedDateM_i": 5
-          }
-        ]
-      }
-    ],
-    "2015|Zenodo": [
-      {
-        "dataset_doi": "10.5281/zenodo.23353024",
-        "dataset_title": "Former à la culture numérique : une opportunité pour les bibliothèques ?",
-        "repository": "Zenodo",
-        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353024",
-        "landing_host": "zenodo.org",
-        "year": 2015,
-        "publications": [
-          {
-            "halId_s": "halshs-05798412",
-            "title_s": "Former à la culture numérique, une opportunité pour les bibliothèques",
-            "uri_s": "https://shs.hal.science/halshs-05798412v1",
-            "producedDateY_i": 2015,
-            "producedDateM_i": 3
-          }
-        ]
-      },
-      {
-        "dataset_doi": "10.5281/zenodo.23354480",
-        "dataset_title": "La communication numérique dans le domaine de la santé publique : l'exemple du « Pass Santé Jeunes » de la région Bourgogne",
-        "repository": "Zenodo",
-        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23354480",
-        "landing_host": "zenodo.org",
-        "year": 2015,
-        "publications": [
-          {
-            "halId_s": "halshs-05798423",
-            "title_s": "Communication numérique et santé publique : l’exemple du « Pass Santé Jeunes » de la région Bourgogne",
-            "uri_s": "https://shs.hal.science/halshs-05798423v1",
-            "producedDateY_i": 2015,
             "producedDateM_i": 5
           }
         ]

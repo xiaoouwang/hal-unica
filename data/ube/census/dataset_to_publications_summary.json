@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T17:00:40Z",
-  "unique_datasets": 190,
-  "dataset_publication_links": 216,
+  "generated_at": "2026-12-05T13:28:00Z",
+  "unique_datasets": 191,
+  "dataset_publication_links": 217,
   "datasets_with_multiple_publications": 20,
   "by_repository": {
     "Recherche Data Gouv": 83,
-    "Zenodo": 34,
+    "Zenodo": 35,
     "NAKALA": 27,
     "Portail Data Inra": 13,
     "Dryad": 9,

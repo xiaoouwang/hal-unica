@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-04T17:00:35Z`  
+Generated: `2026-12-05T13:27:54Z`  
 Collection: `UNIV-BOURGOGNE`  
-Run window: `2026-12-04T17:00:28Z` → `2026-12-04T17:00:35Z`
+Run window: `2026-12-05T13:27:52Z` → `2026-12-05T13:27:54Z`
 
 ## Goal
 
@@ -53,23 +53,23 @@ repository root `README.md`.
 
 ## Counts (this run)
 
-- HAL notices with linked identifiers: **282**
-- Related tokens: **407**
-- Unique DOIs resolved: **321**
-- Publications with at least one dataset-repo landing: **161**
-- Misfiled dataset links (wrong HAL field): **32**
-- Publications with ≥1 misfiled dataset link: **31**
+- HAL notices with linked identifiers: **283**
+- Related tokens: **408**
+- Unique DOIs resolved: **322**
+- Publications with at least one dataset-repo landing: **162**
+- Misfiled dataset links (wrong HAL field): **33**
+- Publications with ≥1 misfiled dataset link: **32**
 
 ### Dataset DOIs by HAL source field
 
 - **`relatedData_s`**: 179
-- **`relatedPublication_s`**: 30
+- **`relatedPublication_s`**: 31
 - **`seeAlso_s`**: 7
 
 ### By repository (DOI evidence)
 
 - **Recherche Data Gouv**: 104
-- **Zenodo**: 35
+- **Zenodo**: 36
 - **NAKALA**: 28
 - **Journal DOI (10.4000)**: 24
 - **dataUBFC - Atelier de la donnée de Bourgogne-Franche-Comté**: 16
@@ -137,7 +137,7 @@ repository root `README.md`.
 ### By landing host
 
 - `entrepot.recherche.data.gouv.fr`: 77
-- `zenodo.org`: 35
+- `zenodo.org`: 36
 - `nakala.fr`: 26
 - `search-data.ubfc.fr`: 26
 - `data.inrae.fr`: 21
