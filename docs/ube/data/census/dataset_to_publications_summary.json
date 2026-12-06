@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T13:33:51Z",
-  "unique_datasets": 188,
-  "dataset_publication_links": 214,
+  "generated_at": "2026-12-06T17:08:47Z",
+  "unique_datasets": 191,
+  "dataset_publication_links": 217,
   "datasets_with_multiple_publications": 20,
   "by_repository": {
-    "Recherche Data Gouv": 82,
+    "Recherche Data Gouv": 83,
     "Zenodo": 35,
-    "NAKALA": 25,
+    "NAKALA": 27,
     "Portail Data Inra": 13,
     "Dryad": 9,
     "Figshare": 6,
