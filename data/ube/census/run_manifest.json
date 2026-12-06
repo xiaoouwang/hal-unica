@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:14:05Z",
+  "generated_at": "2026-12-06T13:33:44Z",
   "collection": "UNIV-BOURGOGNE",
   "hal_api": "https://api.archives-ouvertes.fr/search/UNIV-BOURGOGNE/",
   "hal_query": "(relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)",
@@ -9,11 +9,11 @@
     "seeAlso_s"
   ],
   "expected_dataset_field": "relatedData_s",
-  "since": "2026-12-03T17:14:04Z",
+  "since": null,
   "watermark_modified": "2026-12-05T08:24:03Z",
   "datacite_api": "https://api.datacite.org/dois/{doi}",
-  "started_at": "2026-12-05T17:14:04Z",
-  "finished_at": "2026-12-05T17:14:05Z",
+  "started_at": "2026-12-06T13:32:45Z",
+  "finished_at": "2026-12-06T13:33:44Z",
   "artifacts": {
     "publications_jsonl": "data/ube/census/publications_related_data.jsonl",
     "doi_resolutions_jsonl": "data/ube/census/doi_resolutions.jsonl",
@@ -27,13 +27,13 @@
     "hal_publications_with_relatedData": 283,
     "related_tokens": 408,
     "unique_dois": 322,
-    "pubs_fetched": 14,
-    "pubs_updated": 14,
-    "pubs_inserted": 0,
-    "dois_resolved_live": 0,
-    "dois_from_cache": 322,
-    "misfiled_dataset_links": 33,
-    "publications_with_misfiled_dataset_link": 32
+    "pubs_fetched": 283,
+    "pubs_updated": 0,
+    "pubs_inserted": 283,
+    "dois_resolved_live": 322,
+    "dois_from_cache": 0,
+    "misfiled_dataset_links": 31,
+    "publications_with_misfiled_dataset_link": 31
   },
   "method": [
     "List UniCA HAL notices with relatedData_s, relatedPublication_s DOIs, or seeAlso_s.",
