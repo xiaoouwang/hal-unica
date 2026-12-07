@@ -1,12 +1,12 @@
 {
-  "watermark_modified": "2026-12-06T16:22:11Z",
-  "since": "2026-12-04T17:08:14Z",
-  "started_at": "2026-12-06T17:08:14Z",
-  "finished_at": "2026-12-06T17:08:15Z",
+  "watermark_modified": "2026-12-07T13:12:02Z",
+  "since": "2026-12-05T15:36:18Z",
+  "started_at": "2026-12-07T15:36:18Z",
+  "finished_at": "2026-12-07T15:36:20Z",
   "collection": "UNIV-COTEDAZUR",
-  "num_hal_with_related": 330,
-  "num_unique_dois": 400,
-  "pubs_fetched": 4,
-  "dois_resolved_live": 0,
+  "num_hal_with_related": 331,
+  "num_unique_dois": 401,
+  "pubs_fetched": 6,
+  "dois_resolved_live": 1,
   "dois_from_cache": 400
 }

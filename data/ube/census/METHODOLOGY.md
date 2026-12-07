@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-06T17:08:42Z`  
+Generated: `2026-12-07T15:36:58Z`  
 Collection: `UNIV-BOURGOGNE`  
-Run window: `2026-12-06T17:08:41Z` → `2026-12-06T17:08:42Z`
+Run window: `2026-12-07T15:36:57Z` → `2026-12-07T15:36:58Z`
 
 ## Goal
 
@@ -54,7 +54,7 @@ repository root `README.md`.
 ## Counts (this run)
 
 - HAL notices with linked identifiers: **283**
-- Related tokens: **408**
+- Related tokens: **409**
 - Unique DOIs resolved: **322**
 - Publications with at least one dataset-repo landing: **162**
 - Misfiled dataset links (wrong HAL field): **33**

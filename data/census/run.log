@@ -1,10 +1,11 @@
 university=unica collection=UNIV-COTEDAZUR site=docs
-incremental census since=2026-12-04T17:08:14Z (existing pubs=330, doi cache=400)
-[2026-12-06T17:08:14Z] census start collection=UNIV-COTEDAZUR since=2026-12-04T17:08:14Z
-HAL publications with linked identifiers (merged): 330
+incremental census since=2026-12-05T15:36:18Z (existing pubs=330, doi cache=400)
+[2026-12-07T15:36:18Z] census start collection=UNIV-COTEDAZUR since=2026-12-05T15:36:18Z
+HAL publications with linked identifiers (merged): 331
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
-  fetched this run: 4 (updated=4, inserted=0)
-link tokens: 527
-unique DOI candidates: 400
-DataCite cache hits: 400; to resolve: 0
-[2026-12-06T17:08:15Z] census done
+  fetched this run: 6 (updated=5, inserted=1)
+link tokens: 528
+unique DOI candidates: 401
+DataCite cache hits: 400; to resolve: 1
+DataCite resolved 1/1
+[2026-12-07T15:36:20Z] census done

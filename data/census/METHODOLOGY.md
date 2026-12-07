@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-06T17:08:15Z`  
+Generated: `2026-12-07T15:36:20Z`  
 Collection: `UNIV-COTEDAZUR`  
-Run window: `2026-12-06T17:08:14Z` → `2026-12-06T17:08:15Z`
+Run window: `2026-12-07T15:36:18Z` → `2026-12-07T15:36:20Z`
 
 ## Goal
 
@@ -53,9 +53,9 @@ repository root `README.md`.
 
 ## Counts (this run)
 
-- HAL notices with linked identifiers: **330**
-- Related tokens: **527**
-- Unique DOIs resolved: **400**
+- HAL notices with linked identifiers: **331**
+- Related tokens: **528**
+- Unique DOIs resolved: **401**
 - Publications with at least one dataset-repo landing: **166**
 - Misfiled dataset links (wrong HAL field): **73**
 - Publications with ≥1 misfiled dataset link: **54**
@@ -144,6 +144,7 @@ repository root `README.md`.
 - **DOI prefix 10.70675**: 1
 - **DOI prefix 10.7819**: 1
 - **Dagstuhl**: 1
+- **Data Terra**: 1
 - **GEOSCOPE**: 1
 - **Geoscience Australia**: 1
 - **IEDA**: 1
@@ -196,8 +197,8 @@ repository root `README.md`.
 - `data.progedo.fr`: 1
 - `doi.pangaea.de`: 1
 - `drops.dagstuhl.de`: 1
+- `easydata.earth`: 1
 - `ecl.earthchem.org`: 1
 - `geoscope.ipgp.fr`: 1
 - `mistrals.sedoo.fr`: 1
 - `ncei.noaa.gov`: 1
-- `openneuro.org`: 1
