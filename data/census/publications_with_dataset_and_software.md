@@ -1,6 +1,6 @@
 # Open science triptych — UNIV-COTEDAZUR
 
-**4** candidate(s) — 2026-12-07T15:36:27Z.
+**4** candidate(s) — 2026-12-07T21:53:12Z.
 
 ## Detection hubs
 
