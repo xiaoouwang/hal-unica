@@ -1,13 +1,14 @@
 university=unica collection=UNIV-COTEDAZUR site=docs
-incremental census since=2026-12-05T21:53:03Z (existing pubs=331, doi cache=401)
-[2026-12-07T21:53:03Z] census start collection=UNIV-COTEDAZUR since=2026-12-05T21:53:03Z
-HAL publications with linked identifiers (merged): 331
+incremental census since=2026-12-06T15:37:42Z (existing pubs=331, doi cache=401)
+[2026-12-08T15:37:43Z] census start collection=UNIV-COTEDAZUR since=2026-12-06T15:37:42Z
+HAL publications with linked identifiers (merged): 332
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
-  fetched this run: 6 (updated=6, inserted=0)
-link tokens: 528
-unique DOI candidates: 401
-DataCite cache hits: 401; to resolve: 0
-[2026-12-07T21:53:04Z] census done
+  fetched this run: 10 (updated=9, inserted=1)
+link tokens: 531
+unique DOI candidates: 402
+DataCite cache hits: 401; to resolve: 1
+DataCite resolved 1/1
+[2026-12-08T15:37:44Z] census done
 harvesting SOFTWARE deposits (full)
 listing publications with dataset + software (open science triptych)
 open science triptych publications=4
@@ -15,9 +16,9 @@ harvesting data papers (docSubType_s:DATAPAPER)
 updated dataset→publications index
 synced focus links → data/unica_data_repo_links.jsonl (48 hits)
 harvesting institutional DataCite datasets (affiliation / ROR)
-[2026-12-07T21:53:12Z] datacite census start university=unica
+[2026-12-08T15:37:54Z] datacite census start university=unica
   query: (creators.affiliation.affiliationIdentifier:"https://ror.org/019tgvf94" OR contributors.affiliation.affiliationIdentifier:"https://ror.org/019tgvf94" OR creators.affiliation.name:"Université Côte d'Azur" OR contributors.affiliation.name:"Université Côte d'Azur" OR creators.affiliation.name:"Universite Cote d'Azur" OR contributors.affiliation.name:"Universite Cote d'Azur" OR creators.affiliation.name:"Univ. Côte d'Azur" OR contributors.affiliation.name:"Univ. Côte d'Azur" OR creators.affiliation.name:"Univ Côte d'Azur" OR contributors.affiliation.name:"Univ Côte d'Azur" OR creators.affiliation.name:"University Côte d'Azur" OR contributors.affiliation.name:"University Côte d'Azur" OR creators.affiliation.name:"University Cote d'Azur" OR contributors.affiliation.name:"University Cote d'Azur") AND types.resourceTypeGeneral:Dataset
-  DataCite numFound≈1525
-  harvested unique DOIs=1525
-DataCite datasets=1525 also_on_hal=32 datacite_only=1493
+  DataCite numFound≈1526
+  harvested unique DOIs=1526
+DataCite datasets=1526 also_on_hal=32 datacite_only=1494
 wrote site → docs/

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T21:53:05Z",
-  "software_deposits": 60,
-  "with_swhid": 57,
-  "with_code_repository": 44,
+  "generated_at": "2026-12-08T15:37:46Z",
+  "software_deposits": 61,
+  "with_swhid": 58,
+  "with_code_repository": 45,
   "with_related_publication": 28,
   "with_hal_file": 21,
   "programming_languages": {
@@ -14,6 +14,7 @@
     "Python 3": 3,
     "Julia": 3,
     "Javascript": 3,
+    "OWL2": 1,
     "Fortran": 1,
     "Python, JSON, TOML": 1,
     "Rshiny": 1,

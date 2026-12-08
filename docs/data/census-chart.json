@@ -1,6 +1,6 @@
 {
   "unique_datasets": 243,
-  "publications_with_dataset": 166,
+  "publications_with_dataset": 167,
   "by_repository": {
     "Zenodo": 106,
     "Recherche Data Gouv": 49,
@@ -158,9 +158,9 @@
       12,
       10,
       36,
-      34,
+      32,
       72,
-      36
+      38
     ],
     "series": [
       {
@@ -245,9 +245,9 @@
           1,
           0,
           0,
-          9,
+          7,
           5,
-          0
+          2
         ]
       },
       {
@@ -3069,7 +3069,7 @@
             "title_s": "On the visual detection of non-natural records in streamflow time series: challenges and impacts",
             "uri_s": "https://hal.inrae.fr/hal-04214908v1",
             "producedDateY_i": 2023,
-            "producedDateM_i": 10
+            "producedDateM_i": 12
           }
         ]
       },
@@ -4331,40 +4331,6 @@
         ]
       },
       {
-        "dataset_doi": "10.17882/90284",
-        "dataset_title": "AMORGOS-23 ME70 bathymetry and back-scatter data",
-        "repository": "SEANOE",
-        "landing_url": "https://www.seanoe.org/data/00791/90284/",
-        "landing_host": "seanoe.org",
-        "year": 2024,
-        "publications": [
-          {
-            "halId_s": "hal-04770544",
-            "title_s": "Large seafloor rupture caused by the 1956 Amorgos tsunamigenic earthquake, Greece",
-            "uri_s": "https://hal.science/hal-04770544v1",
-            "producedDateY_i": 2024,
-            "producedDateM_i": 11
-          }
-        ]
-      },
-      {
-        "dataset_doi": "10.17882/99212",
-        "dataset_title": "Near-bottom bathymetry and back-scatter data acquired with AUV IDEFX during the AMORGOS-22 cruise",
-        "repository": "SEANOE",
-        "landing_url": "https://www.seanoe.org/data/00880/99212/",
-        "landing_host": "seanoe.org",
-        "year": 2024,
-        "publications": [
-          {
-            "halId_s": "hal-04770544",
-            "title_s": "Large seafloor rupture caused by the 1956 Amorgos tsunamigenic earthquake, Greece",
-            "uri_s": "https://hal.science/hal-04770544v1",
-            "producedDateY_i": 2024,
-            "producedDateM_i": 11
-          }
-        ]
-      },
-      {
         "dataset_doi": "10.17882/97033",
         "dataset_title": "Sedimentary core CAS16-01PC dataset from CASEIS Cruise",
         "repository": "SEANOE",
@@ -4463,6 +4429,56 @@
             "uri_s": "https://hal.science/hal-04436131v1",
             "producedDateY_i": 2024,
             "producedDateM_i": 1
+          }
+        ]
+      }
+    ],
+    "2026|SEANOE": [
+      {
+        "dataset_doi": "10.17882/90284",
+        "dataset_title": "AMORGOS-23 ME70 bathymetry and back-scatter data",
+        "repository": "SEANOE",
+        "landing_url": "https://www.seanoe.org/data/00791/90284/",
+        "landing_host": "seanoe.org",
+        "year": 2026,
+        "publications": [
+          {
+            "halId_s": "hal-04770544",
+            "title_s": "Large seafloor rupture caused by the 1956 Amorgos tsunamigenic earthquake, Greece",
+            "uri_s": "https://hal.science/hal-04770544v1",
+            "producedDateY_i": 2024,
+            "producedDateM_i": 11
+          },
+          {
+            "halId_s": "hal-05897303",
+            "title_s": "Geometry, Segmentation, and Kinematics of the Active Amorgos Fault From High Resolution Multibeam Bathymetry",
+            "uri_s": "https://hal.science/hal-05897303v1",
+            "producedDateY_i": 2026,
+            "producedDateM_i": 12
+          }
+        ]
+      },
+      {
+        "dataset_doi": "10.17882/99212",
+        "dataset_title": "Near-bottom bathymetry and back-scatter data acquired with AUV IDEFX during the AMORGOS-22 cruise",
+        "repository": "SEANOE",
+        "landing_url": "https://www.seanoe.org/data/00880/99212/",
+        "landing_host": "seanoe.org",
+        "year": 2026,
+        "publications": [
+          {
+            "halId_s": "hal-04770544",
+            "title_s": "Large seafloor rupture caused by the 1956 Amorgos tsunamigenic earthquake, Greece",
+            "uri_s": "https://hal.science/hal-04770544v1",
+            "producedDateY_i": 2024,
+            "producedDateM_i": 11
+          },
+          {
+            "halId_s": "hal-05897303",
+            "title_s": "Geometry, Segmentation, and Kinematics of the Active Amorgos Fault From High Resolution Multibeam Bathymetry",
+            "uri_s": "https://hal.science/hal-05897303v1",
+            "producedDateY_i": 2026,
+            "producedDateM_i": 12
           }
         ]
       }
@@ -4625,7 +4641,7 @@
             "title_s": "Integrated high-resolution dataset of high-intensity European and Mediterranean flash floods",
             "uri_s": "https://hal.science/hal-01897110v1",
             "producedDateY_i": 2018,
-            "producedDateM_i": 11
+            "producedDateM_i": 12
           }
         ]
       }
@@ -4644,7 +4660,7 @@
             "title_s": "A high space–time resolution dataset linking meteorological forcing and hydro-sedimentary response in a mesoscale Mediterranean catchment (Auzon) of the Ardèche region, France",
             "uri_s": "https://hal.science/hal-01897114v1",
             "producedDateY_i": 2017,
-            "producedDateM_i": 11
+            "producedDateM_i": 12
           }
         ]
       },
@@ -4937,7 +4953,7 @@
       5,
       5,
       2,
-      2
+      4
     ],
     "series": [
       {
@@ -4991,7 +5007,7 @@
           0,
           0,
           0,
-          0
+          2
         ]
       },
       {
@@ -5176,7 +5192,7 @@
       }
     ],
     "period_kind": "month",
-    "datasets_in_year": 36,
+    "datasets_in_year": 38,
     "unknown_month": 0
   },
   "cell_details_months": {
@@ -5861,6 +5877,58 @@
         "month": 3
       }
     ],
+    "2026-12|SEANOE": [
+      {
+        "dataset_doi": "10.17882/90284",
+        "dataset_title": "AMORGOS-23 ME70 bathymetry and back-scatter data",
+        "repository": "SEANOE",
+        "landing_url": "https://www.seanoe.org/data/00791/90284/",
+        "landing_host": "seanoe.org",
+        "year": 2026,
+        "publications": [
+          {
+            "halId_s": "hal-04770544",
+            "title_s": "Large seafloor rupture caused by the 1956 Amorgos tsunamigenic earthquake, Greece",
+            "uri_s": "https://hal.science/hal-04770544v1",
+            "producedDateY_i": 2024,
+            "producedDateM_i": 11
+          },
+          {
+            "halId_s": "hal-05897303",
+            "title_s": "Geometry, Segmentation, and Kinematics of the Active Amorgos Fault From High Resolution Multibeam Bathymetry",
+            "uri_s": "https://hal.science/hal-05897303v1",
+            "producedDateY_i": 2026,
+            "producedDateM_i": 12
+          }
+        ],
+        "month": 12
+      },
+      {
+        "dataset_doi": "10.17882/99212",
+        "dataset_title": "Near-bottom bathymetry and back-scatter data acquired with AUV IDEFX during the AMORGOS-22 cruise",
+        "repository": "SEANOE",
+        "landing_url": "https://www.seanoe.org/data/00880/99212/",
+        "landing_host": "seanoe.org",
+        "year": 2026,
+        "publications": [
+          {
+            "halId_s": "hal-04770544",
+            "title_s": "Large seafloor rupture caused by the 1956 Amorgos tsunamigenic earthquake, Greece",
+            "uri_s": "https://hal.science/hal-04770544v1",
+            "producedDateY_i": 2024,
+            "producedDateM_i": 11
+          },
+          {
+            "halId_s": "hal-05897303",
+            "title_s": "Geometry, Segmentation, and Kinematics of the Active Amorgos Fault From High Resolution Multibeam Bathymetry",
+            "uri_s": "https://hal.science/hal-05897303v1",
+            "producedDateY_i": 2026,
+            "producedDateM_i": 12
+          }
+        ],
+        "month": 12
+      }
+    ],
     "2026-05|FDSN / seismic network": [
       {
         "dataset_doi": "10.7914/sn/hy",
@@ -5882,7 +5950,7 @@
       }
     ]
   },
-  "months_note": "Same dataset DOIs whose newest linking publication year is 2026, broken down by production month (producedDate_s / producedDateM_i; falls back to modifiedDate month when the notice only stores a year). 36 datasets in 2026. Click a segment to list datasets.",
+  "months_note": "Same dataset DOIs whose newest linking publication year is 2026, broken down by production month (producedDate_s / producedDateM_i; falls back to modifiedDate month when the notice only stores a year). 38 datasets in 2026. Click a segment to list datasets.",
   "segment_hint": "newest linking publication year",
   "months_segment_hint": "newest linking publication month"
 }

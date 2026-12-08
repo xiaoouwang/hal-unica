@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-07T21:53:04Z`  
+Generated: `2026-12-08T15:37:44Z`  
 Collection: `UNIV-COTEDAZUR`  
-Run window: `2026-12-07T21:53:03Z` → `2026-12-07T21:53:04Z`
+Run window: `2026-12-08T15:37:43Z` → `2026-12-08T15:37:44Z`
 
 ## Goal
 
@@ -53,16 +53,16 @@ repository root `README.md`.
 
 ## Counts (this run)
 
-- HAL notices with linked identifiers: **331**
-- Related tokens: **528**
-- Unique DOIs resolved: **401**
-- Publications with at least one dataset-repo landing: **166**
+- HAL notices with linked identifiers: **332**
+- Related tokens: **531**
+- Unique DOIs resolved: **402**
+- Publications with at least one dataset-repo landing: **167**
 - Misfiled dataset links (wrong HAL field): **73**
 - Publications with ≥1 misfiled dataset link: **54**
 
 ### Dataset DOIs by HAL source field
 
-- **`relatedData_s`**: 185
+- **`relatedData_s`**: 187
 - **`relatedPublication_s`**: 71
 - **`seeAlso_s`**: 3
 
@@ -72,7 +72,7 @@ repository root `README.md`.
 - **Recherche Data Gouv**: 60
 - **Journal DOI (10.1007)**: 31
 - **Journal DOI (10.1109)**: 20
-- **SEANOE**: 15
+- **SEANOE**: 17
 - **Sismer**: 11
 - **NAKALA**: 10
 - **Journal DOI (10.4000)**: 9
@@ -157,6 +157,7 @@ repository root `README.md`.
 - **PANGAEA**: 1
 - **Pensoft via Plazi**: 1
 - **Progedo-Adisp**: 1
+- **Rolling Deck to Repository (R2R) Program**: 1
 - **STScI/MAST**: 1
 - **University of Bristol data.bris**: 1
 
@@ -164,7 +165,7 @@ repository root `README.md`.
 
 - `zenodo.org`: 106
 - `entrepot.recherche.data.gouv.fr`: 48
-- `seanoe.org`: 15
+- `seanoe.org`: 17
 - `campagnes.flotteoceanographique.fr`: 11
 - `data.inrae.fr`: 10
 - `nakala.fr`: 10
