@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-08T15:38:28Z`  
+Generated: `2026-12-09T18:00:42Z`  
 Collection: `UNIV-BOURGOGNE`  
-Run window: `2026-12-08T15:38:27Z` → `2026-12-08T15:38:28Z`
+Run window: `2026-12-09T18:00:38Z` → `2026-12-09T18:00:42Z`
 
 ## Goal
 
@@ -53,9 +53,9 @@ repository root `README.md`.
 
 ## Counts (this run)
 
-- HAL notices with linked identifiers: **283**
-- Related tokens: **409**
-- Unique DOIs resolved: **322**
+- HAL notices with linked identifiers: **310**
+- Related tokens: **449**
+- Unique DOIs resolved: **328**
 - Publications with at least one dataset-repo landing: **162**
 - Misfiled dataset links (wrong HAL field): **33**
 - Publications with ≥1 misfiled dataset link: **32**
@@ -80,6 +80,7 @@ repository root `README.md`.
 - **Progedo-Adisp**: 9
 - **Journal DOI (10.1002)**: 7
 - **Figshare**: 6
+- **Unknown (DOI not in DataCite)**: 6
 - **Journal DOI (10.1016)**: 5
 - **Mendeley Data**: 5
 - **Australian Antarctic Data Centre**: 3

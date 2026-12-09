@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-08T15:37:44Z`  
+Generated: `2026-12-09T17:59:19Z`  
 Collection: `UNIV-COTEDAZUR`  
-Run window: `2026-12-08T15:37:43Z` → `2026-12-08T15:37:44Z`
+Run window: `2026-12-09T17:59:15Z` → `2026-12-09T17:59:19Z`
 
 ## Goal
 
@@ -53,9 +53,9 @@ repository root `README.md`.
 
 ## Counts (this run)
 
-- HAL notices with linked identifiers: **332**
-- Related tokens: **531**
-- Unique DOIs resolved: **402**
+- HAL notices with linked identifiers: **354**
+- Related tokens: **555**
+- Unique DOIs resolved: **406**
 - Publications with at least one dataset-repo landing: **167**
 - Misfiled dataset links (wrong HAL field): **73**
 - Publications with ≥1 misfiled dataset link: **54**
@@ -85,6 +85,7 @@ repository root `README.md`.
 - **Journal DOI (10.1093)**: 5
 - **Epos-France Seismological Data Center**: 4
 - **Figshare**: 4
+- **Unknown (DOI not in DataCite)**: 4
 - **DOI prefix 10.1101**: 3
 - **DOI prefix 10.22489**: 3
 - **Journal DOI (10.1038)**: 3

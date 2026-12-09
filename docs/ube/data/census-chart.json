@@ -538,7 +538,7 @@
         "publications": [
           {
             "halId_s": "halshs-05798412",
-            "title_s": "Former à la culture numérique, une opportunité pour les bibliothèques",
+            "title_s": "Former à la culture numérique, une opportunité pour les bibliothèques ?",
             "uri_s": "https://shs.hal.science/halshs-05798412v1",
             "producedDateY_i": 2015,
             "producedDateM_i": 3
@@ -993,14 +993,14 @@
             "title_s": "Subjective Quality Assessment of Foveated Omnidirectional Images in Virtual Reality",
             "uri_s": "https://hal.science/hal-05120194v1",
             "producedDateY_i": 2025,
-            "producedDateM_i": 5
+            "producedDateM_i": 12
           },
           {
             "halId_s": "hal-05120194",
             "title_s": "Subjective Quality Assessment of Foveated Omnidirectional Images in Virtual Reality",
             "uri_s": "https://hal.science/hal-05120194v1",
             "producedDateY_i": 2025,
-            "producedDateM_i": 5
+            "producedDateM_i": 12
           }
         ]
       },
@@ -2608,7 +2608,7 @@
             "title_s": "Agriculture, aquaculture et pêche : impacts des modes de production labellisés sur la biodiversité. Rapport scientifique de l'étude",
             "uri_s": "https://hal.inrae.fr/hal-05143887v1",
             "producedDateY_i": 2025,
-            "producedDateM_i": 10
+            "producedDateM_i": 12
           }
         ]
       },

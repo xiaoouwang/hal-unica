@@ -6,6 +6,80 @@
   },
   "publications": [
     {
+      "halId_s": "hal-05633888",
+      "uri_s": "https://hal.science/hal-05633888v1",
+      "title_s": "Untargeted metabolomic dataset of leaves from twenty-four accessions of wild and cultivated tomato plants",
+      "docType_s": "ART",
+      "doiId_s": "10.1016/j.dib.2026.112828",
+      "laboratories": [
+        "GAFL",
+        "INRAE",
+        "LAE",
+        "UL",
+        "ISA",
+        "UNS",
+        "CNRS",
+        "UniCA",
+        "BBV - UR 2106",
+        "UT"
+      ],
+      "modifiedDate_tdate": "2026-12-09T12:27:01Z",
+      "producedDateY_i": 2026,
+      "repositories": [
+        "Recherche Data Gouv"
+      ],
+      "datasets": [
+        {
+          "doi": "10.57745/QM0BOR",
+          "repository": "Recherche Data Gouv",
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/QM0BOR",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "Untargeted metabolomic dataset of leaves from twenty four accessions of wild and cultivated tomato plants",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
+      "halId_s": "hal-05114056",
+      "uri_s": "https://hal.science/hal-05114056v2",
+      "title_s": "Le Rhône aménagé vu du ciel. Constitution d'une base de données photographiques obliques pour documenter la trajectoire socio-environnementale du fleuve contemporain (1910-1960)",
+      "docType_s": "ART",
+      "doiId_s": "10.46298/dc.15880",
+      "laboratories": [
+        "EVS",
+        "ENS de Lyon",
+        "Mines Saint-Étienne MSE",
+        "IMT",
+        "UL2",
+        "UJML",
+        "INSA Lyon",
+        "INSA",
+        "UJM",
+        "UJM EPE"
+      ],
+      "modifiedDate_tdate": "2026-12-09T02:27:02Z",
+      "producedDateY_i": 2025,
+      "repositories": [
+        "NAKALA"
+      ],
+      "datasets": [
+        {
+          "doi": "10.34847/nkl.e63a22n9",
+          "repository": "NAKALA",
+          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+          "landing_url": "https://nakala.fr/10.34847/nkl.e63a22n9",
+          "landing_host": "nakala.fr",
+          "dataset_title": "Fichier de métadonnées enrichies d'une base de données photographiques obliques sur le fleuve Rhône et ses affluents (1919-1961)",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
       "halId_s": "hal-04214908",
       "uri_s": "https://hal.inrae.fr/hal-04214908v1",
       "title_s": "On the visual detection of non-natural records in streamflow time series: challenges and impacts",
@@ -23,7 +97,7 @@
         "IRD [Occitanie]",
         "IRD"
       ],
-      "modifiedDate_tdate": "2026-12-08T11:52:27Z",
+      "modifiedDate_tdate": "2026-12-09T02:21:56Z",
       "producedDateY_i": 2023,
       "repositories": [
         "Recherche Data Gouv"
@@ -73,43 +147,6 @@
           "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/J2A44Q",
           "landing_host": "entrepot.recherche.data.gouv.fr",
           "dataset_title": "Numerical simulation of rainfall and runoff driven erosion at the hillslope scale: four rainfall events on the Pradel plot",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-05114056",
-      "uri_s": "https://hal.science/hal-05114056v2",
-      "title_s": "Le Rhône aménagé vu du ciel. Constitution d'une base de données photographiques obliques pour documenter la trajectoire socio-environnementale du fleuve contemporain (1910-1960)",
-      "docType_s": "ART",
-      "doiId_s": "10.46298/dc.15880",
-      "laboratories": [
-        "EVS",
-        "ENS de Lyon",
-        "Mines Saint-Étienne MSE",
-        "IMT",
-        "UL2",
-        "UJML",
-        "INSA Lyon",
-        "INSA",
-        "UJM",
-        "UJM EPE"
-      ],
-      "modifiedDate_tdate": "2026-12-08T02:25:57Z",
-      "producedDateY_i": 2025,
-      "repositories": [
-        "NAKALA"
-      ],
-      "datasets": [
-        {
-          "doi": "10.34847/nkl.e63a22n9",
-          "repository": "NAKALA",
-          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-          "landing_url": "https://nakala.fr/10.34847/nkl.e63a22n9",
-          "landing_host": "nakala.fr",
-          "dataset_title": "Fichier de métadonnées enrichies d'une base de données photographiques obliques sur le fleuve Rhône et ses affluents (1919-1961)",
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false
@@ -369,43 +406,6 @@
           "landing_url": "https://nakala.fr/10.34847/nkl.6cae1i7s",
           "landing_host": "nakala.fr",
           "dataset_title": "Inventaire des doctorats honoris causa en France",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-05633888",
-      "uri_s": "https://hal.science/hal-05633888v1",
-      "title_s": "Untargeted metabolomic dataset of leaves from twenty-four accessions of wild and cultivated tomato plants",
-      "docType_s": "ART",
-      "doiId_s": "10.1016/j.dib.2026.112828",
-      "laboratories": [
-        "GAFL",
-        "INRAE",
-        "LAE",
-        "UL",
-        "ISA",
-        "UNS",
-        "CNRS",
-        "UniCA",
-        "BBV - UR 2106",
-        "UT"
-      ],
-      "modifiedDate_tdate": "2026-11-10T15:44:03Z",
-      "producedDateY_i": 2026,
-      "repositories": [
-        "Recherche Data Gouv"
-      ],
-      "datasets": [
-        {
-          "doi": "10.57745/QM0BOR",
-          "repository": "Recherche Data Gouv",
-          "publisher": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/QM0BOR",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "dataset_title": "Untargeted metabolomic dataset of leaves from twenty four accessions of wild and cultivated tomato plants",
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false
