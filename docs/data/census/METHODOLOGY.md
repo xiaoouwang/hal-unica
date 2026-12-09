@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-09T17:59:19Z`  
+Generated: `2026-12-09T23:26:59Z`  
 Collection: `UNIV-COTEDAZUR`  
-Run window: `2026-12-09T17:59:15Z` → `2026-12-09T17:59:19Z`
+Run window: `2026-12-09T23:26:58Z` → `2026-12-09T23:26:59Z`
 
 ## Goal
 
@@ -83,10 +83,9 @@ repository root `README.md`.
 - **arXiv**: 6
 - **FDSN / seismic network**: 5
 - **Journal DOI (10.1093)**: 5
+- **DOI prefix 10.1101**: 4
 - **Epos-France Seismological Data Center**: 4
 - **Figshare**: 4
-- **Unknown (DOI not in DataCite)**: 4
-- **DOI prefix 10.1101**: 3
 - **DOI prefix 10.22489**: 3
 - **Journal DOI (10.1038)**: 3
 - **Journal DOI (10.1137)**: 3
@@ -95,6 +94,7 @@ repository root `README.md`.
 - **Archimer (Ifremer publications)**: 2
 - **BIRA-IASB data**: 2
 - **CDS**: 2
+- **DOI prefix 10.1111**: 2
 - **DOI prefix 10.1287**: 2
 - **DOI prefix 10.23919**: 2
 - **DOI prefix 10.31223**: 2
@@ -115,14 +115,15 @@ repository root `README.md`.
 - **data.InDoRES**: 2
 - **Canal-U**: 1
 - **DACE**: 1
+- **DOI prefix 10.1021**: 1
 - **DOI prefix 10.1044**: 1
 - **DOI prefix 10.1051**: 1
 - **DOI prefix 10.1075**: 1
-- **DOI prefix 10.1111**: 1
 - **DOI prefix 10.1117**: 1
 - **DOI prefix 10.11606**: 1
 - **DOI prefix 10.1163**: 1
 - **DOI prefix 10.1177**: 1
+- **DOI prefix 10.1212**: 1
 - **DOI prefix 10.1504**: 1
 - **DOI prefix 10.1561**: 1
 - **DOI prefix 10.16995**: 1

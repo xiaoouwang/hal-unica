@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-09T18:00:42Z`  
+Generated: `2026-12-09T23:27:23Z`  
 Collection: `UNIV-BOURGOGNE`  
-Run window: `2026-12-09T18:00:38Z` → `2026-12-09T18:00:42Z`
+Run window: `2026-12-09T23:27:21Z` → `2026-12-09T23:27:23Z`
 
 ## Goal
 
@@ -74,18 +74,18 @@ repository root `README.md`.
 - **Journal DOI (10.4000)**: 24
 - **dataUBFC - Atelier de la donnée de Bourgogne-Franche-Comté**: 16
 - **Portail Data Inra**: 13
+- **Journal DOI (10.3917)**: 11
 - **Dryad**: 10
-- **Journal DOI (10.3917)**: 10
 - **Journal DOI (10.1007)**: 9
 - **Progedo-Adisp**: 9
 - **Journal DOI (10.1002)**: 7
 - **Figshare**: 6
-- **Unknown (DOI not in DataCite)**: 6
-- **Journal DOI (10.1016)**: 5
+- **Journal DOI (10.1016)**: 6
 - **Mendeley Data**: 5
+- **DOI prefix 10.1111**: 4
 - **Australian Antarctic Data Centre**: 3
 - **CIRAD Dataverse**: 3
-- **DOI prefix 10.1111**: 3
+- **DOI prefix 10.1515**: 3
 - **DOI prefix 10.3390**: 3
 - **Imagerie et Vision Artificielle**: 3
 - **Journal DOI (10.1093)**: 3
@@ -93,8 +93,8 @@ repository root `README.md`.
 - **Autorité de sûreté nucléaire et de radioprotection**: 2
 - **Centre interlangues : texte, image, langage**: 2
 - **Classiques Garnier**: 2
-- **DOI prefix 10.1515**: 2
 - **DOI prefix 10.25666**: 2
+- **DOI prefix 10.3389**: 2
 - **DOI prefix 10.37811**: 2
 - **Editions et presses universitaires de Reims**: 2
 - **GitHub**: 2
@@ -107,6 +107,7 @@ repository root `README.md`.
 - **Copernicus Climate Change Service (C3S) Climate Data Store (CDS)**: 1
 - **DOI prefix 10.1021**: 1
 - **DOI prefix 10.1046**: 1
+- **DOI prefix 10.1101**: 1
 - **DOI prefix 10.1128**: 1
 - **DOI prefix 10.1364**: 1
 - **DOI prefix 10.17504**: 1
@@ -115,7 +116,6 @@ repository root `README.md`.
 - **DOI prefix 10.24310**: 1
 - **DOI prefix 10.26820**: 1
 - **DOI prefix 10.33386**: 1
-- **DOI prefix 10.3389**: 1
 - **DOI prefix 10.33996**: 1
 - **DOI prefix 10.35381**: 1
 - **DOI prefix 10.3897**: 1
