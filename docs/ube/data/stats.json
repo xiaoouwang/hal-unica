@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:27:44Z",
+  "generated_at": "2026-12-10T19:50:26Z",
   "collection": "UNIV-BOURGOGNE",
   "collection_url": "https://hal.science/UNIV-BOURGOGNE",
   "harvest": {
@@ -341,6 +341,42 @@
       "NAKALA": 9
     },
     "publications": [
+      {
+        "halId_s": "hal-05444500",
+        "uri_s": "https://inria.hal.science/hal-05444500v1",
+        "title_s": "Gaussian Splatting Map Registration with Orthographic Bird's-Eye-View Renderings",
+        "docType_s": "COMM",
+        "doiId_s": null,
+        "laboratories": [
+          "TANGRAM",
+          "Inria",
+          "LORIA - ALGO",
+          "LORIA",
+          "UL",
+          "CNRS",
+          "ICB",
+          "UTBM",
+          "UBE"
+        ],
+        "modifiedDate_tdate": "2026-12-10T15:31:21Z",
+        "producedDateY_i": 2026,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/ESBF7R",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/ESBF7R",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Gaussian Splatting Map Registration with Orthographic Bird’s-Eye-View Renderings",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
       {
         "halId_s": "hal-05143887",
         "uri_s": "https://hal.inrae.fr/hal-05143887v1",
@@ -829,42 +865,6 @@
             "field": "seeAlso_s",
             "misfiled": false,
             "also_in_relatedData_s": true
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-05444500",
-        "uri_s": "https://inria.hal.science/hal-05444500v1",
-        "title_s": "Gaussian Splatting Map Registration with Orthographic Bird's-Eye-View Renderings",
-        "docType_s": "COMM",
-        "doiId_s": null,
-        "laboratories": [
-          "TANGRAM",
-          "Inria",
-          "LORIA - ALGO",
-          "LORIA",
-          "UL",
-          "CNRS",
-          "ICB",
-          "UTBM",
-          "UBE"
-        ],
-        "modifiedDate_tdate": "2026-11-24T12:06:00Z",
-        "producedDateY_i": 2026,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/ESBF7R",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/ESBF7R",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Gaussian Splatting Map Registration with Orthographic Bird’s-Eye-View Renderings",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
           }
         ]
       },
@@ -5309,7 +5309,7 @@
               "title_s": "Analysis of a non-LTE hypersonic spectrum of ethylene between 5880 and 6200 cm-1",
               "uri_s": "https://hal.science/hal-05767239v1",
               "producedDateY_i": 2026,
-              "producedDateM_i": 11
+              "producedDateM_i": 12
             }
           ]
         }
@@ -8118,8 +8118,8 @@
         1,
         1,
         7,
-        3,
-        0
+        2,
+        1
       ],
       "series": [
         {
@@ -8226,8 +8226,8 @@
             0,
             0,
             0,
-            1,
-            0
+            0,
+            1
           ]
         },
         {
@@ -8418,7 +8418,7 @@
           "month": 10
         }
       ],
-      "2026-11|Figshare": [
+      "2026-12|Figshare": [
         {
           "dataset_doi": "10.60893/figshare.jcp.32981894.v1",
           "dataset_title": "Supplement Number 1",
@@ -8432,10 +8432,10 @@
               "title_s": "Analysis of a non-LTE hypersonic spectrum of ethylene between 5880 and 6200 cm-1",
               "uri_s": "https://hal.science/hal-05767239v1",
               "producedDateY_i": 2026,
-              "producedDateM_i": 11
+              "producedDateM_i": 12
             }
           ],
-          "month": 11
+          "month": 12
         }
       ],
       "2026-09|Mendeley Data": [
