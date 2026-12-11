@@ -1,13 +1,13 @@
 university=ube collection=UNIV-BOURGOGNE site=docs/ube
-incremental census since=2026-12-08T19:50:08Z (existing pubs=310, doi cache=328)
-[2026-12-10T19:50:08Z] census start collection=UNIV-BOURGOGNE since=2026-12-08T19:50:08Z
+incremental census since=2026-12-09T01:33:27Z (existing pubs=310, doi cache=328)
+[2026-12-11T01:33:27Z] census start collection=UNIV-BOURGOGNE since=2026-12-09T01:33:27Z
 HAL publications with linked identifiers (merged): 310
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
   fetched this run: 26 (updated=26, inserted=0)
 link tokens: 449
 unique DOI candidates: 328
 DataCite cache hits: 328; to resolve: 0
-[2026-12-10T19:50:09Z] census done
+[2026-12-11T01:33:28Z] census done
 harvesting SOFTWARE deposits (full)
 listing publications with dataset + software (open science triptych)
 open science triptych publications=4
@@ -15,9 +15,9 @@ harvesting data papers (docSubType_s:DATAPAPER)
 updated dataset→publications index
 synced focus links → data/ube/links.jsonl (96 hits)
 harvesting institutional DataCite datasets (affiliation / ROR)
-[2026-12-10T19:50:14Z] datacite census start university=ube
+[2026-12-11T01:33:33Z] datacite census start university=ube
   query: (creators.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR contributors.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR creators.affiliation.name:"Université Bourgogne Europe" OR contributors.affiliation.name:"Université Bourgogne Europe" OR creators.affiliation.name:"Universite Bourgogne Europe" OR contributors.affiliation.name:"Universite Bourgogne Europe" OR creators.affiliation.name:"Université de Bourgogne" OR contributors.affiliation.name:"Université de Bourgogne" OR creators.affiliation.name:"Universite de Bourgogne" OR contributors.affiliation.name:"Universite de Bourgogne" OR creators.affiliation.name:"University of Burgundy" OR contributors.affiliation.name:"University of Burgundy") AND types.resourceTypeGeneral:Dataset
   DataCite numFound≈878
-  harvested unique DOIs=87
-DataCite datasets=87 also_on_hal=0 datacite_only=87
+  harvested unique DOIs=878
+DataCite datasets=878 also_on_hal=7 datacite_only=871
 wrote site → docs/ube/
