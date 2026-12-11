@@ -1,10 +1,10 @@
 {
-  "unique_datasets": 191,
+  "unique_datasets": 190,
   "publications_with_dataset": 162,
   "by_repository": {
     "Recherche Data Gouv": 83,
     "Zenodo": 35,
-    "NAKALA": 27,
+    "NAKALA": 26,
     "Portail Data Inra": 13,
     "Dryad": 9,
     "Figshare": 6,
@@ -141,7 +141,7 @@
       9,
       27,
       18,
-      14,
+      13,
       38,
       24
     ],
@@ -228,7 +228,7 @@
           0,
           19,
           1,
-          4,
+          3,
           3,
           0
         ]
@@ -724,23 +724,6 @@
     ],
     "2024|NAKALA": [
       {
-        "dataset_doi": "10.34847/nkl.8f0a0nm9/70868f81bfe0cfeee0dbd086ceb428ad913551e3",
-        "dataset_title": null,
-        "repository": "NAKALA",
-        "landing_url": null,
-        "landing_host": null,
-        "year": 2024,
-        "publications": [
-          {
-            "halId_s": "hal-05409059",
-            "title_s": "Bilan scientifique annuel : L’habitat de l’âge du Bronze à La Tène ancienne en Hauts-de-France",
-            "uri_s": "https://hal.science/hal-05409059v1",
-            "producedDateY_i": 2024,
-            "producedDateM_i": 10
-          }
-        ]
-      },
-      {
         "dataset_doi": "10.34847/nkl.929ax2kn",
         "dataset_title": null,
         "repository": "NAKALA",
@@ -770,7 +753,7 @@
             "title_s": "Bilan scientifique annuel : L’habitat de l’âge du Bronze à La Tène ancienne en Hauts-de-France",
             "uri_s": "https://hal.science/hal-05409059v1",
             "producedDateY_i": 2024,
-            "producedDateM_i": 10
+            "producedDateM_i": 12
           }
         ]
       },
@@ -2483,7 +2466,7 @@
             "title_s": "La topographie de Sens et de Troyes durant l’Antiquité tardive",
             "uri_s": "https://hal.science/hal-05376427v1",
             "producedDateY_i": 2025,
-            "producedDateM_i": 10
+            "producedDateM_i": 12
           }
         ]
       },
@@ -2500,7 +2483,7 @@
             "title_s": "La topographie de Sens et de Troyes durant l’Antiquité tardive",
             "uri_s": "https://hal.science/hal-05376427v1",
             "producedDateY_i": 2025,
-            "producedDateM_i": 10
+            "producedDateM_i": 12
           }
         ]
       },

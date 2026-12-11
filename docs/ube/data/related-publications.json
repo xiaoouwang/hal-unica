@@ -6,6 +6,88 @@
   },
   "publications": [
     {
+      "halId_s": "hal-05409059",
+      "uri_s": "https://hal.science/hal-05409059v1",
+      "title_s": "Bilan scientifique annuel : L’habitat de l’âge du Bronze à La Tène ancienne en Hauts-de-France",
+      "docType_s": "REPORT",
+      "doiId_s": "10.34847/nkl.8f0a0nm9",
+      "laboratories": [
+        "HALMA",
+        "CNRS",
+        "MC",
+        "DAP-DA",
+        "Inrap",
+        "ARTeHiS",
+        "MCC",
+        "UB",
+        "TRACES",
+        "EHESS"
+      ],
+      "modifiedDate_tdate": "2026-12-11T10:41:58Z",
+      "producedDateY_i": 2024,
+      "repositories": [
+        "NAKALA"
+      ],
+      "datasets": [
+        {
+          "doi": "10.34847/nkl.8f0a0nm9",
+          "repository": "NAKALA",
+          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+          "landing_url": "https://nakala.fr/10.34847/nkl.8f0a0nm9",
+          "landing_host": "nakala.fr",
+          "dataset_title": "Bilan scientifique 2024 : L’habitat de l’âge du Bronze à La Tène ancienne en Hauts-de-France",
+          "field": "relatedPublication_s",
+          "misfiled": true,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
+      "halId_s": "hal-05376427",
+      "uri_s": "https://hal.science/hal-05376427v1",
+      "title_s": "La topographie de Sens et de Troyes durant l’Antiquité tardive",
+      "docType_s": "ART",
+      "doiId_s": "10.4000/15h4c",
+      "laboratories": [
+        "Inrap",
+        "ARTeHiS",
+        "MCC",
+        "CNRS",
+        "UBE",
+        "LCE",
+        "UMLP"
+      ],
+      "modifiedDate_tdate": "2026-12-11T10:31:48Z",
+      "producedDateY_i": 2025,
+      "repositories": [
+        "NAKALA"
+      ],
+      "datasets": [
+        {
+          "doi": "10.34847/nkl.b95e19i1",
+          "repository": "NAKALA",
+          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+          "landing_url": "https://nakala.fr/10.34847/nkl.b95e19i1",
+          "landing_host": "nakala.fr",
+          "dataset_title": "Annexe 1 – Sens (Yonne, France) : liste des occupations et indices d’occupation du Haut-Empire et de l’Antiquité tardive",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        },
+        {
+          "doi": "10.34847/nkl.c63e7q0t",
+          "repository": "NAKALA",
+          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+          "landing_url": "https://nakala.fr/10.34847/nkl.c63e7q0t",
+          "landing_host": "nakala.fr",
+          "dataset_title": "Annexe 2 – Troyes (Aube, Grand Est) : inventaire des occupations et indices d’occupation du Haut-Empire et de l’Antiquité tardive",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
       "halId_s": "hal-05444500",
       "uri_s": "https://inria.hal.science/hal-05444500v1",
       "title_s": "Gaussian Splatting Map Registration with Orthographic Bird's-Eye-View Renderings",
@@ -971,99 +1053,6 @@
           "dataset_title": "Replication Data for: Nguyen et al. Reduction in PLANT DEFENSIN 1 results in increased resistance to pathogens and zinc toxicity",
           "field": "relatedData_s",
           "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-05376427",
-      "uri_s": "https://hal.science/hal-05376427v1",
-      "title_s": "La topographie de Sens et de Troyes durant l’Antiquité tardive",
-      "docType_s": "ART",
-      "doiId_s": "10.4000/15h4c",
-      "laboratories": [
-        "Inrap",
-        "ARTeHiS",
-        "MCC",
-        "CNRS",
-        "UBE",
-        "LCE",
-        "UMLP"
-      ],
-      "modifiedDate_tdate": "2026-10-20T17:16:02Z",
-      "producedDateY_i": 2025,
-      "repositories": [
-        "NAKALA"
-      ],
-      "datasets": [
-        {
-          "doi": "10.34847/nkl.b95e19i1",
-          "repository": "NAKALA",
-          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-          "landing_url": "https://nakala.fr/10.34847/nkl.b95e19i1",
-          "landing_host": "nakala.fr",
-          "dataset_title": "Annexe 1 – Sens (Yonne, France) : liste des occupations et indices d’occupation du Haut-Empire et de l’Antiquité tardive",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        },
-        {
-          "doi": "10.34847/nkl.c63e7q0t",
-          "repository": "NAKALA",
-          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-          "landing_url": "https://nakala.fr/10.34847/nkl.c63e7q0t",
-          "landing_host": "nakala.fr",
-          "dataset_title": "Annexe 2 – Troyes (Aube, Grand Est) : inventaire des occupations et indices d’occupation du Haut-Empire et de l’Antiquité tardive",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-05409059",
-      "uri_s": "https://hal.science/hal-05409059v1",
-      "title_s": "Bilan scientifique annuel : L’habitat de l’âge du Bronze à La Tène ancienne en Hauts-de-France",
-      "docType_s": "REPORT",
-      "doiId_s": "10.34847/nkl.8f0a0nm9",
-      "laboratories": [
-        "HALMA",
-        "CNRS",
-        "MC",
-        "DAP-DA",
-        "Inrap",
-        "ARTeHiS",
-        "MCC",
-        "UB",
-        "TRACES",
-        "EHESS"
-      ],
-      "modifiedDate_tdate": "2026-10-20T17:16:02Z",
-      "producedDateY_i": 2024,
-      "repositories": [
-        "NAKALA"
-      ],
-      "datasets": [
-        {
-          "doi": "10.34847/nkl.8f0a0nm9",
-          "repository": "NAKALA",
-          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-          "landing_url": "https://nakala.fr/10.34847/nkl.8f0a0nm9",
-          "landing_host": "nakala.fr",
-          "dataset_title": "Bilan scientifique 2024 : L’habitat de l’âge du Bronze à La Tène ancienne en Hauts-de-France",
-          "field": "relatedPublication_s",
-          "misfiled": true,
-          "also_in_relatedData_s": false
-        },
-        {
-          "doi": "10.34847/nkl.8f0a0nm9/70868f81bfe0cfeee0dbd086ceb428ad913551e3",
-          "repository": "NAKALA",
-          "publisher": null,
-          "landing_url": null,
-          "landing_host": null,
-          "dataset_title": null,
-          "field": "seeAlso_s",
-          "misfiled": true,
           "also_in_relatedData_s": false
         }
       ]

@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-11T01:33:28Z`  
+Generated: `2026-12-11T21:00:11Z`  
 Collection: `UNIV-BOURGOGNE`  
-Run window: `2026-12-11T01:33:27Z` → `2026-12-11T01:33:28Z`
+Run window: `2026-12-11T21:00:10Z` → `2026-12-11T21:00:11Z`
 
 ## Goal
 
@@ -54,23 +54,23 @@ repository root `README.md`.
 ## Counts (this run)
 
 - HAL notices with linked identifiers: **310**
-- Related tokens: **449**
-- Unique DOIs resolved: **328**
+- Related tokens: **448**
+- Unique DOIs resolved: **327**
 - Publications with at least one dataset-repo landing: **162**
-- Misfiled dataset links (wrong HAL field): **33**
+- Misfiled dataset links (wrong HAL field): **32**
 - Publications with ≥1 misfiled dataset link: **32**
 
 ### Dataset DOIs by HAL source field
 
 - **`relatedData_s`**: 179
 - **`relatedPublication_s`**: 31
-- **`seeAlso_s`**: 7
+- **`seeAlso_s`**: 6
 
 ### By repository (DOI evidence)
 
 - **Recherche Data Gouv**: 104
 - **Zenodo**: 36
-- **NAKALA**: 28
+- **NAKALA**: 27
 - **Journal DOI (10.4000)**: 24
 - **dataUBFC - Atelier de la donnée de Bourgogne-Franche-Comté**: 16
 - **Portail Data Inra**: 13

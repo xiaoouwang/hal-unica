@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:33:28Z",
+  "generated_at": "2026-12-11T21:00:11Z",
   "collection": "UNIV-BOURGOGNE",
   "hal_api": "https://api.archives-ouvertes.fr/search/UNIV-BOURGOGNE/",
   "hal_query": "(relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)",
@@ -9,11 +9,11 @@
     "seeAlso_s"
   ],
   "expected_dataset_field": "relatedData_s",
-  "since": "2026-12-09T01:33:27Z",
-  "watermark_modified": "2026-12-10T15:32:00Z",
+  "since": "2026-12-09T21:00:10Z",
+  "watermark_modified": "2026-12-11T10:41:58Z",
   "datacite_api": "https://api.datacite.org/dois/{doi}",
-  "started_at": "2026-12-11T01:33:27Z",
-  "finished_at": "2026-12-11T01:33:28Z",
+  "started_at": "2026-12-11T21:00:10Z",
+  "finished_at": "2026-12-11T21:00:11Z",
   "artifacts": {
     "publications_jsonl": "data/ube/census/publications_related_data.jsonl",
     "doi_resolutions_jsonl": "data/ube/census/doi_resolutions.jsonl",
@@ -25,14 +25,14 @@
   "log_path": "logs/ube-census.log",
   "counts": {
     "hal_publications_with_relatedData": 310,
-    "related_tokens": 449,
-    "unique_dois": 328,
-    "pubs_fetched": 26,
-    "pubs_updated": 26,
+    "related_tokens": 448,
+    "unique_dois": 327,
+    "pubs_fetched": 16,
+    "pubs_updated": 16,
     "pubs_inserted": 0,
     "dois_resolved_live": 0,
-    "dois_from_cache": 328,
-    "misfiled_dataset_links": 33,
+    "dois_from_cache": 327,
+    "misfiled_dataset_links": 32,
     "publications_with_misfiled_dataset_link": 32
   },
   "method": [

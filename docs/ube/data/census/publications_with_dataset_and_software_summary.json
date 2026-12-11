@@ -2,8 +2,8 @@
   "university_id": "ube",
   "collection": "UNIV-BOURGOGNE",
   "query": "relatedData_s:* OR relatedSoftware_s:* OR relatedPublication_s:* OR swhidId_s:* OR softCodeRepository_s:* OR docType_s:SOFTWARE",
-  "started_at": "2026-12-11T01:33:28Z",
-  "finished_at": "2026-12-11T01:33:32Z",
+  "started_at": "2026-12-11T21:00:11Z",
+  "finished_at": "2026-12-11T21:00:15Z",
   "publications": 4,
   "with_typed_relatedData_and_relatedSoftware": 3,
   "by_hub": {
