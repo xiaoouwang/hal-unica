@@ -1,10 +1,47 @@
 {
-  "publication_count": 47,
+  "publication_count": 48,
   "by_repository": {
-    "Recherche Data Gouv": 38,
+    "Recherche Data Gouv": 39,
     "NAKALA": 9
   },
   "publications": [
+    {
+      "halId_s": "hal-05708417",
+      "uri_s": "https://hal.science/hal-05708417v1",
+      "title_s": "Le début du Néolithique moyen en Provence occidentale : vers un phasage chronologique des productions matérielles céramiques et lithiques du 5e millénaire avant notre ère",
+      "docType_s": "ART",
+      "doiId_s": "10.4000/16m8a",
+      "laboratories": [
+        "Inrap",
+        "LAMPEA",
+        "AMU",
+        "CNRS",
+        "MC",
+        "ASM",
+        "UMPV",
+        "Inrap, Nîmes",
+        "TRACES",
+        "EHESS"
+      ],
+      "modifiedDate_tdate": "2026-12-13T18:48:03Z",
+      "producedDateY_i": 2026,
+      "repositories": [
+        "NAKALA"
+      ],
+      "datasets": [
+        {
+          "doi": "10.34847/nkl.f3e98xlq",
+          "repository": "NAKALA",
+          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+          "landing_url": "https://nakala.fr/10.34847/nkl.f3e98xlq",
+          "landing_host": "nakala.fr",
+          "dataset_title": "La céramique du début du Néolithique moyen en Provence occidentale : matériaux exploités et dégraissants",
+          "field": "relatedPublication_s",
+          "misfiled": true,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
     {
       "halId_s": "hal-05114056",
       "uri_s": "https://hal.science/hal-05114056v2",
@@ -786,43 +823,6 @@
       ]
     },
     {
-      "halId_s": "hal-05708417",
-      "uri_s": "https://hal.science/hal-05708417v1",
-      "title_s": "Le début du Néolithique moyen en Provence occidentale : vers un phasage chronologique des productions matérielles céramiques et lithiques du 5e millénaire avant notre ère",
-      "docType_s": "ART",
-      "doiId_s": "10.4000/16m8a",
-      "laboratories": [
-        "Inrap",
-        "LAMPEA",
-        "AMU",
-        "CNRS",
-        "MC",
-        "ASM",
-        "UMPV",
-        "Inrap, Nîmes",
-        "TRACES",
-        "EHESS"
-      ],
-      "modifiedDate_tdate": "2026-10-20T17:16:02Z",
-      "producedDateY_i": 2026,
-      "repositories": [
-        "NAKALA"
-      ],
-      "datasets": [
-        {
-          "doi": "10.34847/nkl.f3e98xlq",
-          "repository": "NAKALA",
-          "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-          "landing_url": "https://nakala.fr/10.34847/nkl.f3e98xlq",
-          "landing_host": "nakala.fr",
-          "dataset_title": "La céramique du début du Néolithique moyen en Provence occidentale : matériaux exploités et dégraissants",
-          "field": "relatedPublication_s",
-          "misfiled": true,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
       "halId_s": "hal-05739203",
       "uri_s": "https://hal.science/hal-05739203v3",
       "title_s": "Automatiser l’évaluation de la complétude des notifications d’alerte à la population : enjeux et applications",
@@ -1145,6 +1145,41 @@
           "dataset_title": "LIARArg: A dataset for fake news detection enhanced by argumentative features",
           "field": "relatedData_s",
           "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
+      "halId_s": "hal-02928114",
+      "uri_s": "https://hal.inrae.fr/hal-02928114v1",
+      "title_s": "Aphid infestation differently affects the defences of nitrate-fed and nitrogen-fixing Medicago truncatula and alters symbiotic nitrogen fixation",
+      "docType_s": "ART",
+      "doiId_s": "10.1098/rspb.2020.1493",
+      "laboratories": [
+        "ISA",
+        "UNS",
+        "CNRS",
+        "INRAE",
+        "UniCA",
+        "IGEPP",
+        "UR",
+        "Institut Agro"
+      ],
+      "modifiedDate_tdate": "2026-09-29T11:12:38Z",
+      "producedDateY_i": 2020,
+      "repositories": [
+        "Recherche Data Gouv"
+      ],
+      "datasets": [
+        {
+          "doi": "10.57745/WGBWYO",
+          "repository": "Recherche Data Gouv",
+          "publisher": null,
+          "landing_url": null,
+          "landing_host": null,
+          "dataset_title": null,
+          "field": "relatedPublication_s",
+          "misfiled": true,
           "also_in_relatedData_s": false
         }
       ]
