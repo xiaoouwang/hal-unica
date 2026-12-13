@@ -1,13 +1,13 @@
 university=ube collection=UNIV-BOURGOGNE site=docs/ube
-incremental census since=2026-12-10T19:46:27Z (existing pubs=310, doi cache=327)
-[2026-12-12T19:46:27Z] census start collection=UNIV-BOURGOGNE since=2026-12-10T19:46:27Z
+incremental census since=2026-12-11T00:07:30Z (existing pubs=310, doi cache=327)
+[2026-12-13T00:07:30Z] census start collection=UNIV-BOURGOGNE since=2026-12-11T00:07:30Z
 HAL publications with linked identifiers (merged): 310
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
   fetched this run: 2 (updated=2, inserted=0)
 link tokens: 448
 unique DOI candidates: 327
 DataCite cache hits: 327; to resolve: 0
-[2026-12-12T19:46:28Z] census done
+[2026-12-13T00:07:31Z] census done
 harvesting SOFTWARE deposits (full)
 listing publications with dataset + software (open science triptych)
 open science triptych publications=4
@@ -15,7 +15,7 @@ harvesting data papers (docSubType_s:DATAPAPER)
 updated dataset→publications index
 synced focus links → data/ube/links.jsonl (96 hits)
 harvesting institutional DataCite datasets (affiliation / ROR)
-[2026-12-12T19:46:33Z] datacite census start university=ube
+[2026-12-13T00:07:36Z] datacite census start university=ube
   query: (creators.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR contributors.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR creators.affiliation.name:"Université Bourgogne Europe" OR contributors.affiliation.name:"Université Bourgogne Europe" OR creators.affiliation.name:"Universite Bourgogne Europe" OR contributors.affiliation.name:"Universite Bourgogne Europe" OR creators.affiliation.name:"Université de Bourgogne" OR contributors.affiliation.name:"Université de Bourgogne" OR creators.affiliation.name:"Universite de Bourgogne" OR contributors.affiliation.name:"Universite de Bourgogne" OR creators.affiliation.name:"University of Burgundy" OR contributors.affiliation.name:"University of Burgundy") AND types.resourceTypeGeneral:Dataset
   DataCite numFound≈880
   harvested unique DOIs=880
