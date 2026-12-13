@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-13T00:07:31Z`  
+Generated: `2026-12-13T19:09:56Z`  
 Collection: `UNIV-BOURGOGNE`  
-Run window: `2026-12-13T00:07:30Z` → `2026-12-13T00:07:31Z`
+Run window: `2026-12-13T19:08:59Z` → `2026-12-13T19:09:55Z`
 
 ## Goal
 
@@ -53,80 +53,45 @@ repository root `README.md`.
 
 ## Counts (this run)
 
-- HAL notices with linked identifiers: **310**
-- Related tokens: **448**
-- Unique DOIs resolved: **327**
-- Publications with at least one dataset-repo landing: **162**
-- Misfiled dataset links (wrong HAL field): **32**
-- Publications with ≥1 misfiled dataset link: **32**
+- HAL notices with linked identifiers: **285**
+- Related tokens: **414**
+- Unique DOIs resolved: **323**
+- Publications with at least one dataset-repo landing: **160**
+- Misfiled dataset links (wrong HAL field): **31**
+- Publications with ≥1 misfiled dataset link: **31**
 
 ### Dataset DOIs by HAL source field
 
-- **`relatedData_s`**: 179
-- **`relatedPublication_s`**: 31
+- **`relatedData_s`**: 178
+- **`relatedPublication_s`**: 30
 - **`seeAlso_s`**: 6
 
 ### By repository (DOI evidence)
 
-- **Recherche Data Gouv**: 104
-- **Zenodo**: 36
-- **NAKALA**: 27
-- **Journal DOI (10.4000)**: 24
+- **Unknown (DOI not in DataCite)**: 104
+- **Recherche Data Gouv**: 100
+- **Zenodo**: 35
+- **NAKALA**: 26
 - **dataUBFC - Atelier de la donnée de Bourgogne-Franche-Comté**: 16
 - **Portail Data Inra**: 13
-- **Journal DOI (10.3917)**: 11
 - **Dryad**: 10
-- **Journal DOI (10.1007)**: 9
 - **Progedo-Adisp**: 9
-- **Journal DOI (10.1002)**: 7
 - **Figshare**: 6
-- **Journal DOI (10.1016)**: 6
 - **Mendeley Data**: 5
-- **DOI prefix 10.1111**: 4
 - **Australian Antarctic Data Centre**: 3
 - **CIRAD Dataverse**: 3
-- **DOI prefix 10.1515**: 3
-- **DOI prefix 10.3390**: 3
 - **Imagerie et Vision Artificielle**: 3
-- **Journal DOI (10.1093)**: 3
 - **Agroscope**: 2
 - **Autorité de sûreté nucléaire et de radioprotection**: 2
 - **Centre interlangues : texte, image, langage**: 2
 - **Classiques Garnier**: 2
-- **DOI prefix 10.25666**: 2
-- **DOI prefix 10.3389**: 2
-- **DOI prefix 10.37811**: 2
 - **Editions et presses universitaires de Reims**: 2
 - **GitHub**: 2
 - **INRAE (prefix 10.15454)**: 2
-- **Journal DOI (10.1109)**: 2
-- **Journal DOI (10.1371)**: 2
 - **Laboratoire Chrono-environnement (UMR 6249)**: 2
 - **arXiv**: 2
 - **AU/AADC > Australian Antarctic Data Centre, Australia**: 1
 - **Copernicus Climate Change Service (C3S) Climate Data Store (CDS)**: 1
-- **DOI prefix 10.1021**: 1
-- **DOI prefix 10.1046**: 1
-- **DOI prefix 10.1101**: 1
-- **DOI prefix 10.1128**: 1
-- **DOI prefix 10.1364**: 1
-- **DOI prefix 10.17504**: 1
-- **DOI prefix 10.18485**: 1
-- **DOI prefix 10.20870**: 1
-- **DOI prefix 10.24310**: 1
-- **DOI prefix 10.26820**: 1
-- **DOI prefix 10.33386**: 1
-- **DOI prefix 10.33996**: 1
-- **DOI prefix 10.35381**: 1
-- **DOI prefix 10.3897**: 1
-- **DOI prefix 10.4324**: 1
-- **DOI prefix 10.46298**: 1
-- **DOI prefix 10.5194**: 1
-- **DOI prefix 10.52497**: 1
-- **DOI prefix 10.57088**: 1
-- **DOI prefix 10.7220**: 1
-- **Journal DOI (10.1017)**: 1
-- **Journal DOI (10.1038)**: 1
 - **KIT publications**: 1
 - **Laboratoire Chrono-environnement**: 1
 - **OSF**: 1
@@ -137,8 +102,8 @@ repository root `README.md`.
 
 ### By landing host
 
-- `entrepot.recherche.data.gouv.fr`: 77
-- `zenodo.org`: 36
+- `entrepot.recherche.data.gouv.fr`: 78
+- `zenodo.org`: 35
 - `nakala.fr`: 26
 - `search-data.ubfc.fr`: 26
 - `data.inrae.fr`: 21

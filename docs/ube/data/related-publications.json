@@ -1,8 +1,8 @@
 {
-  "publication_count": 96,
+  "publication_count": 95,
   "by_repository": {
     "Recherche Data Gouv": 87,
-    "NAKALA": 9
+    "NAKALA": 8
   },
   "publications": [
     {
@@ -483,43 +483,6 @@
       ]
     },
     {
-      "halId_s": "hal-04529211",
-      "uri_s": "https://hal.science/hal-04529211v1",
-      "title_s": "L’habitat groupé laténien de Verdun-sur-le-Doubs : rapport de fouille programmée 2023 dans le cadre du PCR «La confluence Saône/Doubs à l’âge du fer»",
-      "docType_s": "REPORT",
-      "doiId_s": null,
-      "laboratories": [
-        "LCE",
-        "CNRS",
-        "UMLP",
-        "UFC - UFR SLHS",
-        "Inrap",
-        "EVEHA",
-        "ArScAn",
-        "UP1",
-        "UP8",
-        "UPN"
-      ],
-      "modifiedDate_tdate": "2026-11-27T13:58:01Z",
-      "producedDateY_i": 2024,
-      "repositories": [
-        "NAKALA"
-      ],
-      "datasets": [
-        {
-          "doi": "10.34847/nkl.929ax2kn",
-          "repository": "NAKALA",
-          "publisher": null,
-          "landing_url": null,
-          "landing_host": null,
-          "dataset_title": null,
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
       "halId_s": "hal-03534007",
       "uri_s": "https://hal.inrae.fr/hal-03534007v1",
       "title_s": "Key questions for next-generation of biomonitoring",
@@ -902,38 +865,38 @@
       ]
     },
     {
-      "halId_s": "hal-04612748",
-      "uri_s": "https://hal.inrae.fr/hal-04612748v1",
-      "title_s": "Wheat dwarfing reshapes plant and fungal development in arbuscular mycorrhizal symbiosis",
-      "docType_s": "ART",
-      "doiId_s": "10.1007/s00572-024-01150-y",
+      "halId_s": "hal-05360307",
+      "uri_s": "https://hal.inrae.fr/hal-05360307v1",
+      "title_s": "Sphingolipid-driven interleaflet coupling orchestrates Rho-GTPase recruitment to nanodomains for signal activation in plants",
+      "docType_s": "UNDEFINED",
+      "doiId_s": "10.1101/2025.11.06.686946",
       "laboratories": [
-        "ISYEB",
-        "MNHN",
-        "EPHE",
-        "PSL",
-        "SU",
-        "CNRS",
-        "UA",
+        "LBM",
         "UB",
-        "UBFC",
-        "INRAE"
+        "CNRS",
+        "IPSIM",
+        "INRAE",
+        "Institut Agro",
+        "UM",
+        "MEDyC",
+        "URCA",
+        "RDP"
       ],
-      "modifiedDate_tdate": "2026-10-23T12:31:52Z",
-      "producedDateY_i": 2024,
+      "modifiedDate_tdate": "2026-10-23T12:34:59Z",
+      "producedDateY_i": 2025,
       "repositories": [
         "Recherche Data Gouv"
       ],
       "datasets": [
         {
-          "doi": "10.57745/R1QHIL",
+          "doi": "10.57745/OLFFXJ",
           "repository": "Recherche Data Gouv",
-          "publisher": null,
-          "landing_url": null,
-          "landing_host": null,
-          "dataset_title": null,
-          "field": "relatedPublication_s",
-          "misfiled": true,
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/OLFFXJ",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "Data for all figures of the publication: \"The very-long acyl-chain of sphingolipids orchestrates Rho-GTPase recruitment to nanodomains for auxin signal activation in plants\".",
+          "field": "relatedData_s",
+          "misfiled": false,
           "also_in_relatedData_s": false
         }
       ]
