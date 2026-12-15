@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:47:53Z",
+  "generated_at": "2026-12-15T05:07:28Z",
   "collection": "UNIV-BOURGOGNE",
   "collection_url": "https://hal.science/UNIV-BOURGOGNE",
   "harvest": {
@@ -341,6 +341,422 @@
       "NAKALA": 9
     },
     "publications": [
+      {
+        "halId_s": "hal-05221870",
+        "uri_s": "https://hal.science/hal-05221870v2",
+        "title_s": "Enquête sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
+        "docType_s": "REPORT",
+        "doiId_s": null,
+        "laboratories": [
+          "Comue de Toulouse",
+          "ADBU",
+          "UBE",
+          "dat@UBFC",
+          "UTBM",
+          "SUPMICROTECH - ENSMM",
+          "BSB",
+          "Institut Agro",
+          "UMLP",
+          "UPPA"
+        ],
+        "modifiedDate_tdate": "2026-12-14T14:17:26Z",
+        "producedDateY_i": 2025,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/JYWUIY",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/JYWUIY",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Données de l'enquête ADBU sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-05170289",
+        "uri_s": "https://hal.science/hal-05170289v1",
+        "title_s": "Être archiviste et militante ? La construction d'une mémoire lesbienne à partir d'archives du web",
+        "docType_s": "COMM",
+        "doiId_s": null,
+        "laboratories": [
+          "UB",
+          "dat@UBFC",
+          "UTBM",
+          "SUPMICROTECH - ENSMM",
+          "BSB",
+          "UBFC",
+          "Institut Agro",
+          "UMLP"
+        ],
+        "modifiedDate_tdate": "2026-12-14T14:15:53Z",
+        "producedDateY_i": 2022,
+        "repositories": [
+          "NAKALA"
+        ],
+        "datasets": [
+          {
+            "doi": "10.34847/nkl.9effky97",
+            "repository": "NAKALA",
+            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+            "landing_url": "https://nakala.fr/10.34847/nkl.9effky97",
+            "landing_host": "nakala.fr",
+            "dataset_title": "Sites web militants lesbiens francophones et analyse de la qualité de leur archivage",
+            "field": "relatedPublication_s",
+            "misfiled": true,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-02043246",
+        "uri_s": "https://agroparistech.hal.science/hal-02043246v1",
+        "title_s": "Relating transformation process, eco-design, composition and sensory quality in cheeses using PO2 ontology",
+        "docType_s": "ART",
+        "doiId_s": "10.1016/j.idairyj.2019.01.003",
+        "laboratories": [
+          "GMPA",
+          "INRA",
+          "MIA-Paris",
+          "CSGA",
+          "UB",
+          "CNRS",
+          "URTAL"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:51:09Z",
+        "producedDateY_i": 2019,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.15454/XSVVBW",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/XSVVBW",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "PO² Process and Observation Ontology",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-05070613",
+        "uri_s": "https://hal.inrae.fr/hal-05070613v1",
+        "title_s": "Metagenomics reveals contrasted responses of microbial communities to wheat straw amendment in cropland and grassland soils",
+        "docType_s": "ART",
+        "doiId_s": "10.1038/s41598-025-98903-2",
+        "laboratories": [
+          "INRAE",
+          "Institut Agro",
+          "UBE",
+          "MaIAGE",
+          "P3F",
+          "ECOSYS"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:49:39Z",
+        "producedDateY_i": 2025,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/OMJUXC",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/OMJUXC",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Data for Metagenomics reveals contrasted responses of microbial communities to wheat straw amendment in cropland and grassland soils",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          },
+          {
+            "doi": "10.57745/HXN1XT",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/HXN1XT",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Analysis report and associated Rmarkdown for Metagenomics reveals contrasted responses of microbial communities to wheat straw amendment in cropland and grassland soils",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          },
+          {
+            "doi": "10.57745/RXJXHW",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/RXJXHW",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Additional figures for analysis report",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-05674166",
+        "uri_s": "https://institut-agro-dijon.hal.science/hal-05674166v1",
+        "title_s": "A dataset of in vitro aroma release kinetics performed with Proton Transfer Reaction-Time of Flight- Mass Spectrometry (PTR-ToF-MS)",
+        "docType_s": "ART",
+        "doiId_s": "10.1016/j.dib.2026.112994",
+        "laboratories": [
+          "CSGA",
+          "CNRS",
+          "INRAE",
+          "Institut Agro",
+          "UBE",
+          "FFOPP",
+          "SayFood"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:48:14Z",
+        "producedDateY_i": 2026,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/GVXDND",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/GVXDND",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Dataset of aroma release in vitro (Digimouth)",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-04197618",
+        "uri_s": "https://hal.inrae.fr/hal-04197618v1",
+        "title_s": "PO2/TransformON, an ontology for data integration on food, feed, bioproducts and biowaste engineering",
+        "docType_s": "ART",
+        "doiId_s": "10.1038/s41538-023-00221-2",
+        "laboratories": [
+          "BIA",
+          "INRAE",
+          "UMR IATE",
+          "Institut Agro",
+          "UM",
+          "MIA Paris-Saclay",
+          "URTAL",
+          "TRANSFORM",
+          "CSGA",
+          "UB"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:47:27Z",
+        "producedDateY_i": 2023,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/DWX7W6",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/DWX7W6",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "TransformON",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          },
+          {
+            "doi": "10.15454/XSVVBW",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/XSVVBW",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "PO² Process and Observation Ontology",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-03158319",
+        "uri_s": "https://hal.science/hal-03158319v1",
+        "title_s": "A next-generation of biomonitoring to detect global ecosystem change",
+        "docType_s": "OUV",
+        "doiId_s": "10.3389/978-2-88966-027-8",
+        "laboratories": [
+          "UB",
+          "UBFC",
+          "INRAE",
+          "UdeS",
+          "BioGeCo",
+          "MIA-Paris",
+          "INRA"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:46:06Z",
+        "producedDateY_i": 2020,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.15454/HYRVUH",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/HYRVUH",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Rsyst::diatom_rbcl_align_312bp database: a database adapted to DNA metabarcoding (version v7: 23-02-2018)",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-02278272",
+        "uri_s": "https://hal.science/hal-02278272v1",
+        "title_s": "A reference genome for pea provides insight into legume genome evolution",
+        "docType_s": "ART",
+        "doiId_s": "10.1038/s41588-019-0480-1",
+        "laboratories": [
+          "INRA",
+          "UB",
+          "UBFC",
+          "LBGB",
+          "UMR 8030",
+          "GENOSCOPE",
+          "DRF (CEA)",
+          "UEVE",
+          "CNRS",
+          "IEB / CAS"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:44:35Z",
+        "producedDateY_i": 2019,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/5MDE99",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/5MDE99",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Dataset from \"A new genome assembly of the pea cultivar Cameor provides resources for functional genomics and genetics\"",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-03218256",
+        "uri_s": "https://hal.science/hal-03218256v1",
+        "title_s": "Microbial association networks give relevant insights into plant pathobiomes",
+        "docType_s": "UNDEFINED",
+        "doiId_s": "10.1101/2020.02.21.958033",
+        "laboratories": [
+          "BioGeCo",
+          "UB",
+          "INRAE",
+          "UMR SAVE",
+          "Bordeaux Sciences Agro",
+          "MIA Paris-Saclay",
+          "UBFC"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:42:02Z",
+        "producedDateY_i": 2021,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.15454/5WD6P6",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Portail Data INRAE",
+            "landing_url": "https://data.inrae.fr/citation?persistentId=doi:10.15454/5WD6P6",
+            "landing_host": "data.inrae.fr",
+            "dataset_title": "R scripts for \"Pauvert et al. 2019. Microbial association networks give relevant insights into plant pathobiomes. BioRxiv, https://doi.org/10.1101/2020.02.21.958033\"",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-03197788",
+        "uri_s": "https://hal.inrae.fr/hal-03197788v1",
+        "title_s": "Relationships between cheese composition, rheological and sensory properties highlighted using the BaGaTel database",
+        "docType_s": "ART",
+        "doiId_s": "10.1016/j.idairyj.2021.105039",
+        "laboratories": [
+          "CSGA",
+          "UB",
+          "CNRS",
+          "INRAE",
+          "UBFC",
+          "URTAL",
+          "SayFood"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:41:41Z",
+        "producedDateY_i": 2021,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.15454/F40EXP",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Portail Data INRAE",
+            "landing_url": "https://data.inrae.fr/citation?persistentId=doi:10.15454/F40EXP",
+            "landing_host": "data.inrae.fr",
+            "dataset_title": "Dataset on model cheeses composition, rheological and sensory properties, from six different projects exported from BaGaTel database.",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-03882929",
+        "uri_s": "https://hal.inrae.fr/hal-03882929v1",
+        "title_s": "OOPS, the Ontology for Odor Perceptual Space: From Molecular Composition to Sensory Attributes of Odor Objects",
+        "docType_s": "ART",
+        "doiId_s": "10.3390/molecules27227888",
+        "laboratories": [
+          "CSGA",
+          "UB",
+          "CNRS",
+          "INRAE",
+          "Institut Agro",
+          "UBFC",
+          "MIA Paris-Saclay"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:37:32Z",
+        "producedDateY_i": 2022,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/KLHMJ4",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/KLHMJ4",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Dataset study Roche et al. Ontologie OOPS OD&gt;OQ CSGA",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
       {
         "halId_s": "hal-04529211",
         "uri_s": "https://hal.science/hal-04529211v1",
@@ -716,43 +1132,6 @@
         ]
       },
       {
-        "halId_s": "hal-05221870",
-        "uri_s": "https://hal.science/hal-05221870v2",
-        "title_s": "Enquête sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
-        "docType_s": "REPORT",
-        "doiId_s": null,
-        "laboratories": [
-          "Comue de Toulouse",
-          "ADBU",
-          "UBE",
-          "dat@UBFC",
-          "UTBM",
-          "SUPMICROTECH - ENSMM",
-          "BSB",
-          "Institut Agro",
-          "UMLP",
-          "UPPA"
-        ],
-        "modifiedDate_tdate": "2026-12-03T12:50:52Z",
-        "producedDateY_i": 2025,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/JYWUIY",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/JYWUIY",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Données de l'enquête ADBU sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
         "halId_s": "hal-04906415",
         "uri_s": "https://agroparistech.hal.science/hal-04906415v1",
         "title_s": "Do semi-natural habitats enhance overwintering of generalist predators in arable cropping systems? A meta-analysis",
@@ -816,41 +1195,6 @@
             "dataset_title": "Dataset from \"A new genome assembly of the pea cultivar Cameor provides resources for functional genomics and genetics\"",
             "field": "relatedData_s",
             "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-05170289",
-        "uri_s": "https://hal.science/hal-05170289v1",
-        "title_s": "Être archiviste et militante ? La construction d'une mémoire lesbienne à partir d'archives du web",
-        "docType_s": "COMM",
-        "doiId_s": null,
-        "laboratories": [
-          "UB",
-          "dat@UBFC",
-          "UTBM",
-          "SUPMICROTECH - ENSMM",
-          "BSB",
-          "UBFC",
-          "Institut Agro",
-          "UMLP"
-        ],
-        "modifiedDate_tdate": "2026-11-27T14:04:34Z",
-        "producedDateY_i": 2022,
-        "repositories": [
-          "NAKALA"
-        ],
-        "datasets": [
-          {
-            "doi": "10.34847/nkl.9effky97",
-            "repository": "NAKALA",
-            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-            "landing_url": "https://nakala.fr/10.34847/nkl.9effky97",
-            "landing_host": "nakala.fr",
-            "dataset_title": "Sites web militants lesbiens francophones et analyse de la qualité de leur archivage",
-            "field": "relatedPublication_s",
-            "misfiled": true,
             "also_in_relatedData_s": false
           }
         ]
@@ -1348,54 +1692,6 @@
         ]
       },
       {
-        "halId_s": "hal-04197618",
-        "uri_s": "https://hal.inrae.fr/hal-04197618v1",
-        "title_s": "PO2/TransformON, an ontology for data integration on food, feed, bioproducts and biowaste engineering",
-        "docType_s": "ART",
-        "doiId_s": "10.1038/s41538-023-00221-2",
-        "laboratories": [
-          "BIA",
-          "INRAE",
-          "UMR IATE",
-          "Institut Agro",
-          "UM",
-          "MIA Paris-Saclay",
-          "URTAL",
-          "TRANSFORM",
-          "CSGA",
-          "UB"
-        ],
-        "modifiedDate_tdate": "2026-10-23T12:27:01Z",
-        "producedDateY_i": 2023,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/DWX7W6",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/DWX7W6",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "TransformON",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          },
-          {
-            "doi": "10.15454/XSVVBW",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/XSVVBW",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "PO² Process and Observation Ontology",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
         "halId_s": "hal-04133593",
         "uri_s": "https://hal.inrae.fr/hal-04133593v2",
         "title_s": "Reduction in PLANT DEFENSIN 1 expression in Arabidopsis thaliana results in increased resistance to pathogens and zinc toxicity",
@@ -1457,40 +1753,6 @@
             "landing_url": "https://data.inrae.fr/citation?persistentId=doi:10.15454/4W9DM2",
             "landing_host": "data.inrae.fr",
             "dataset_title": "Données de réplication pour : Reduced microbial diversity induces larger volatile organic compound emissions from soils.",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-05674166",
-        "uri_s": "https://institut-agro-dijon.hal.science/hal-05674166v1",
-        "title_s": "A dataset of in vitro aroma release kinetics performed with Proton Transfer Reaction-Time of Flight- Mass Spectrometry (PTR-ToF-MS)",
-        "docType_s": "ART",
-        "doiId_s": "10.1016/j.dib.2026.112994",
-        "laboratories": [
-          "CSGA",
-          "CNRS",
-          "INRAE",
-          "Institut Agro",
-          "UBE",
-          "FFOPP",
-          "SayFood"
-        ],
-        "modifiedDate_tdate": "2026-10-20T10:38:40Z",
-        "producedDateY_i": 2026,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/GVXDND",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/GVXDND",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Dataset of aroma release in vitro (Digimouth)",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -1684,43 +1946,6 @@
             "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/WIRXIC",
             "landing_host": "entrepot.recherche.data.gouv.fr",
             "dataset_title": "RMQS1 16S taxonomy",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-02278272",
-        "uri_s": "https://hal.science/hal-02278272v1",
-        "title_s": "A reference genome for pea provides insight into legume genome evolution",
-        "docType_s": "ART",
-        "doiId_s": "10.1038/s41588-019-0480-1",
-        "laboratories": [
-          "INRA",
-          "UB",
-          "UBFC",
-          "LBGB",
-          "UMR 8030",
-          "GENOSCOPE",
-          "DRF (CEA)",
-          "UEVE",
-          "CNRS",
-          "IEB / CAS"
-        ],
-        "modifiedDate_tdate": "2026-10-09T08:50:03Z",
-        "producedDateY_i": 2019,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/5MDE99",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/5MDE99",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Dataset from \"A new genome assembly of the pea cultivar Cameor provides resources for functional genomics and genetics\"",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -2152,61 +2377,6 @@
         ]
       },
       {
-        "halId_s": "hal-05070613",
-        "uri_s": "https://hal.inrae.fr/hal-05070613v1",
-        "title_s": "Metagenomics reveals contrasted responses of microbial communities to wheat straw amendment in cropland and grassland soils",
-        "docType_s": "ART",
-        "doiId_s": "10.1038/s41598-025-98903-2",
-        "laboratories": [
-          "INRAE",
-          "Institut Agro",
-          "UBE",
-          "MaIAGE",
-          "P3F",
-          "ECOSYS"
-        ],
-        "modifiedDate_tdate": "2026-09-14T14:16:11Z",
-        "producedDateY_i": 2025,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/OMJUXC",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/OMJUXC",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Data for Metagenomics reveals contrasted responses of microbial communities to wheat straw amendment in cropland and grassland soils",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          },
-          {
-            "doi": "10.57745/HXN1XT",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/HXN1XT",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Analysis report and associated Rmarkdown for Metagenomics reveals contrasted responses of microbial communities to wheat straw amendment in cropland and grassland soils",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          },
-          {
-            "doi": "10.57745/RXJXHW",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/RXJXHW",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Additional figures for analysis report",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
         "halId_s": "hal-04011829",
         "uri_s": "https://hal.inrae.fr/hal-04011829v1",
         "title_s": "Horses discriminate human body odors between fear and joy contexts in a habituation-discrimination protocol",
@@ -2510,74 +2680,6 @@
             "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/HBRMRX",
             "landing_host": "entrepot.recherche.data.gouv.fr",
             "dataset_title": "Glycosylated Stilbenes Biobased Production for Cosmetic Applications",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-03197788",
-        "uri_s": "https://hal.inrae.fr/hal-03197788v1",
-        "title_s": "Relationships between cheese composition, rheological and sensory properties highlighted using the BaGaTel database",
-        "docType_s": "ART",
-        "doiId_s": "10.1016/j.idairyj.2021.105039",
-        "laboratories": [
-          "CSGA",
-          "UB",
-          "CNRS",
-          "INRAE",
-          "UBFC",
-          "URTAL",
-          "SayFood"
-        ],
-        "modifiedDate_tdate": "2026-07-21T14:15:12Z",
-        "producedDateY_i": 2021,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.15454/F40EXP",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Portail Data INRAE",
-            "landing_url": "https://data.inrae.fr/citation?persistentId=doi:10.15454/F40EXP",
-            "landing_host": "data.inrae.fr",
-            "dataset_title": "Dataset on model cheeses composition, rheological and sensory properties, from six different projects exported from BaGaTel database.",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-02043246",
-        "uri_s": "https://agroparistech.hal.science/hal-02043246v1",
-        "title_s": "Relating transformation process, eco-design, composition and sensory quality in cheeses using PO2 ontology",
-        "docType_s": "ART",
-        "doiId_s": "10.1016/j.idairyj.2019.01.003",
-        "laboratories": [
-          "GMPA",
-          "INRA",
-          "MIA-Paris",
-          "CSGA",
-          "UB",
-          "CNRS",
-          "URTAL"
-        ],
-        "modifiedDate_tdate": "2026-07-21T14:15:12Z",
-        "producedDateY_i": 2019,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.15454/XSVVBW",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/XSVVBW",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "PO² Process and Observation Ontology",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -3213,40 +3315,6 @@
         ]
       },
       {
-        "halId_s": "hal-03882929",
-        "uri_s": "https://hal.inrae.fr/hal-03882929v1",
-        "title_s": "OOPS, the Ontology for Odor Perceptual Space: From Molecular Composition to Sensory Attributes of Odor Objects",
-        "docType_s": "ART",
-        "doiId_s": "10.3390/molecules27227888",
-        "laboratories": [
-          "CSGA",
-          "UB",
-          "CNRS",
-          "INRAE",
-          "Institut Agro",
-          "UBFC",
-          "MIA Paris-Saclay"
-        ],
-        "modifiedDate_tdate": "2026-05-05T15:52:29Z",
-        "producedDateY_i": 2022,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/KLHMJ4",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/KLHMJ4",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Dataset study Roche et al. Ontologie OOPS OD&gt;OQ CSGA",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
         "halId_s": "tel-03815132",
         "uri_s": "https://theses.hal.science/tel-03815132v1",
         "title_s": "Production et circulation des épées à poignée métallique de l'âge du Bronze en Europe occidentale",
@@ -3504,74 +3572,6 @@
             "landing_url": "https://data.inrae.fr/citation?persistentId=doi:10.15454/51OVY6",
             "landing_host": "data.inrae.fr",
             "dataset_title": "A dataset on odor intensity and odor pleasantness of 222 binary mixtures of 72 key food odorants rated by a sensory panel of 30 trained assessors",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-03218256",
-        "uri_s": "https://hal.science/hal-03218256v1",
-        "title_s": "Microbial association networks give relevant insights into plant pathobiomes",
-        "docType_s": "UNDEFINED",
-        "doiId_s": "10.1101/2020.02.21.958033",
-        "laboratories": [
-          "BioGeCo",
-          "UB",
-          "INRAE",
-          "UMR SAVE",
-          "Bordeaux Sciences Agro",
-          "MIA Paris-Saclay",
-          "UBFC"
-        ],
-        "modifiedDate_tdate": "2026-05-05T15:52:15Z",
-        "producedDateY_i": 2021,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.15454/5WD6P6",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Portail Data INRAE",
-            "landing_url": "https://data.inrae.fr/citation?persistentId=doi:10.15454/5WD6P6",
-            "landing_host": "data.inrae.fr",
-            "dataset_title": "R scripts for \"Pauvert et al. 2019. Microbial association networks give relevant insights into plant pathobiomes. BioRxiv, https://doi.org/10.1101/2020.02.21.958033\"",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-03158319",
-        "uri_s": "https://hal.science/hal-03158319v1",
-        "title_s": "A next-generation of biomonitoring to detect global ecosystem change",
-        "docType_s": "OUV",
-        "doiId_s": "10.3389/978-2-88966-027-8",
-        "laboratories": [
-          "UB",
-          "UBFC",
-          "INRAE",
-          "UdeS",
-          "BioGeCo",
-          "MIA-Paris",
-          "INRA"
-        ],
-        "modifiedDate_tdate": "2026-05-05T15:52:14Z",
-        "producedDateY_i": 2020,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.15454/HYRVUH",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/HYRVUH",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Rsyst::diatom_rbcl_align_312bp database: a database adapted to DNA metabarcoding (version v7: 23-02-2018)",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -6129,7 +6129,7 @@
               "title_s": "A next-generation of biomonitoring to detect global ecosystem change",
               "uri_s": "https://hal.science/hal-03158319v1",
               "producedDateY_i": 2020,
-              "producedDateM_i": 5
+              "producedDateM_i": 12
             },
             {
               "halId_s": "hal-03534007",

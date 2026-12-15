@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:47:33Z",
+  "generated_at": "2026-12-15T05:06:59Z",
   "collection": "UNIV-COTEDAZUR",
   "collection_url": "https://hal.science/UNIV-COTEDAZUR",
   "harvest": {
@@ -347,6 +347,191 @@
     },
     "publications": [
       {
+        "halId_s": "hal-05114056",
+        "uri_s": "https://hal.science/hal-05114056v2",
+        "title_s": "Le Rhône aménagé vu du ciel. Constitution d'une base de données photographiques obliques pour documenter la trajectoire socio-environnementale du fleuve contemporain (1910-1960)",
+        "docType_s": "ART",
+        "doiId_s": "10.46298/dc.15880",
+        "laboratories": [
+          "EVS",
+          "ENS de Lyon",
+          "Mines Saint-Étienne MSE",
+          "IMT",
+          "UL2",
+          "UJML",
+          "INSA Lyon",
+          "INSA",
+          "UJM",
+          "UJM EPE"
+        ],
+        "modifiedDate_tdate": "2026-12-15T02:34:02Z",
+        "producedDateY_i": 2025,
+        "repositories": [
+          "NAKALA"
+        ],
+        "datasets": [
+          {
+            "doi": "10.34847/nkl.e63a22n9",
+            "repository": "NAKALA",
+            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+            "landing_url": "https://nakala.fr/10.34847/nkl.e63a22n9",
+            "landing_host": "nakala.fr",
+            "dataset_title": "Fichier de métadonnées enrichies d'une base de données photographiques obliques sur le fleuve Rhône et ses affluents (1919-1961)",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-05221870",
+        "uri_s": "https://hal.science/hal-05221870v2",
+        "title_s": "Enquête sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
+        "docType_s": "REPORT",
+        "doiId_s": null,
+        "laboratories": [
+          "Comue de Toulouse",
+          "ADBU",
+          "UBE",
+          "dat@UBFC",
+          "UTBM",
+          "SUPMICROTECH - ENSMM",
+          "BSB",
+          "Institut Agro",
+          "UMLP",
+          "UPPA"
+        ],
+        "modifiedDate_tdate": "2026-12-14T14:17:26Z",
+        "producedDateY_i": 2025,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/JYWUIY",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/JYWUIY",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Données de l'enquête ADBU sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-04776451",
+        "uri_s": "https://hal.science/hal-04776451v1",
+        "title_s": "Mode-locked waveguide polariton laser",
+        "docType_s": "ART",
+        "doiId_s": "10.1364/OPTICA.524753",
+        "laboratories": [
+          "L2C",
+          "CNRS",
+          "UM",
+          "C2N",
+          "IP",
+          "UCA",
+          "INP Clermont Auvergne",
+          "CRHEA",
+          "UNS",
+          "UniCA"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:47:25Z",
+        "producedDateY_i": 2024,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/IAU0UK",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/IAU0UK",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Data associated with the article \"Mode-locked waveguide polariton laser\"",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-03521600",
+        "uri_s": "https://hal.science/hal-03521600v2",
+        "title_s": "Ridge Polariton Laser: Different from a Semiconductor Edge-Emitting Laser",
+        "docType_s": "ART",
+        "doiId_s": "10.1103/PhysRevApplied.18.044029",
+        "laboratories": [
+          "L2C",
+          "CNRS",
+          "UM",
+          "C2N",
+          "CRHEA",
+          "UNS",
+          "UniCA",
+          "IP",
+          "UCA",
+          "INP Clermont Auvergne"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:45:58Z",
+        "producedDateY_i": 2022,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/VCC5KV",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/VCC5KV",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Data associated with the article \"Ridge polariton laser: different from a semiconductor edge-emitting laser\"",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-04289970",
+        "uri_s": "https://hal.science/hal-04289970v1",
+        "title_s": "Combining different points of view on plant descriptions: mapping agricultural plant roles and biological taxa",
+        "docType_s": "ART",
+        "doiId_s": "10.3389/frai.2023.1188036",
+        "laboratories": [
+          "DipSO",
+          "INRAE",
+          "UR TSCF",
+          "UniCA",
+          "I3S",
+          "UNS",
+          "CNRS",
+          "WIMMICS",
+          "Inria",
+          "Laboratoire I3S - SPARKS"
+        ],
+        "modifiedDate_tdate": "2026-12-14T13:44:44Z",
+        "producedDateY_i": 2023,
+        "repositories": [
+          "Recherche Data Gouv"
+        ],
+        "datasets": [
+          {
+            "doi": "10.57745/LVRFWJ",
+            "repository": "Recherche Data Gouv",
+            "publisher": "Recherche Data Gouv",
+            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/LVRFWJ",
+            "landing_host": "entrepot.recherche.data.gouv.fr",
+            "dataset_title": "Alignment of French Crop Usage Thesaurus and French National Taxonomic Repository TAXREF-LD",
+            "field": "relatedPublication_s",
+            "misfiled": true,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
         "halId_s": "hal-05708417",
         "uri_s": "https://hal.science/hal-05708417v1",
         "title_s": "Le début du Néolithique moyen en Provence occidentale : vers un phasage chronologique des productions matérielles céramiques et lithiques du 5e millénaire avant notre ère",
@@ -379,43 +564,6 @@
             "dataset_title": "La céramique du début du Néolithique moyen en Provence occidentale : matériaux exploités et dégraissants",
             "field": "relatedPublication_s",
             "misfiled": true,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-05114056",
-        "uri_s": "https://hal.science/hal-05114056v2",
-        "title_s": "Le Rhône aménagé vu du ciel. Constitution d'une base de données photographiques obliques pour documenter la trajectoire socio-environnementale du fleuve contemporain (1910-1960)",
-        "docType_s": "ART",
-        "doiId_s": "10.46298/dc.15880",
-        "laboratories": [
-          "EVS",
-          "ENS de Lyon",
-          "Mines Saint-Étienne MSE",
-          "IMT",
-          "UL2",
-          "UJML",
-          "INSA Lyon",
-          "INSA",
-          "UJM",
-          "UJM EPE"
-        ],
-        "modifiedDate_tdate": "2026-12-13T02:22:12Z",
-        "producedDateY_i": 2025,
-        "repositories": [
-          "NAKALA"
-        ],
-        "datasets": [
-          {
-            "doi": "10.34847/nkl.e63a22n9",
-            "repository": "NAKALA",
-            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-            "landing_url": "https://nakala.fr/10.34847/nkl.e63a22n9",
-            "landing_host": "nakala.fr",
-            "dataset_title": "Fichier de métadonnées enrichies d'une base de données photographiques obliques sur le fleuve Rhône et ses affluents (1919-1961)",
-            "field": "relatedData_s",
-            "misfiled": false,
             "also_in_relatedData_s": false
           }
         ]
@@ -562,43 +710,6 @@
             "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/TAQQFZ",
             "landing_host": "entrepot.recherche.data.gouv.fr",
             "dataset_title": "Wheat Trait and Phenotype Ontology OWL/SKOS",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-05221870",
-        "uri_s": "https://hal.science/hal-05221870v2",
-        "title_s": "Enquête sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
-        "docType_s": "REPORT",
-        "doiId_s": null,
-        "laboratories": [
-          "Comue de Toulouse",
-          "ADBU",
-          "UBE",
-          "dat@UBFC",
-          "UTBM",
-          "SUPMICROTECH - ENSMM",
-          "BSB",
-          "Institut Agro",
-          "UMLP",
-          "UPPA"
-        ],
-        "modifiedDate_tdate": "2026-12-03T12:50:52Z",
-        "producedDateY_i": 2025,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/JYWUIY",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/JYWUIY",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Données de l'enquête ADBU sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -1046,80 +1157,6 @@
             "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/AGKMF0",
             "landing_host": "entrepot.recherche.data.gouv.fr",
             "dataset_title": "Data associated with the paper \"Electrostatic modulation of excitonic fluid in GaN/AlGaN quantum wells by deposition of few-layer graphene and nickel/gold films\"",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-04776451",
-        "uri_s": "https://hal.science/hal-04776451v1",
-        "title_s": "Mode-locked waveguide polariton laser",
-        "docType_s": "ART",
-        "doiId_s": "10.1364/OPTICA.524753",
-        "laboratories": [
-          "L2C",
-          "CNRS",
-          "UM",
-          "C2N",
-          "IP",
-          "UCA",
-          "INP Clermont Auvergne",
-          "CRHEA",
-          "UNS",
-          "UniCA"
-        ],
-        "modifiedDate_tdate": "2026-10-23T03:41:27Z",
-        "producedDateY_i": 2024,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/IAU0UK",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/IAU0UK",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Data associated with the article \"Mode-locked waveguide polariton laser\"",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-03521600",
-        "uri_s": "https://hal.science/hal-03521600v2",
-        "title_s": "Ridge Polariton Laser: Different from a Semiconductor Edge-Emitting Laser",
-        "docType_s": "ART",
-        "doiId_s": "10.1103/PhysRevApplied.18.044029",
-        "laboratories": [
-          "L2C",
-          "CNRS",
-          "UM",
-          "C2N",
-          "CRHEA",
-          "UNS",
-          "UniCA",
-          "IP",
-          "UCA",
-          "INP Clermont Auvergne"
-        ],
-        "modifiedDate_tdate": "2026-10-23T03:37:21Z",
-        "producedDateY_i": 2022,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/VCC5KV",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/VCC5KV",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Data associated with the article \"Ridge polariton laser: different from a semiconductor edge-emitting laser\"",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -2290,43 +2327,6 @@
             "also_in_relatedData_s": false
           }
         ]
-      },
-      {
-        "halId_s": "hal-04289970",
-        "uri_s": "https://hal.science/hal-04289970v1",
-        "title_s": "Combining different points of view on plant descriptions: mapping agricultural plant roles and biological taxa",
-        "docType_s": "ART",
-        "doiId_s": "10.3389/frai.2023.1188036",
-        "laboratories": [
-          "DipSO",
-          "INRAE",
-          "UR TSCF",
-          "UniCA",
-          "I3S",
-          "UNS",
-          "CNRS",
-          "WIMMICS",
-          "Inria",
-          "Laboratoire I3S - SPARKS"
-        ],
-        "modifiedDate_tdate": "2026-04-10T14:14:59Z",
-        "producedDateY_i": 2023,
-        "repositories": [
-          "Recherche Data Gouv"
-        ],
-        "datasets": [
-          {
-            "doi": "10.57745/LVRFWJ",
-            "repository": "Recherche Data Gouv",
-            "publisher": "Recherche Data Gouv",
-            "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/LVRFWJ",
-            "landing_host": "entrepot.recherche.data.gouv.fr",
-            "dataset_title": "Alignment of French Crop Usage Thesaurus and French National Taxonomic Repository TAXREF-LD",
-            "field": "relatedPublication_s",
-            "misfiled": true,
-            "also_in_relatedData_s": false
-          }
-        ]
       }
     ],
     "scope": "nakala_rdg_focus"
@@ -3129,14 +3129,14 @@
               "title_s": "A biologically plausible decision-making model based on interacting neural populations",
               "uri_s": "https://hal.science/hal-04012636v4",
               "producedDateY_i": 2026,
-              "producedDateM_i": 9
+              "producedDateM_i": 12
             },
             {
               "halId_s": "hal-04012636",
               "title_s": "A biologically plausible decision-making model based on interacting neural populations",
               "uri_s": "https://hal.science/hal-04012636v4",
               "producedDateY_i": 2026,
-              "producedDateM_i": 9
+              "producedDateM_i": 12
             }
           ]
         },
@@ -4641,7 +4641,7 @@
               "title_s": "Sea surface temperature reconstruction in the Pacific Ocean using multi-elemental proxy in Porites and Diploastrea corals: Application to Palau Archipelago",
               "uri_s": "https://hal.science/hal-04337163v1",
               "producedDateY_i": 2024,
-              "producedDateM_i": 10
+              "producedDateM_i": 12
             }
           ]
         }
@@ -5232,7 +5232,7 @@
               "title_s": "Combining different points of view on plant descriptions: mapping agricultural plant roles and biological taxa",
               "uri_s": "https://hal.science/hal-04289970v1",
               "producedDateY_i": 2023,
-              "producedDateM_i": 4
+              "producedDateM_i": 12
             }
           ]
         },
@@ -7283,10 +7283,10 @@
         2,
         3,
         3,
-        5,
+        4,
         3,
         2,
-        6
+        7
       ],
       "series": [
         {
@@ -7301,10 +7301,10 @@
             1,
             3,
             2,
-            4,
+            3,
             2,
             0,
-            2
+            3
           ]
         },
         {
@@ -7603,6 +7603,31 @@
             }
           ],
           "month": 12
+        },
+        {
+          "dataset_doi": "10.5281/zenodo.7682309",
+          "dataset_title": "Jupyter notebook of a biophysically plausible decision-making model based on interacting cortical columns",
+          "repository": "Zenodo",
+          "landing_url": "https://zenodo.org/record/7682309",
+          "landing_host": "zenodo.org",
+          "year": 2026,
+          "publications": [
+            {
+              "halId_s": "hal-04012636",
+              "title_s": "A biologically plausible decision-making model based on interacting neural populations",
+              "uri_s": "https://hal.science/hal-04012636v4",
+              "producedDateY_i": 2026,
+              "producedDateM_i": 12
+            },
+            {
+              "halId_s": "hal-04012636",
+              "title_s": "A biologically plausible decision-making model based on interacting neural populations",
+              "uri_s": "https://hal.science/hal-04012636v4",
+              "producedDateY_i": 2026,
+              "producedDateM_i": 12
+            }
+          ],
+          "month": 12
         }
       ],
       "2026-07|Zenodo": [
@@ -7772,31 +7797,6 @@
               "halId_s": "hal-05753637",
               "title_s": "Tracking Deep Mantle Melting on Mars Using Phobos Tides",
               "uri_s": "https://hal.science/hal-05753637v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 9
-            }
-          ],
-          "month": 9
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.7682309",
-          "dataset_title": "Jupyter notebook of a biophysically plausible decision-making model based on interacting cortical columns",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/record/7682309",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-04012636",
-              "title_s": "A biologically plausible decision-making model based on interacting neural populations",
-              "uri_s": "https://hal.science/hal-04012636v4",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 9
-            },
-            {
-              "halId_s": "hal-04012636",
-              "title_s": "A biologically plausible decision-making model based on interacting neural populations",
-              "uri_s": "https://hal.science/hal-04012636v4",
               "producedDateY_i": 2026,
               "producedDateM_i": 9
             }
