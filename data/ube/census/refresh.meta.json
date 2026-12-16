@@ -1,16 +1,16 @@
 {
   "collection": "UNIV-BOURGOGNE",
   "university": "ube",
-  "started_at": "2026-12-16T00:29:20Z",
-  "finished_at": "2026-12-16T00:29:37Z",
-  "since": "2026-12-14T00:29:20Z",
+  "started_at": "2026-12-16T03:44:03Z",
+  "finished_at": "2026-12-16T03:44:22Z",
+  "since": "2026-12-14T03:44:03Z",
   "full": false,
   "census_publications": 285,
   "pubs_fetched": 16,
   "dois_resolved_live": 0,
   "dois_from_cache": 323,
   "software_deposits": 18,
-  "data_papers": 55,
+  "data_papers": 56,
   "focus_hits": 97,
   "site_dir": "docs/ube"
 }

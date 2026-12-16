@@ -1,8 +1,8 @@
 {
   "collection": "UNIV-BOURGOGNE",
-  "started_at": "2026-12-16T00:29:20Z",
-  "finished_at": "2026-12-16T00:29:21Z",
-  "since": "2026-12-14T00:29:20Z",
+  "started_at": "2026-12-16T03:44:03Z",
+  "finished_at": "2026-12-16T03:44:05Z",
+  "since": "2026-12-14T03:44:03Z",
   "hal_publications_with_relatedData": 285,
   "related_tokens": 414,
   "unique_dois_resolved": 323,
