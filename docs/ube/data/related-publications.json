@@ -6,6 +6,123 @@
   },
   "publications": [
     {
+      "halId_s": "hal-05674166",
+      "uri_s": "https://institut-agro-dijon.hal.science/hal-05674166v1",
+      "title_s": "A dataset of in vitro aroma release kinetics performed with Proton Transfer Reaction-Time of Flight- Mass Spectrometry (PTR-ToF-MS)",
+      "docType_s": "ART",
+      "doiId_s": "10.1016/j.dib.2026.112994",
+      "laboratories": [
+        "CSGA",
+        "CNRS",
+        "INRAE",
+        "Institut Agro",
+        "UBE",
+        "FFOPP",
+        "SayFood"
+      ],
+      "modifiedDate_tdate": "2026-12-15T18:31:42Z",
+      "producedDateY_i": 2026,
+      "repositories": [
+        "Recherche Data Gouv"
+      ],
+      "datasets": [
+        {
+          "doi": "10.57745/GVXDND",
+          "repository": "Recherche Data Gouv",
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/GVXDND",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "Dataset of aroma release in vitro (Digimouth)",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
+      "halId_s": "hal-04197618",
+      "uri_s": "https://hal.inrae.fr/hal-04197618v1",
+      "title_s": "PO2/TransformON, an ontology for data integration on food, feed, bioproducts and biowaste engineering",
+      "docType_s": "ART",
+      "doiId_s": "10.1038/s41538-023-00221-2",
+      "laboratories": [
+        "BIA",
+        "INRAE",
+        "UMR IATE",
+        "Institut Agro",
+        "UM",
+        "MIA Paris-Saclay",
+        "URTAL",
+        "TRANSFORM",
+        "CSGA",
+        "UB"
+      ],
+      "modifiedDate_tdate": "2026-12-15T18:25:46Z",
+      "producedDateY_i": 2023,
+      "repositories": [
+        "Recherche Data Gouv"
+      ],
+      "datasets": [
+        {
+          "doi": "10.57745/DWX7W6",
+          "repository": "Recherche Data Gouv",
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/DWX7W6",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "TransformON",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        },
+        {
+          "doi": "10.15454/XSVVBW",
+          "repository": "Recherche Data Gouv",
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/XSVVBW",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "PO² Process and Observation Ontology",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
+      "halId_s": "hal-04635083",
+      "uri_s": "https://hal.science/hal-04635083v3",
+      "title_s": "Imaging Bajocian coral ridges in the Paris Basin and deciphering their origin",
+      "docType_s": "ART",
+      "doiId_s": "10.1111/bre.70034",
+      "laboratories": [
+        "GEOPS",
+        "INSU - CNRS",
+        "CNRS",
+        "BGS",
+        "EPHE",
+        "PSL",
+        "UBE",
+        "ANDRA"
+      ],
+      "modifiedDate_tdate": "2026-12-15T18:24:26Z",
+      "producedDateY_i": 2025,
+      "repositories": [
+        "Recherche Data Gouv"
+      ],
+      "datasets": [
+        {
+          "doi": "10.57745/TMB0HR",
+          "repository": "Recherche Data Gouv",
+          "publisher": "Recherche Data Gouv",
+          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/TMB0HR",
+          "landing_host": "entrepot.recherche.data.gouv.fr",
+          "dataset_title": "Near surface geophysics dataset from Bajocian limestones outcropping in 4 quarries of the eastern Paris Basin",
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
       "halId_s": "hal-05221870",
       "uri_s": "https://hal.science/hal-05221870v2",
       "title_s": "Enquête sur l'implication des structures documentaires dans l'accompagnement sur les données de recherche",
@@ -160,88 +277,6 @@
           "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/RXJXHW",
           "landing_host": "entrepot.recherche.data.gouv.fr",
           "dataset_title": "Additional figures for analysis report",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-05674166",
-      "uri_s": "https://institut-agro-dijon.hal.science/hal-05674166v1",
-      "title_s": "A dataset of in vitro aroma release kinetics performed with Proton Transfer Reaction-Time of Flight- Mass Spectrometry (PTR-ToF-MS)",
-      "docType_s": "ART",
-      "doiId_s": "10.1016/j.dib.2026.112994",
-      "laboratories": [
-        "CSGA",
-        "CNRS",
-        "INRAE",
-        "Institut Agro",
-        "UBE",
-        "FFOPP",
-        "SayFood"
-      ],
-      "modifiedDate_tdate": "2026-12-14T13:48:14Z",
-      "producedDateY_i": 2026,
-      "repositories": [
-        "Recherche Data Gouv"
-      ],
-      "datasets": [
-        {
-          "doi": "10.57745/GVXDND",
-          "repository": "Recherche Data Gouv",
-          "publisher": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/GVXDND",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "dataset_title": "Dataset of aroma release in vitro (Digimouth)",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-04197618",
-      "uri_s": "https://hal.inrae.fr/hal-04197618v1",
-      "title_s": "PO2/TransformON, an ontology for data integration on food, feed, bioproducts and biowaste engineering",
-      "docType_s": "ART",
-      "doiId_s": "10.1038/s41538-023-00221-2",
-      "laboratories": [
-        "BIA",
-        "INRAE",
-        "UMR IATE",
-        "Institut Agro",
-        "UM",
-        "MIA Paris-Saclay",
-        "URTAL",
-        "TRANSFORM",
-        "CSGA",
-        "UB"
-      ],
-      "modifiedDate_tdate": "2026-12-14T13:47:27Z",
-      "producedDateY_i": 2023,
-      "repositories": [
-        "Recherche Data Gouv"
-      ],
-      "datasets": [
-        {
-          "doi": "10.57745/DWX7W6",
-          "repository": "Recherche Data Gouv",
-          "publisher": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/DWX7W6",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "dataset_title": "TransformON",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        },
-        {
-          "doi": "10.15454/XSVVBW",
-          "repository": "Recherche Data Gouv",
-          "publisher": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/XSVVBW",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "dataset_title": "PO² Process and Observation Ontology",
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false
@@ -1934,41 +1969,6 @@
           "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.15454/ECLYGT",
           "landing_host": "entrepot.recherche.data.gouv.fr",
           "dataset_title": "Land Use Land Cover High Resolution Map (5-m) for Côte-d’Or (21)",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-04635083",
-      "uri_s": "https://hal.science/hal-04635083v3",
-      "title_s": "Imaging Bajocian coral ridges in the Paris Basin and deciphering their origin",
-      "docType_s": "ART",
-      "doiId_s": "10.1111/bre.70034",
-      "laboratories": [
-        "GEOPS",
-        "INSU - CNRS",
-        "CNRS",
-        "BGS",
-        "EPHE",
-        "PSL",
-        "UBE",
-        "ANDRA"
-      ],
-      "modifiedDate_tdate": "2026-09-17T03:56:51Z",
-      "producedDateY_i": 2025,
-      "repositories": [
-        "Recherche Data Gouv"
-      ],
-      "datasets": [
-        {
-          "doi": "10.57745/TMB0HR",
-          "repository": "Recherche Data Gouv",
-          "publisher": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/TMB0HR",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "dataset_title": "Near surface geophysics dataset from Bajocian limestones outcropping in 4 quarries of the eastern Paris Basin",
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false
