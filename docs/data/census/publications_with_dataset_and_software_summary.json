@@ -2,8 +2,8 @@
   "university_id": "unica",
   "collection": "UNIV-COTEDAZUR",
   "query": "relatedData_s:* OR relatedSoftware_s:* OR relatedPublication_s:* OR swhidId_s:* OR softCodeRepository_s:* OR docType_s:SOFTWARE",
-  "started_at": "2026-12-16T18:56:37Z",
-  "finished_at": "2026-12-16T18:56:44Z",
+  "started_at": "2026-12-17T11:01:16Z",
+  "finished_at": "2026-12-17T11:01:22Z",
   "publications": 4,
   "with_typed_relatedData_and_relatedSoftware": 1,
   "by_hub": {
