@@ -1,13 +1,13 @@
 university=ube collection=UNIV-BOURGOGNE site=docs/ube
-incremental census since=2026-12-15T11:01:41Z (existing pubs=285, doi cache=323)
-[2026-12-17T11:01:41Z] census start collection=UNIV-BOURGOGNE since=2026-12-15T11:01:41Z
+incremental census since=2026-12-15T15:05:25Z (existing pubs=285, doi cache=323)
+[2026-12-17T15:05:25Z] census start collection=UNIV-BOURGOGNE since=2026-12-15T15:05:25Z
 HAL publications with linked identifiers (merged): 285
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
-  fetched this run: 9 (updated=9, inserted=0)
+  fetched this run: 10 (updated=10, inserted=0)
 link tokens: 414
 unique DOI candidates: 323
 DataCite cache hits: 323; to resolve: 0
-[2026-12-17T11:01:42Z] census done
+[2026-12-17T15:05:26Z] census done
 harvesting SOFTWARE deposits (full)
 listing publications with dataset + software (open science triptych)
 open science triptych publications=4
@@ -15,7 +15,7 @@ harvesting data papers (docSubType_s:DATAPAPER)
 updated dataset→publications index
 synced focus links → data/ube/links.jsonl (97 hits)
 harvesting institutional DataCite datasets (affiliation / ROR)
-[2026-12-17T11:01:48Z] datacite census start university=ube
+[2026-12-17T15:05:31Z] datacite census start university=ube
   query: (creators.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR contributors.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR creators.affiliation.name:"Université Bourgogne Europe" OR contributors.affiliation.name:"Université Bourgogne Europe" OR creators.affiliation.name:"Universite Bourgogne Europe" OR contributors.affiliation.name:"Universite Bourgogne Europe" OR creators.affiliation.name:"Université de Bourgogne" OR contributors.affiliation.name:"Université de Bourgogne" OR creators.affiliation.name:"Universite de Bourgogne" OR contributors.affiliation.name:"Universite de Bourgogne" OR creators.affiliation.name:"University of Burgundy" OR contributors.affiliation.name:"University of Burgundy") AND types.resourceTypeGeneral:Dataset
   DataCite numFound≈904
   harvested unique DOIs=904
