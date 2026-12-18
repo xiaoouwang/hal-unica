@@ -6,6 +6,43 @@
   },
   "publications": [
     {
+      "halId_s": "hal-04529211",
+      "uri_s": "https://hal.science/hal-04529211v1",
+      "title_s": "L’habitat groupé laténien de Verdun-sur-le-Doubs : rapport de fouille programmée 2023 dans le cadre du PCR «La confluence Saône/Doubs à l’âge du fer»",
+      "docType_s": "REPORT",
+      "doiId_s": null,
+      "laboratories": [
+        "LCE",
+        "CNRS",
+        "UMLP",
+        "UFC - UFR SLHS",
+        "Inrap",
+        "EVEHA",
+        "ArScAn",
+        "UP1",
+        "UP8",
+        "UPN"
+      ],
+      "modifiedDate_tdate": "2026-12-18T10:44:25Z",
+      "producedDateY_i": 2024,
+      "repositories": [
+        "NAKALA"
+      ],
+      "datasets": [
+        {
+          "doi": "10.34847/nkl.929ax2kn",
+          "repository": "NAKALA",
+          "publisher": null,
+          "landing_url": null,
+          "landing_host": null,
+          "dataset_title": null,
+          "field": "relatedData_s",
+          "misfiled": false,
+          "also_in_relatedData_s": false
+        }
+      ]
+    },
+    {
       "halId_s": "hal-02517350",
       "uri_s": "https://hal.inrae.fr/hal-02517350v1",
       "title_s": "Composition nutritionnelle des plats complets végétariens et non-végétariens proposés en restauration scolaire : une étude du collectif EnScol",
@@ -487,43 +524,6 @@
           "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/KLHMJ4",
           "landing_host": "entrepot.recherche.data.gouv.fr",
           "dataset_title": "Dataset study Roche et al. Ontologie OOPS OD&gt;OQ CSGA",
-          "field": "relatedData_s",
-          "misfiled": false,
-          "also_in_relatedData_s": false
-        }
-      ]
-    },
-    {
-      "halId_s": "hal-04529211",
-      "uri_s": "https://hal.science/hal-04529211v1",
-      "title_s": "L’habitat groupé laténien de Verdun-sur-le-Doubs : rapport de fouille programmée 2023 dans le cadre du PCR «La confluence Saône/Doubs à l’âge du fer»",
-      "docType_s": "REPORT",
-      "doiId_s": null,
-      "laboratories": [
-        "LCE",
-        "CNRS",
-        "UMLP",
-        "UFC - UFR SLHS",
-        "Inrap",
-        "EVEHA",
-        "ArScAn",
-        "UP1",
-        "UP8",
-        "UPN"
-      ],
-      "modifiedDate_tdate": "2026-12-13T18:48:03Z",
-      "producedDateY_i": 2024,
-      "repositories": [
-        "NAKALA"
-      ],
-      "datasets": [
-        {
-          "doi": "10.34847/nkl.929ax2kn",
-          "repository": "NAKALA",
-          "publisher": null,
-          "landing_url": null,
-          "landing_host": null,
-          "dataset_title": null,
           "field": "relatedData_s",
           "misfiled": false,
           "also_in_relatedData_s": false
