@@ -1,6 +1,6 @@
 # Open science triptych — UNIV-BOURGOGNE
 
-**4** candidate(s) — 2026-12-19T14:10:21Z.
+**4** candidate(s) — 2026-12-20T10:12:29Z.
 
 ## Detection hubs
 

@@ -1,23 +1,35 @@
 university=ube collection=UNIV-BOURGOGNE site=docs/ube
-incremental census since=2026-12-17T14:10:15Z (existing pubs=285, doi cache=323)
-[2026-12-19T14:10:15Z] census start collection=UNIV-BOURGOGNE since=2026-12-17T14:10:15Z
-HAL publications with linked identifiers (merged): 285
+full census (no date filter; rebuild from HAL)
+[2026-12-20T10:11:27Z] census start collection=UNIV-BOURGOGNE since=*
+HAL publications with linked identifiers (merged): 306
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
-  fetched this run: 5 (updated=5, inserted=0)
-link tokens: 413
-unique DOI candidates: 323
-DataCite cache hits: 323; to resolve: 0
-[2026-12-19T14:10:16Z] census done
+  fetched this run: 306 (updated=0, inserted=306)
+link tokens: 436
+unique DOI candidates: 324
+DataCite cache hits: 0; to resolve: 324
+DataCite resolved 25/324
+DataCite resolved 50/324
+DataCite resolved 75/324
+DataCite resolved 100/324
+DataCite resolved 125/324
+DataCite resolved 150/324
+DataCite resolved 175/324
+DataCite resolved 200/324
+DataCite resolved 225/324
+DataCite resolved 250/324
+DataCite resolved 275/324
+DataCite resolved 300/324
+DataCite resolved 324/324
+[2026-12-20T10:12:22Z] census done
 harvesting SOFTWARE deposits (full)
 listing publications with dataset + software (open science triptych)
 open science triptych publications=4
 harvesting data papers (docSubType_s:DATAPAPER)
 updated dataset→publications index
-synced focus links → data/ube/links.jsonl (97 hits)
+synced focus links → data/ube/links.jsonl (95 hits)
 harvesting institutional DataCite datasets (affiliation / ROR)
-[2026-12-19T14:10:22Z] datacite census start university=ube
+[2026-12-20T10:12:29Z] datacite census start university=ube
   query: (creators.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR contributors.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR creators.affiliation.name:"Université Bourgogne Europe" OR contributors.affiliation.name:"Université Bourgogne Europe" OR creators.affiliation.name:"Universite Bourgogne Europe" OR contributors.affiliation.name:"Universite Bourgogne Europe" OR creators.affiliation.name:"Université de Bourgogne" OR contributors.affiliation.name:"Université de Bourgogne" OR creators.affiliation.name:"Universite de Bourgogne" OR contributors.affiliation.name:"Universite de Bourgogne" OR creators.affiliation.name:"University of Burgundy" OR contributors.affiliation.name:"University of Burgundy") AND types.resourceTypeGeneral:Dataset
-  DataCite numFound≈904
-  harvested unique DOIs=904
-DataCite datasets=904 also_on_hal=7 datacite_only=897
+WARNING: DataCite institutional census failed: Client error '429 Too Many Requests' for url 'https://api.datacite.org/dois?query=%28creators.affiliation.affiliationIdentifier%3A%22https%3A%2F%2Fror.org%2F00g700j37%22+OR+contributors.affiliation.affiliationIdentifier%3A%22https%3A%2F%2Fror.org%2F00g700j37%22+OR+creators.affiliation.name%3A%22Universit%C3%A9+Bourgogne+Europe%22+OR+contributors.affiliation.name%3A%22Universit%C3%A9+Bourgogne+Europe%22+OR+creators.affiliation.name%3A%22Universite+Bourgogne+Europe%22+OR+contributors.affiliation.name%3A%22Universite+Bourgogne+Europe%22+OR+creators.affiliation.name%3A%22Universit%C3%A9+de+Bourgogne%22+OR+contributors.affiliation.name%3A%22Universit%C3%A9+de+Bourgogne%22+OR+creators.affiliation.name%3A%22Universite+de+Bourgogne%22+OR+contributors.affiliation.name%3A%22Universite+de+Bourgogne%22+OR+creators.affiliation.name%3A%22University+of+Burgundy%22+OR+contributors.affiliation.name%3A%22University+of+Burgundy%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=1&page%5Bcursor%5D=1'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 wrote site → docs/ube/
