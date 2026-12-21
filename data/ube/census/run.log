@@ -1,10 +1,10 @@
 university=ube collection=UNIV-BOURGOGNE site=docs/ube
-incremental census since=2026-12-18T14:32:32Z (existing pubs=306, doi cache=324)
-[2026-12-20T14:32:32Z] census start collection=UNIV-BOURGOGNE since=2026-12-18T14:32:32Z
+incremental census since=2026-12-19T01:06:13Z (existing pubs=306, doi cache=324)
+[2026-12-21T11:57:04Z] census start collection=UNIV-BOURGOGNE since=2026-12-19T01:06:13Z
 HAL publications with linked identifiers (merged): 306
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
-  fetched this run: 2 (updated=2, inserted=0)
+  fetched this run: 1 (updated=1, inserted=0)
 link tokens: 436
 unique DOI candidates: 324
 DataCite cache hits: 324; to resolve: 0
-[2026-12-20T14:32:32Z] census done
+[2026-12-21T11:57:09Z] census done

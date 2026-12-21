@@ -1,12 +1,12 @@
 {
-  "watermark_modified": "2026-12-20T14:02:59Z",
-  "since": "2026-12-18T14:31:43Z",
-  "started_at": "2026-12-20T14:31:43Z",
-  "finished_at": "2026-12-20T14:31:44Z",
+  "watermark_modified": "2026-12-21T02:28:04Z",
+  "since": "2026-12-19T11:56:33Z",
+  "started_at": "2026-12-21T11:56:33Z",
+  "finished_at": "2026-12-21T11:56:34Z",
   "collection": "UNIV-COTEDAZUR",
   "num_hal_with_related": 332,
   "num_unique_dois": 402,
-  "pubs_fetched": 3,
+  "pubs_fetched": 2,
   "dois_resolved_live": 0,
   "dois_from_cache": 402
 }

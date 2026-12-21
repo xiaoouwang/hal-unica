@@ -1,12 +1,12 @@
 {
   "watermark_modified": "2026-12-19T02:06:13Z",
-  "since": "2026-12-18T14:32:32Z",
-  "started_at": "2026-12-20T14:32:32Z",
-  "finished_at": "2026-12-20T14:32:32Z",
+  "since": "2026-12-19T01:06:13Z",
+  "started_at": "2026-12-21T11:57:04Z",
+  "finished_at": "2026-12-21T11:57:09Z",
   "collection": "UNIV-BOURGOGNE",
   "num_hal_with_related": 306,
   "num_unique_dois": 324,
-  "pubs_fetched": 2,
+  "pubs_fetched": 1,
   "dois_resolved_live": 0,
   "dois_from_cache": 324
 }
