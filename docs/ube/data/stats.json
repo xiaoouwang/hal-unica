@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:55:55Z",
+  "generated_at": "2026-12-22T11:47:05Z",
   "collection": "UNIV-BOURGOGNE",
   "collection_url": "https://hal.science/UNIV-BOURGOGNE",
   "harvest": {
@@ -359,7 +359,7 @@
           "UP8",
           "UPN"
         ],
-        "modifiedDate_tdate": "2026-12-18T10:44:25Z",
+        "modifiedDate_tdate": "2026-12-21T16:08:06Z",
         "producedDateY_i": 2024,
         "repositories": [
           "NAKALA"
@@ -5577,7 +5577,7 @@
               "title_s": "Prendre la mesure de l’enseignement et de la pratique des méthodes quantitatives en archéologie française et belge francophone",
               "uri_s": "https://cnrs.hal.science/hal-05809597v1",
               "producedDateY_i": 2026,
-              "producedDateM_i": 10
+              "producedDateM_i": 12
             }
           ]
         }
@@ -8126,9 +8126,9 @@
         1,
         1,
         1,
-        7,
+        6,
         2,
-        1
+        2
       ],
       "series": [
         {
@@ -8162,9 +8162,9 @@
             0,
             0,
             0,
-            3,
+            2,
             0,
-            0
+            1
           ]
         },
         {
@@ -8371,43 +8371,7 @@
       "unknown_month": 0
     },
     "cell_details_months": {
-      "2026-10|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.20523512",
-          "dataset_title": "Inventaire des capteurs et protocoles pour le projet BIODICAPT",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.20523512",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05594176",
-              "title_s": "Inventaire des capteurs et protocoles pour le projet BIODICAPT",
-              "uri_s": "https://hal.science/hal-05594176v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 10
-            }
-          ],
-          "month": 10
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.4459259",
-          "dataset_title": "Kittel et al. (2021), The Cryosphere : MAR and ESMs data",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/record/4459259",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05624738",
-              "title_s": "Weather Regimes Preclude the Observation of a Southern Annular Mode Signal in Two Coastal East Antarctic Ice Cores",
-              "uri_s": "https://hal.science/hal-05624738v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 10
-            }
-          ],
-          "month": 10
-        },
+      "2026-12|Zenodo": [
         {
           "dataset_doi": "10.5281/zenodo.18325280",
           "dataset_title": "Materials of Prendre la mesure de l'enseignement et de la pratique des méthodes quantitatives en archéologie française et belge francophone paper",
@@ -8421,10 +8385,10 @@
               "title_s": "Prendre la mesure de l’enseignement et de la pratique des méthodes quantitatives en archéologie française et belge francophone",
               "uri_s": "https://cnrs.hal.science/hal-05809597v1",
               "producedDateY_i": 2026,
-              "producedDateM_i": 10
+              "producedDateM_i": 12
             }
           ],
-          "month": 10
+          "month": 12
         }
       ],
       "2026-12|Figshare": [
@@ -8525,6 +8489,44 @@
             }
           ],
           "month": 8
+        }
+      ],
+      "2026-10|Zenodo": [
+        {
+          "dataset_doi": "10.5281/zenodo.20523512",
+          "dataset_title": "Inventaire des capteurs et protocoles pour le projet BIODICAPT",
+          "repository": "Zenodo",
+          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.20523512",
+          "landing_host": "zenodo.org",
+          "year": 2026,
+          "publications": [
+            {
+              "halId_s": "hal-05594176",
+              "title_s": "Inventaire des capteurs et protocoles pour le projet BIODICAPT",
+              "uri_s": "https://hal.science/hal-05594176v1",
+              "producedDateY_i": 2026,
+              "producedDateM_i": 10
+            }
+          ],
+          "month": 10
+        },
+        {
+          "dataset_doi": "10.5281/zenodo.4459259",
+          "dataset_title": "Kittel et al. (2021), The Cryosphere : MAR and ESMs data",
+          "repository": "Zenodo",
+          "landing_url": "https://zenodo.org/record/4459259",
+          "landing_host": "zenodo.org",
+          "year": 2026,
+          "publications": [
+            {
+              "halId_s": "hal-05624738",
+              "title_s": "Weather Regimes Preclude the Observation of a Southern Annular Mode Signal in Two Coastal East Antarctic Ice Cores",
+              "uri_s": "https://hal.science/hal-05624738v1",
+              "producedDateY_i": 2026,
+              "producedDateM_i": 10
+            }
+          ],
+          "month": 10
         }
       ],
       "2026-11|Recherche Data Gouv": [

@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-21T17:54:56Z`  
+Generated: `2026-12-22T11:43:36Z`  
 Collection: `UNIV-COTEDAZUR`  
-Run window: `2026-12-21T17:54:51Z` → `2026-12-21T17:54:56Z`
+Run window: `2026-12-22T11:43:34Z` → `2026-12-22T11:43:36Z`
 
 ## Goal
 

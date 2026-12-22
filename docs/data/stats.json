@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:55:39Z",
+  "generated_at": "2026-12-22T11:45:53Z",
   "collection": "UNIV-COTEDAZUR",
   "collection_url": "https://hal.science/UNIV-COTEDAZUR",
   "harvest": {
@@ -364,7 +364,7 @@
           "UJM",
           "UJM EPE"
         ],
-        "modifiedDate_tdate": "2026-12-21T02:28:04Z",
+        "modifiedDate_tdate": "2026-12-22T02:34:44Z",
         "producedDateY_i": 2025,
         "repositories": [
           "NAKALA"
@@ -377,6 +377,165 @@
             "landing_url": "https://nakala.fr/10.34847/nkl.e63a22n9",
             "landing_host": "nakala.fr",
             "dataset_title": "Fichier de métadonnées enrichies d'une base de données photographiques obliques sur le fleuve Rhône et ses affluents (1919-1961)",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-05708417",
+        "uri_s": "https://hal.science/hal-05708417v1",
+        "title_s": "Le début du Néolithique moyen en Provence occidentale : vers un phasage chronologique des productions matérielles céramiques et lithiques du 5e millénaire avant notre ère",
+        "docType_s": "ART",
+        "doiId_s": "10.4000/16m8a",
+        "laboratories": [
+          "Inrap",
+          "LAMPEA",
+          "AMU",
+          "CNRS",
+          "MC",
+          "ASM",
+          "UMPV",
+          "Inrap, Nîmes",
+          "TRACES",
+          "EHESS"
+        ],
+        "modifiedDate_tdate": "2026-12-21T16:08:07Z",
+        "producedDateY_i": 2026,
+        "repositories": [
+          "NAKALA"
+        ],
+        "datasets": [
+          {
+            "doi": "10.34847/nkl.f3e98xlq",
+            "repository": "NAKALA",
+            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+            "landing_url": "https://nakala.fr/10.34847/nkl.f3e98xlq",
+            "landing_host": "nakala.fr",
+            "dataset_title": "La céramique du début du Néolithique moyen en Provence occidentale : matériaux exploités et dégraissants",
+            "field": "relatedPublication_s",
+            "misfiled": true,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-04948456",
+        "uri_s": "https://hal.science/hal-04948456v1",
+        "title_s": "Couches SIG des circonscriptions administratives d'Algérie (1942- 1949) : départements d’Alger, Constantine et Oran",
+        "docType_s": "OTHER",
+        "doiId_s": "10.34847/nkl.e462qm6n",
+        "laboratories": [
+          "LARHRA",
+          "ENS de Lyon",
+          "UL2",
+          "UJML",
+          "CNRS",
+          "UGA",
+          "CHS",
+          "UP1",
+          "ACP",
+          "AU"
+        ],
+        "modifiedDate_tdate": "2026-12-21T16:08:07Z",
+        "producedDateY_i": 2022,
+        "repositories": [
+          "NAKALA"
+        ],
+        "datasets": [
+          {
+            "doi": "10.34847/nkl.e462qm6n",
+            "repository": "NAKALA",
+            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+            "landing_url": "https://nakala.fr/10.34847/nkl.e462qm6n",
+            "landing_host": "nakala.fr",
+            "dataset_title": "Couches SIG des circonscriptions administratives d'Algérie (1942- 1949) : départements d’Alger, Constantine et Oran",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          },
+          {
+            "doi": "10.34847/nkl.e462qm6n",
+            "repository": "NAKALA",
+            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+            "landing_url": "https://nakala.fr/10.34847/nkl.e462qm6n",
+            "landing_host": "nakala.fr",
+            "dataset_title": "Couches SIG des circonscriptions administratives d'Algérie (1942- 1949) : départements d’Alger, Constantine et Oran",
+            "field": "seeAlso_s",
+            "misfiled": false,
+            "also_in_relatedData_s": true
+          }
+        ]
+      },
+      {
+        "halId_s": "halshs-03370962",
+        "uri_s": "https://shs.hal.science/halshs-03370962v1",
+        "title_s": "Unequal housing affordability across European cities. The ESPON Housing Database, Insights on Affordability in Selected Cities in Europe",
+        "docType_s": "ART",
+        "doiId_s": "10.4000/cybergeo.36478",
+        "laboratories": [
+          "UPCité",
+          "GC (UMR_8504)",
+          "UP1",
+          "EHESS",
+          "CNRS",
+          "RIATE",
+          "UFR GHES UPCité",
+          "AU",
+          "ESPACE",
+          "UNS"
+        ],
+        "modifiedDate_tdate": "2026-12-21T16:08:06Z",
+        "producedDateY_i": 2021,
+        "repositories": [
+          "NAKALA"
+        ],
+        "datasets": [
+          {
+            "doi": "10.34847/nkl.aaea911g",
+            "repository": "NAKALA",
+            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+            "landing_url": "https://nakala.fr/10.34847/nkl.aaea911g",
+            "landing_host": "nakala.fr",
+            "dataset_title": "Unequal housing affordability across European cities",
+            "field": "relatedData_s",
+            "misfiled": false,
+            "also_in_relatedData_s": false
+          }
+        ]
+      },
+      {
+        "halId_s": "hal-03589161",
+        "uri_s": "https://hal.science/hal-03589161v1",
+        "title_s": "ESPON Big Data for Territorial - Analysis and Housing Dynamics. Wellbeing of European citizens regarding the affordability of housing.",
+        "docType_s": "REPORT",
+        "doiId_s": null,
+        "laboratories": [
+          "RIATE",
+          "CNRS",
+          "UPCité",
+          "GC (UMR_8504)",
+          "UP1",
+          "EHESS",
+          "ESPACE",
+          "UNS",
+          "AU",
+          "AMU"
+        ],
+        "modifiedDate_tdate": "2026-12-21T16:08:06Z",
+        "producedDateY_i": 2019,
+        "repositories": [
+          "NAKALA"
+        ],
+        "datasets": [
+          {
+            "doi": "10.34847/nkl.aaea911g",
+            "repository": "NAKALA",
+            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
+            "landing_url": "https://nakala.fr/10.34847/nkl.aaea911g",
+            "landing_host": "nakala.fr",
+            "dataset_title": "Unequal housing affordability across European cities",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -525,43 +684,6 @@
             "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/LVRFWJ",
             "landing_host": "entrepot.recherche.data.gouv.fr",
             "dataset_title": "Alignment of French Crop Usage Thesaurus and French National Taxonomic Repository TAXREF-LD",
-            "field": "relatedPublication_s",
-            "misfiled": true,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-05708417",
-        "uri_s": "https://hal.science/hal-05708417v1",
-        "title_s": "Le début du Néolithique moyen en Provence occidentale : vers un phasage chronologique des productions matérielles céramiques et lithiques du 5e millénaire avant notre ère",
-        "docType_s": "ART",
-        "doiId_s": "10.4000/16m8a",
-        "laboratories": [
-          "Inrap",
-          "LAMPEA",
-          "AMU",
-          "CNRS",
-          "MC",
-          "ASM",
-          "UMPV",
-          "Inrap, Nîmes",
-          "TRACES",
-          "EHESS"
-        ],
-        "modifiedDate_tdate": "2026-12-13T18:48:03Z",
-        "producedDateY_i": 2026,
-        "repositories": [
-          "NAKALA"
-        ],
-        "datasets": [
-          {
-            "doi": "10.34847/nkl.f3e98xlq",
-            "repository": "NAKALA",
-            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-            "landing_url": "https://nakala.fr/10.34847/nkl.f3e98xlq",
-            "landing_host": "nakala.fr",
-            "dataset_title": "La céramique du début du Néolithique moyen en Provence occidentale : matériaux exploités et dégraissants",
             "field": "relatedPublication_s",
             "misfiled": true,
             "also_in_relatedData_s": false
@@ -1016,54 +1138,6 @@
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-04948456",
-        "uri_s": "https://hal.science/hal-04948456v1",
-        "title_s": "Couches SIG des circonscriptions administratives d'Algérie (1942- 1949) : départements d’Alger, Constantine et Oran",
-        "docType_s": "OTHER",
-        "doiId_s": "10.34847/nkl.e462qm6n",
-        "laboratories": [
-          "LARHRA",
-          "ENS de Lyon",
-          "UL2",
-          "UJML",
-          "CNRS",
-          "UGA",
-          "CHS",
-          "UP1",
-          "ACP",
-          "AU"
-        ],
-        "modifiedDate_tdate": "2026-10-23T14:38:03Z",
-        "producedDateY_i": 2022,
-        "repositories": [
-          "NAKALA"
-        ],
-        "datasets": [
-          {
-            "doi": "10.34847/nkl.e462qm6n",
-            "repository": "NAKALA",
-            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-            "landing_url": "https://nakala.fr/10.34847/nkl.e462qm6n",
-            "landing_host": "nakala.fr",
-            "dataset_title": "Couches SIG des circonscriptions administratives d'Algérie (1942- 1949) : départements d’Alger, Constantine et Oran",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          },
-          {
-            "doi": "10.34847/nkl.e462qm6n",
-            "repository": "NAKALA",
-            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-            "landing_url": "https://nakala.fr/10.34847/nkl.e462qm6n",
-            "landing_host": "nakala.fr",
-            "dataset_title": "Couches SIG des circonscriptions administratives d'Algérie (1942- 1949) : départements d’Alger, Constantine et Oran",
-            "field": "seeAlso_s",
-            "misfiled": false,
-            "also_in_relatedData_s": true
           }
         ]
       },
@@ -1906,80 +1980,6 @@
             "landing_url": "https://data.inrae.fr/citation?persistentId=doi:10.15454/0AFUU9",
             "landing_host": "data.inrae.fr",
             "dataset_title": "Data associated with \"Food and habitat supplementation promotes predatory mites and enhances pest control\" by Etienne L., Bresch C., van Oudenhove L. and Mailleret L. To appear in \"Biological Control\"",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "halshs-03370962",
-        "uri_s": "https://shs.hal.science/halshs-03370962v1",
-        "title_s": "Unequal housing affordability across European cities. The ESPON Housing Database, Insights on Affordability in Selected Cities in Europe",
-        "docType_s": "ART",
-        "doiId_s": "10.4000/cybergeo.36478",
-        "laboratories": [
-          "UPCité",
-          "GC (UMR_8504)",
-          "UP1",
-          "EHESS",
-          "CNRS",
-          "RIATE",
-          "UFR GHES UPCité",
-          "AU",
-          "ESPACE",
-          "UNS"
-        ],
-        "modifiedDate_tdate": "2026-07-24T12:18:42Z",
-        "producedDateY_i": 2021,
-        "repositories": [
-          "NAKALA"
-        ],
-        "datasets": [
-          {
-            "doi": "10.34847/nkl.aaea911g",
-            "repository": "NAKALA",
-            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-            "landing_url": "https://nakala.fr/10.34847/nkl.aaea911g",
-            "landing_host": "nakala.fr",
-            "dataset_title": "Unequal housing affordability across European cities",
-            "field": "relatedData_s",
-            "misfiled": false,
-            "also_in_relatedData_s": false
-          }
-        ]
-      },
-      {
-        "halId_s": "hal-03589161",
-        "uri_s": "https://hal.science/hal-03589161v1",
-        "title_s": "ESPON Big Data for Territorial - Analysis and Housing Dynamics. Wellbeing of European citizens regarding the affordability of housing.",
-        "docType_s": "REPORT",
-        "doiId_s": null,
-        "laboratories": [
-          "RIATE",
-          "CNRS",
-          "UPCité",
-          "GC (UMR_8504)",
-          "UP1",
-          "EHESS",
-          "ESPACE",
-          "UNS",
-          "AU",
-          "AMU"
-        ],
-        "modifiedDate_tdate": "2026-07-24T12:18:42Z",
-        "producedDateY_i": 2019,
-        "repositories": [
-          "NAKALA"
-        ],
-        "datasets": [
-          {
-            "doi": "10.34847/nkl.aaea911g",
-            "repository": "NAKALA",
-            "publisher": "NAKALA - https://nakala.fr (Huma-Num - CNRS)",
-            "landing_url": "https://nakala.fr/10.34847/nkl.aaea911g",
-            "landing_host": "nakala.fr",
-            "dataset_title": "Unequal housing affordability across European cities",
             "field": "relatedData_s",
             "misfiled": false,
             "also_in_relatedData_s": false
@@ -6240,7 +6240,7 @@
               "title_s": "ESPON Big Data for Territorial - Analysis and Housing Dynamics. Wellbeing of European citizens regarding the affordability of housing.",
               "uri_s": "https://hal.science/hal-03589161v1",
               "producedDateY_i": 2019,
-              "producedDateM_i": 7
+              "producedDateM_i": 12
             },
             {
               "halId_s": "halshs-03370962",
@@ -7156,14 +7156,14 @@
               "title_s": "Couches SIG des circonscriptions administratives d'Algérie (1942- 1949) : départements d’Alger, Constantine et Oran",
               "uri_s": "https://hal.science/hal-04948456v1",
               "producedDateY_i": 2022,
-              "producedDateM_i": 10
+              "producedDateM_i": 12
             },
             {
               "halId_s": "hal-04948456",
               "title_s": "Couches SIG des circonscriptions administratives d'Algérie (1942- 1949) : départements d’Alger, Constantine et Oran",
               "uri_s": "https://hal.science/hal-04948456v1",
               "producedDateY_i": 2022,
-              "producedDateM_i": 10
+              "producedDateM_i": 12
             }
           ]
         }
