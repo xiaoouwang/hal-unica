@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-22T11:43:36Z`  
+Generated: `2026-12-22T15:52:30Z`  
 Collection: `UNIV-COTEDAZUR`  
-Run window: `2026-12-22T11:43:34Z` → `2026-12-22T11:43:36Z`
+Run window: `2026-12-22T15:52:29Z` → `2026-12-22T15:52:30Z`
 
 ## Goal
 
@@ -53,9 +53,9 @@ repository root `README.md`.
 
 ## Counts (this run)
 
-- HAL notices with linked identifiers: **332**
-- Related tokens: **530**
-- Unique DOIs resolved: **402**
+- HAL notices with linked identifiers: **333**
+- Related tokens: **532**
+- Unique DOIs resolved: **404**
 - Publications with at least one dataset-repo landing: **167**
 - Misfiled dataset links (wrong HAL field): **73**
 - Publications with ≥1 misfiled dataset link: **54**
@@ -111,6 +111,7 @@ repository root `README.md`.
 - **OSF**: 2
 - **OSU Réunion**: 2
 - **RADAR KIT**: 2
+- **Unknown (DOI not in DataCite)**: 2
 - **data.InDoRES**: 2
 - **Canal-U**: 1
 - **DACE**: 1
