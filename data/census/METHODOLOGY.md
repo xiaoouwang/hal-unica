@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-22T15:52:30Z`  
+Generated: `2026-12-23T11:35:30Z`  
 Collection: `UNIV-COTEDAZUR`  
-Run window: `2026-12-22T15:52:29Z` → `2026-12-22T15:52:30Z`
+Run window: `2026-12-23T11:35:29Z` → `2026-12-23T11:35:30Z`
 
 ## Goal
 
@@ -100,6 +100,7 @@ repository root `README.md`.
 - **DOI prefix 10.32614**: 2
 - **DOI prefix 10.3390**: 2
 - **DOI prefix 10.5194**: 2
+- **DOI prefix 10.6019**: 2
 - **DataSuds**: 2
 - **ETH Zurich seismic networks**: 2
 - **Harvard Dataverse**: 2
@@ -111,7 +112,6 @@ repository root `README.md`.
 - **OSF**: 2
 - **OSU Réunion**: 2
 - **RADAR KIT**: 2
-- **Unknown (DOI not in DataCite)**: 2
 - **data.InDoRES**: 2
 - **Canal-U**: 1
 - **DACE**: 1
