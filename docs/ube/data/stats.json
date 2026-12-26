@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:49:12Z",
+  "generated_at": "2026-12-26T11:09:10Z",
   "collection": "UNIV-BOURGOGNE",
   "collection_url": "https://hal.science/UNIV-BOURGOGNE",
   "harvest": {
@@ -4176,8 +4176,8 @@
         0,
         0,
         3,
-        6,
-        4,
+        5,
+        5,
         12,
         15,
         18,
@@ -4234,8 +4234,8 @@
             0,
             0,
             3,
-            3,
-            0,
+            2,
+            1,
             3,
             2,
             0,
@@ -4676,54 +4676,20 @@
           ]
         }
       ],
-      "2016|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.23352763",
-          "dataset_title": "Analyse du forum de discussion du MOOC Culture & Writing",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23352763",
-          "landing_host": "zenodo.org",
-          "year": 2016,
-          "publications": [
-            {
-              "halId_s": "halshs-05798411",
-              "title_s": "Analyse du forum de discussion du MOOC Culture & Writing",
-              "uri_s": "https://shs.hal.science/halshs-05798411v1",
-              "producedDateY_i": 2016,
-              "producedDateM_i": 6
-            }
-          ]
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.23353763",
-          "dataset_title": "Le projet SemanSciences : une plateforme documentaire de formation en ligne pour l'enseignement des sciences",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353763",
-          "landing_host": "zenodo.org",
-          "year": 2016,
-          "publications": [
-            {
-              "halId_s": "halshs-01144750",
-              "title_s": "Vers une plateforme sémantique pour l'enseignement des sciences et de la culture numérique",
-              "uri_s": "https://shs.hal.science/halshs-01144750v1",
-              "producedDateY_i": 2016,
-              "producedDateM_i": 12
-            }
-          ]
-        },
+      "2017|Zenodo": [
         {
           "dataset_doi": "10.5281/zenodo.23354497",
           "dataset_title": "Les mots dans les réponses au questionnaire « Galerie numérique »",
           "repository": "Zenodo",
           "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23354497",
           "landing_host": "zenodo.org",
-          "year": 2016,
+          "year": 2017,
           "publications": [
             {
               "halId_s": "hal-05893819",
               "title_s": "Les mots dans les réponses au questionnaire « Galerie numérique »",
               "uri_s": "https://hal.science/hal-05893819v1",
-              "producedDateY_i": 2016,
+              "producedDateY_i": 2017,
               "producedDateM_i": 5
             }
           ]
@@ -4814,6 +4780,42 @@
               "uri_s": "https://hal.science/hal-05893821v1",
               "producedDateY_i": 2018,
               "producedDateM_i": 5
+            }
+          ]
+        }
+      ],
+      "2016|Zenodo": [
+        {
+          "dataset_doi": "10.5281/zenodo.23352763",
+          "dataset_title": "Analyse du forum de discussion du MOOC Culture & Writing",
+          "repository": "Zenodo",
+          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23352763",
+          "landing_host": "zenodo.org",
+          "year": 2016,
+          "publications": [
+            {
+              "halId_s": "halshs-05798411",
+              "title_s": "Analyse du forum de discussion du MOOC Culture & Writing",
+              "uri_s": "https://shs.hal.science/halshs-05798411v1",
+              "producedDateY_i": 2016,
+              "producedDateM_i": 6
+            }
+          ]
+        },
+        {
+          "dataset_doi": "10.5281/zenodo.23353763",
+          "dataset_title": "Le projet SemanSciences : une plateforme documentaire de formation en ligne pour l'enseignement des sciences",
+          "repository": "Zenodo",
+          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.23353763",
+          "landing_host": "zenodo.org",
+          "year": 2016,
+          "publications": [
+            {
+              "halId_s": "halshs-01144750",
+              "title_s": "Vers une plateforme sémantique pour l'enseignement des sciences et de la culture numérique",
+              "uri_s": "https://shs.hal.science/halshs-01144750v1",
+              "producedDateY_i": 2016,
+              "producedDateM_i": 12
             }
           ]
         }
