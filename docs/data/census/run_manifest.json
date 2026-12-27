@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:54:11Z",
+  "generated_at": "2026-12-27T11:12:12Z",
   "collection": "UNIV-COTEDAZUR",
   "hal_api": "https://api.archives-ouvertes.fr/search/UNIV-COTEDAZUR/",
   "hal_query": "(relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)",
@@ -9,11 +9,11 @@
     "seeAlso_s"
   ],
   "expected_dataset_field": "relatedData_s",
-  "since": "2026-12-24T14:54:10Z",
-  "watermark_modified": "2026-12-26T02:28:14Z",
+  "since": null,
+  "watermark_modified": "2026-12-27T02:27:47Z",
   "datacite_api": "https://api.datacite.org/dois/{doi}",
-  "started_at": "2026-12-26T14:54:10Z",
-  "finished_at": "2026-12-26T14:54:11Z",
+  "started_at": "2026-12-27T11:11:05Z",
+  "finished_at": "2026-12-27T11:12:12Z",
   "artifacts": {
     "publications_jsonl": "data/census/publications_related_data.jsonl",
     "doi_resolutions_jsonl": "data/census/doi_resolutions.jsonl",
@@ -24,16 +24,16 @@
   },
   "log_path": "logs/census.log",
   "counts": {
-    "hal_publications_with_relatedData": 333,
-    "related_tokens": 532,
-    "unique_dois": 404,
-    "pubs_fetched": 1,
-    "pubs_updated": 1,
-    "pubs_inserted": 0,
-    "dois_resolved_live": 0,
-    "dois_from_cache": 404,
-    "misfiled_dataset_links": 73,
-    "publications_with_misfiled_dataset_link": 54
+    "hal_publications_with_relatedData": 352,
+    "related_tokens": 554,
+    "unique_dois": 406,
+    "pubs_fetched": 352,
+    "pubs_updated": 0,
+    "pubs_inserted": 352,
+    "dois_resolved_live": 406,
+    "dois_from_cache": 0,
+    "misfiled_dataset_links": 71,
+    "publications_with_misfiled_dataset_link": 52
   },
   "method": [
     "List UniCA HAL notices with relatedData_s, relatedPublication_s DOIs, or seeAlso_s.",
