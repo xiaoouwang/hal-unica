@@ -1,8 +1,8 @@
 {
   "collection": "UNIV-COTEDAZUR",
-  "started_at": "2026-12-28T13:18:02Z",
-  "finished_at": "2026-12-28T13:18:07Z",
-  "since": "2026-12-26T13:18:02Z",
+  "started_at": "2026-12-29T12:43:05Z",
+  "finished_at": "2026-12-29T12:43:06Z",
+  "since": "2026-12-27T12:43:05Z",
   "hal_publications_with_relatedData": 353,
   "related_tokens": 555,
   "unique_dois_resolved": 406,
@@ -16,7 +16,7 @@
     "pubs_inserted": 0,
     "dois_resolved_live": 0,
     "dois_from_cache": 406,
-    "watermark_modified": "2026-12-28T02:26:20Z"
+    "watermark_modified": "2026-12-29T02:26:51Z"
   },
   "by_repository": {
     "Zenodo": 107,

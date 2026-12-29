@@ -1,8 +1,8 @@
 # Related-data repository census — methodology
 
-Generated: `2026-12-28T13:19:35Z`  
+Generated: `2026-12-29T12:44:49Z`  
 Collection: `UNIV-BOURGOGNE`  
-Run window: `2026-12-28T13:19:34Z` → `2026-12-28T13:19:35Z`
+Run window: `2026-12-29T12:44:48Z` → `2026-12-29T12:44:49Z`
 
 ## Goal
 
