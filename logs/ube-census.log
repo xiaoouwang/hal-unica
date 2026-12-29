@@ -1,13 +1,13 @@
 university=ube collection=UNIV-BOURGOGNE site=docs/ube
 incremental census since=2026-12-25T22:24:12Z (existing pubs=375, doi cache=330)
-[2026-12-29T12:44:48Z] census start collection=UNIV-BOURGOGNE since=2026-12-25T22:24:12Z
+[2026-12-29T16:35:44Z] census start collection=UNIV-BOURGOGNE since=2026-12-25T22:24:12Z
 HAL publications with linked identifiers (merged): 375
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
   fetched this run: 1 (updated=1, inserted=0)
 link tokens: 515
 unique DOI candidates: 330
 DataCite cache hits: 330; to resolve: 0
-[2026-12-29T12:44:49Z] census done
+[2026-12-29T16:35:45Z] census done
 harvesting SOFTWARE deposits (full)
 listing publications with dataset + software (open science triptych)
 open science triptych publications=4
@@ -15,9 +15,9 @@ harvesting data papers (docSubType_s:DATAPAPER)
 updated dataset→publications index
 synced focus links → data/ube/links.jsonl (97 hits)
 harvesting institutional DataCite datasets (affiliation / ROR)
-[2026-12-29T12:44:57Z] datacite census start university=ube
+[2026-12-29T16:35:51Z] datacite census start university=ube
   query: (creators.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR contributors.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR creators.affiliation.name:"Université Bourgogne Europe" OR contributors.affiliation.name:"Université Bourgogne Europe" OR creators.affiliation.name:"Universite Bourgogne Europe" OR contributors.affiliation.name:"Universite Bourgogne Europe" OR creators.affiliation.name:"Université de Bourgogne" OR contributors.affiliation.name:"Université de Bourgogne" OR creators.affiliation.name:"Universite de Bourgogne" OR contributors.affiliation.name:"Universite de Bourgogne" OR creators.affiliation.name:"University of Burgundy" OR contributors.affiliation.name:"University of Burgundy") AND types.resourceTypeGeneral:Dataset
   DataCite numFound≈910
-  harvested unique DOIs=910
-DataCite datasets=910 also_on_hal=7 datacite_only=903
+  harvested unique DOIs=896
+DataCite datasets=896 also_on_hal=7 datacite_only=889
 wrote site → docs/ube/
