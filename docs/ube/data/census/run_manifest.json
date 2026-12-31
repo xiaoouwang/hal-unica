@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:29:48Z",
+  "generated_at": "2026-12-31T16:26:18Z",
   "collection": "UNIV-BOURGOGNE",
   "hal_api": "https://api.archives-ouvertes.fr/search/UNIV-BOURGOGNE/",
   "hal_query": "(relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)",
@@ -12,8 +12,8 @@
   "since": "2026-12-25T22:24:12Z",
   "watermark_modified": "2026-12-25T23:24:12Z",
   "datacite_api": "https://api.datacite.org/dois/{doi}",
-  "started_at": "2026-12-31T12:29:46Z",
-  "finished_at": "2026-12-31T12:29:48Z",
+  "started_at": "2026-12-31T16:26:17Z",
+  "finished_at": "2026-12-31T16:26:18Z",
   "artifacts": {
     "publications_jsonl": "data/ube/census/publications_related_data.jsonl",
     "doi_resolutions_jsonl": "data/ube/census/doi_resolutions.jsonl",
