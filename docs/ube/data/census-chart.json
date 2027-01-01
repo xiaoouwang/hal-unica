@@ -4046,20 +4046,20 @@
   },
   "note": "Unique dataset DOIs linked from UniCA HAL notices, by year of the newest linking publication (producedDateY_i). All data repositories; chart shows top 12 plus Autre. Click a segment to list datasets.",
   "stacked_months": {
-    "year": 2026,
+    "year": 2027,
     "periods": [
-      "2026-01",
-      "2026-02",
-      "2026-03",
-      "2026-04",
-      "2026-05",
-      "2026-06",
-      "2026-07",
-      "2026-08",
-      "2026-09",
-      "2026-10",
-      "2026-11",
-      "2026-12"
+      "2027-01",
+      "2027-02",
+      "2027-03",
+      "2027-04",
+      "2027-05",
+      "2027-06",
+      "2027-07",
+      "2027-08",
+      "2027-09",
+      "2027-10",
+      "2027-11",
+      "2027-12"
     ],
     "labels": [
       "Jan",
@@ -4076,18 +4076,18 @@
       "Dec"
     ],
     "totals": [
-      2,
-      1,
-      2,
-      3,
-      2,
       0,
-      1,
-      1,
-      1,
-      6,
-      2,
-      2
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "series": [
       {
@@ -4095,16 +4095,16 @@
         "color": "#e85d75",
         "counts": [
           0,
-          1,
-          1,
-          2,
-          2,
-          0,
-          1,
-          1,
           0,
           0,
-          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0
         ]
       },
@@ -4112,18 +4112,18 @@
         "repository": "Zenodo",
         "color": "#f4a261",
         "counts": [
-          2,
-          0,
-          0,
-          1,
           0,
           0,
           0,
           0,
           0,
-          2,
           0,
-          1
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
         ]
       },
       {
@@ -4195,7 +4195,7 @@
           0,
           0,
           0,
-          1
+          0
         ]
       },
       {
@@ -4210,7 +4210,7 @@
           0,
           0,
           0,
-          1,
+          0,
           0,
           0,
           0
@@ -4247,7 +4247,7 @@
           0,
           0,
           0,
-          3,
+          0,
           0,
           0
         ]
@@ -4276,7 +4276,7 @@
         "counts": [
           0,
           0,
-          1,
+          0,
           0,
           0,
           0,
@@ -4301,7 +4301,7 @@
           0,
           0,
           0,
-          1,
+          0,
           0,
           0
         ]
@@ -4326,458 +4326,11 @@
       }
     ],
     "period_kind": "month",
-    "datasets_in_year": 23,
+    "datasets_in_year": 0,
     "unknown_month": 0
   },
-  "cell_details_months": {
-    "2026-12|Zenodo": [
-      {
-        "dataset_doi": "10.5281/zenodo.18325280",
-        "dataset_title": "Materials of Prendre la mesure de l'enseignement et de la pratique des méthodes quantitatives en archéologie française et belge francophone paper",
-        "repository": "Zenodo",
-        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.18325280",
-        "landing_host": "zenodo.org",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05809597",
-            "title_s": "Prendre la mesure de l’enseignement et de la pratique des méthodes quantitatives en archéologie française et belge francophone",
-            "uri_s": "https://cnrs.hal.science/hal-05809597v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 12
-          }
-        ],
-        "month": 12
-      }
-    ],
-    "2026-12|Figshare": [
-      {
-        "dataset_doi": "10.60893/figshare.jcp.32981894.v1",
-        "dataset_title": "Supplement Number 1",
-        "repository": "Figshare",
-        "landing_url": "https://aip.figshare.com/articles/dataset/Supplement_Number_1/32981894/1",
-        "landing_host": "aip.figshare.com",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05767239",
-            "title_s": "Analysis of a non-LTE hypersonic spectrum of ethylene between 5880 and 6200 cm-1",
-            "uri_s": "https://hal.science/hal-05767239v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 12
-          }
-        ],
-        "month": 12
-      }
-    ],
-    "2026-09|Mendeley Data": [
-      {
-        "dataset_doi": "10.17632/8jtpwp7ntf.1",
-        "dataset_title": "Data Set Article: \"Pollinators in blackcurrant orchards: Complementary roles of sown and spontaneous flower strips and limited spillover of small wild bees within fields\"",
-        "repository": "Mendeley Data",
-        "landing_url": "https://data.mendeley.com/datasets/8jtpwp7ntf/1",
-        "landing_host": "data.mendeley.com",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05756636",
-            "title_s": "Pollinators in blackcurrant orchards: complementary roles of sown and spontaneous flower strips and limited spillover of small wild bees within fields",
-            "uri_s": "https://ube.hal.science/hal-05756636v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 9
-          }
-        ],
-        "month": 9
-      }
-    ],
-    "2026-02|Recherche Data Gouv": [
-      {
-        "dataset_doi": "10.57745/DYIVVU",
-        "dataset_title": "PFSeq: Photorealistic Fisheye Sequence",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/DYIVVU",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05492047",
-            "title_s": "Feature points evaluation on omnidirectional vision with a photorealistic fisheye sequence -- A report on experiments done in 2014",
-            "uri_s": "https://hal.science/hal-05492047v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 2
-          }
-        ],
-        "month": 2
-      }
-    ],
-    "2026-03|Recherche Data Gouv": [
-      {
-        "dataset_doi": "10.57745/ESBF7R",
-        "dataset_title": "Gaussian Splatting Map Registration with Orthographic Bird’s-Eye-View Renderings",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/ESBF7R",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05444500",
-            "title_s": "Gaussian Splatting Map Registration with Orthographic Bird's-Eye-View Renderings",
-            "uri_s": "https://inria.hal.science/hal-05444500v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 3
-          }
-        ],
-        "month": 3
-      }
-    ],
-    "2026-08|Recherche Data Gouv": [
-      {
-        "dataset_doi": "10.57745/GVXDND",
-        "dataset_title": "Dataset of aroma release in vitro (Digimouth)",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/GVXDND",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05674166",
-            "title_s": "A dataset of in vitro aroma release kinetics performed with Proton Transfer Reaction-Time of Flight- Mass Spectrometry (PTR-ToF-MS)",
-            "uri_s": "https://institut-agro-dijon.hal.science/hal-05674166v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 8
-          }
-        ],
-        "month": 8
-      }
-    ],
-    "2026-10|Zenodo": [
-      {
-        "dataset_doi": "10.5281/zenodo.20523512",
-        "dataset_title": "Inventaire des capteurs et protocoles pour le projet BIODICAPT",
-        "repository": "Zenodo",
-        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.20523512",
-        "landing_host": "zenodo.org",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05594176",
-            "title_s": "Inventaire des capteurs et protocoles pour le projet BIODICAPT",
-            "uri_s": "https://hal.science/hal-05594176v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 10
-          }
-        ],
-        "month": 10
-      },
-      {
-        "dataset_doi": "10.5281/zenodo.4459259",
-        "dataset_title": "Kittel et al. (2021), The Cryosphere : MAR and ESMs data",
-        "repository": "Zenodo",
-        "landing_url": "https://zenodo.org/record/4459259",
-        "landing_host": "zenodo.org",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05624738",
-            "title_s": "Weather Regimes Preclude the Observation of a Southern Annular Mode Signal in Two Coastal East Antarctic Ice Cores",
-            "uri_s": "https://hal.science/hal-05624738v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 10
-          }
-        ],
-        "month": 10
-      }
-    ],
-    "2026-11|Recherche Data Gouv": [
-      {
-        "dataset_doi": "10.57745/T2RTDR",
-        "dataset_title": "Human emotional odours influence horses’ behaviour and physiology",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/T2RTDR",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05279443",
-            "title_s": "Human emotional odours influence horses’ behaviour and physiology",
-            "uri_s": "https://hal.science/hal-05279443v2",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 11
-          }
-        ],
-        "month": 11
-      },
-      {
-        "dataset_doi": "10.57745/HPEMYW",
-        "dataset_title": "Spatio-temporal field, landscape and meteorological datasets describing bruchid beetle populations, grain damage and parasitism in faba bean and lentil fields in France",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/HPEMYW",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05526495",
-            "title_s": "Colonization and spatiotemporal distribution of bruchid pests in lentil and faba bean fields",
-            "uri_s": "https://hal.inrae.fr/hal-05526495v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 11
-          }
-        ],
-        "month": 11
-      }
-    ],
-    "2026-03|data.InDoRES": [
-      {
-        "dataset_doi": "10.48579/PRO/TRX6VQ",
-        "dataset_title": "Herbicide-induced metabolic changes in a plant-aphid system: How soil bacteria drive the fate and impact of an environmental dose of Isoproturon",
-        "repository": "data.InDoRES",
-        "landing_url": "https://data.indores.fr:443/citation?persistentId=doi:10.48579/PRO/TRX6VQ",
-        "landing_host": "data.indores.fr:443",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05512215",
-            "title_s": "Herbicide-induced metabolic changes in a plant-aphid system: how soil bacteria drive the fate and impact of a residual dose of Isoproturon?",
-            "uri_s": "https://hal.science/hal-05512215v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 3
-          }
-        ],
-        "month": 3
-      }
-    ],
-    "2026-10|Australian Antarctic Data Centre": [
-      {
-        "dataset_doi": "10.4225/15/58eedf00d78fe",
-        "dataset_title": "Daily synoptic weather types of southern Indian Ocean: January 1979-October 2018",
-        "repository": "Australian Antarctic Data Centre",
-        "landing_url": "https://data.aad.gov.au/metadata/AAS_4537_z500_SynopticTyping_SouthernIndianOcean",
-        "landing_host": "data.aad.gov.au",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05624738",
-            "title_s": "Weather Regimes Preclude the Observation of a Southern Annular Mode Signal in Two Coastal East Antarctic Ice Cores",
-            "uri_s": "https://hal.science/hal-05624738v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 10
-          }
-        ],
-        "month": 10
-      },
-      {
-        "dataset_doi": "10.26179/5zm0-v192",
-        "dataset_title": "The Law Dome ice core 2000 year dataset collection.",
-        "repository": "Australian Antarctic Data Centre",
-        "landing_url": "https://data.aad.gov.au/metadata/DSS_2k_data_compilation",
-        "landing_host": "data.aad.gov.au",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05624738",
-            "title_s": "Weather Regimes Preclude the Observation of a Southern Annular Mode Signal in Two Coastal East Antarctic Ice Cores",
-            "uri_s": "https://hal.science/hal-05624738v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 10
-          }
-        ],
-        "month": 10
-      },
-      {
-        "dataset_doi": "10.26179/372t-4q89",
-        "dataset_title": "The Mount Brown South surface core (MBS1718 'Alpha', 'Bravo', and 'Charlie') chronologies and stable water isotope records",
-        "repository": "Australian Antarctic Data Centre",
-        "landing_url": "https://data.aad.gov.au/metadata/AAS_4414_MountBrownSouth_SurfaceCore_isotopes",
-        "landing_host": "data.aad.gov.au",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05624738",
-            "title_s": "Weather Regimes Preclude the Observation of a Southern Annular Mode Signal in Two Coastal East Antarctic Ice Cores",
-            "uri_s": "https://hal.science/hal-05624738v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 10
-          }
-        ],
-        "month": 10
-      }
-    ],
-    "2026-10|AU/AADC > Australian Antarctic Data Centre, Australia": [
-      {
-        "dataset_doi": "10.4225/15/58eedf6812621",
-        "dataset_title": "El Niño Southern Oscillation signal in a new East Antarctic ice core, Mount Brown South",
-        "repository": "AU/AADC > Australian Antarctic Data Centre, Australia",
-        "landing_url": "https://data.aad.gov.au/metadata/AAS_4414_MountBrownSouth_LawDome_icecores_seasalt_accumulation_2020",
-        "landing_host": "data.aad.gov.au",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05624738",
-            "title_s": "Weather Regimes Preclude the Observation of a Southern Annular Mode Signal in Two Coastal East Antarctic Ice Cores",
-            "uri_s": "https://hal.science/hal-05624738v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 10
-          }
-        ],
-        "month": 10
-      }
-    ],
-    "2026-04|Recherche Data Gouv": [
-      {
-        "dataset_doi": "10.57745/HORXAJ",
-        "dataset_title": "Assessing the non-target effects of herbicides on field margin plant communities after controlling for soil, climate, local context and landscape metrics",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/HORXAJ",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05446093",
-            "title_s": "Assessing the non-target effects of herbicides on field margin plant communities after controlling for soil, climate, local context and landscape metrics",
-            "uri_s": "https://hal.science/hal-05446093v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 4
-          }
-        ],
-        "month": 4
-      },
-      {
-        "dataset_doi": "10.57745/YGWKU2",
-        "dataset_title": "Field-scale and landscape-scale drivers of insecticide use in oilseed rape crops across France - dataset",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/YGWKU2",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05709987",
-            "title_s": "Field-scale and landscape-scale drivers of insecticide use in oilseed rape crops across France",
-            "uri_s": "https://hal.inrae.fr/hal-05709987v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 4
-          }
-        ],
-        "month": 4
-      }
-    ],
-    "2026-07|Recherche Data Gouv": [
-      {
-        "dataset_doi": "10.57745/VWYUEB",
-        "dataset_title": "Dataset from a long-term experiment on the effect of cropping systems and tillage on soil organic carbon, total nitrogen, microbial biomass carbon and nitrogen mineralization rate",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/VWYUEB",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05639869",
-            "title_s": "Plant carbon inputs drive the stratification of soil organic carbon, microbial biomass and mineralizable nitrogen after reducing soil tillage",
-            "uri_s": "https://institut-agro-dijon.hal.science/hal-05639869v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 7
-          }
-        ],
-        "month": 7
-      }
-    ],
-    "2026-05|Recherche Data Gouv": [
-      {
-        "dataset_doi": "10.57745/LCA116",
-        "dataset_title": "Référentiel de performances économiques, environnementales et sociales de pratiques culturales économes en intrants",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/LCA116",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05504216",
-            "title_s": "How does low-input crop management perform? Economic, environmental and social assessment data on different arable crop management strategies in France",
-            "uri_s": "https://hal.inrae.fr/hal-05504216v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 5
-          }
-        ],
-        "month": 5
-      },
-      {
-        "dataset_doi": "10.57745/MEV4FF",
-        "dataset_title": "Simulated exploration of unknown environment by OF-shape based regulation on fully actuated hexarotor",
-        "repository": "Recherche Data Gouv",
-        "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/MEV4FF",
-        "landing_host": "entrepot.recherche.data.gouv.fr",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05374840",
-            "title_s": "Heading Toward Apertures Using Panoramic Optic Flow for Aerial Exploration",
-            "uri_s": "https://hal.science/hal-05374840v2",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 5
-          }
-        ],
-        "month": 5
-      }
-    ],
-    "2026-01|Zenodo": [
-      {
-        "dataset_doi": "10.5281/zenodo.16994482",
-        "dataset_title": "Datasets and code of Evaluating and Understanding the Geocoding of City Directories of Paris (1787-1914)",
-        "repository": "Zenodo",
-        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.16994482",
-        "landing_host": "zenodo.org",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05498176",
-            "title_s": "Evaluating and Understanding the Geocoding of City Directories of Paris (1787-1914): Data-Driven Geography of Urban Sprawl and Densification",
-            "uri_s": "https://cnrs.hal.science/hal-05498176v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 1
-          }
-        ],
-        "month": 1
-      },
-      {
-        "dataset_doi": "10.5281/zenodo.13737015",
-        "dataset_title": "leagenty/dataset_Genty_et_al_2025_margin_services: final_version_first_submission_license_added",
-        "repository": "Zenodo",
-        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.13737015",
-        "landing_host": "zenodo.org",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05446068",
-            "title_s": "Intensive management negatively impacts field margin ecosystem service indicators at both field and landscape levels",
-            "uri_s": "https://hal.science/hal-05446068v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 1
-          }
-        ],
-        "month": 1
-      }
-    ],
-    "2026-04|Zenodo": [
-      {
-        "dataset_doi": "10.5281/zenodo.10809586",
-        "dataset_title": "Data and R scripts supporting the article: \"Wing shape evolution is not constrained by ancestral genetic covariances in the invasive Drosophila suzukii \"",
-        "repository": "Zenodo",
-        "landing_url": "https://zenodo.org/doi/10.5281/zenodo.10809586",
-        "landing_host": "zenodo.org",
-        "year": 2026,
-        "publications": [
-          {
-            "halId_s": "hal-05632707",
-            "title_s": "Wing shape evolution is not constrained by ancestral genetic covariances in the invasive Drosophila suzukii",
-            "uri_s": "https://ube.hal.science/hal-05632707v1",
-            "producedDateY_i": 2026,
-            "producedDateM_i": 4
-          }
-        ],
-        "month": 4
-      }
-    ]
-  },
-  "months_note": "Same dataset DOIs whose newest linking publication year is 2026, broken down by production month (producedDate_s / producedDateM_i; falls back to modifiedDate month when the notice only stores a year). 23 datasets in 2026. Click a segment to list datasets.",
+  "cell_details_months": {},
+  "months_note": "Same dataset DOIs whose newest linking publication year is 2027, broken down by production month (producedDate_s / producedDateM_i; falls back to modifiedDate month when the notice only stores a year). 0 datasets in 2027. Click a segment to list datasets.",
   "segment_hint": "newest linking publication year",
   "months_segment_hint": "newest linking publication month"
 }

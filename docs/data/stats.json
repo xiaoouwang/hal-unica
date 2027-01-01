@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:26:17Z",
+  "generated_at": "2027-01-01T12:56:21Z",
   "collection": "UNIV-COTEDAZUR",
   "collection_url": "https://hal.science/UNIV-COTEDAZUR",
   "harvest": {
@@ -364,7 +364,7 @@
           "UJM",
           "UJM EPE"
         ],
-        "modifiedDate_tdate": "2026-12-31T02:29:21Z",
+        "modifiedDate_tdate": "2027-01-01T02:28:53Z",
         "producedDateY_i": 2025,
         "repositories": [
           "NAKALA"
@@ -7245,20 +7245,20 @@
     },
     "note": "Unique dataset DOIs linked from UniCA HAL notices, by year of the newest linking publication (producedDateY_i). All data repositories; chart shows top 12 plus Autre. Click a segment to list datasets.",
     "stacked_months": {
-      "year": 2026,
+      "year": 2027,
       "periods": [
-        "2026-01",
-        "2026-02",
-        "2026-03",
-        "2026-04",
-        "2026-05",
-        "2026-06",
-        "2026-07",
-        "2026-08",
-        "2026-09",
-        "2026-10",
-        "2026-11",
-        "2026-12"
+        "2027-01",
+        "2027-02",
+        "2027-03",
+        "2027-04",
+        "2027-05",
+        "2027-06",
+        "2027-07",
+        "2027-08",
+        "2027-09",
+        "2027-10",
+        "2027-11",
+        "2027-12"
       ],
       "labels": [
         "Jan",
@@ -7275,36 +7275,36 @@
         "Dec"
       ],
       "totals": [
-        2,
-        1,
-        3,
-        1,
-        7,
-        2,
-        3,
-        3,
-        4,
-        3,
-        2,
-        7
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "series": [
         {
           "repository": "Zenodo",
           "color": "#e85d75",
           "counts": [
-            2,
-            1,
-            2,
-            1,
-            2,
-            1,
-            3,
-            2,
-            3,
-            2,
             0,
-            3
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
           ]
         },
         {
@@ -7313,14 +7313,14 @@
           "counts": [
             0,
             0,
-            1,
-            0,
-            1,
             0,
             0,
-            1,
             0,
-            1,
+            0,
+            0,
+            0,
+            0,
+            0,
             0,
             0
           ]
@@ -7340,7 +7340,7 @@
             0,
             0,
             0,
-            2
+            0
           ]
         },
         {
@@ -7388,13 +7388,13 @@
             0,
             0,
             0,
-            1,
             0,
             0,
-            1,
             0,
             0,
-            1
+            0,
+            0,
+            0
           ]
         },
         {
@@ -7405,7 +7405,7 @@
             0,
             0,
             0,
-            1,
+            0,
             0,
             0,
             0,
@@ -7423,7 +7423,7 @@
             0,
             0,
             0,
-            2,
+            0,
             0,
             0,
             0,
@@ -7448,7 +7448,7 @@
             0,
             0,
             0,
-            1
+            0
           ]
         },
         {
@@ -7459,7 +7459,7 @@
             0,
             0,
             0,
-            1,
+            0,
             0,
             0,
             0,
@@ -7483,7 +7483,7 @@
             0,
             0,
             0,
-            2,
+            0,
             0
           ]
         },
@@ -7525,765 +7525,11 @@
         }
       ],
       "period_kind": "month",
-      "datasets_in_year": 38,
+      "datasets_in_year": 0,
       "unknown_month": 0
     },
-    "cell_details_months": {
-      "2026-10|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.21806418",
-          "dataset_title": "Data and code for \"SPIRou near-infrared spectropolarimetry of the ultra-hot Jupiter KELT-9b: tentative detection of the planet magnetic field?\"",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.21806418",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05868179",
-              "title_s": "SPIRou near-infrared spectropolarimetry of the ultra-hot Jupiter KELT-9b: Tentative detection of the planet’s magnetic field",
-              "uri_s": "https://hal.science/hal-05868179v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 10
-            }
-          ],
-          "month": 10
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.17913085",
-          "dataset_title": "Data for Extreme statistics as a probe of the superfluid to Bose-glass Berezinskii-Kosterlitz-Thouless transition",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17913085",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05412001",
-              "title_s": "Extreme statistics as a probe of the superfluid to Bose-glass Berezinskii-Kosterlitz-Thouless transition",
-              "uri_s": "https://hal.science/hal-05412001v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 10
-            }
-          ],
-          "month": 10
-        }
-      ],
-      "2026-12|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.21997204",
-          "dataset_title": "Data release for paper \"Sub-Torque-Balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1\"",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.21997204",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05743968",
-              "title_s": "Sub-Torque-Balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1",
-              "uri_s": "https://hal.science/hal-05743968v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 12
-            }
-          ],
-          "month": 12
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.18163632",
-          "dataset_title": "GWTC-4.0: Searches for Gravitational-Wave Lensing Signatures",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.18163632",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05503589",
-              "title_s": "GWTC-4.0: Searches for Gravitational-Wave Lensing Signatures",
-              "uri_s": "https://hal.science/hal-05503589v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 12
-            }
-          ],
-          "month": 12
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.7682309",
-          "dataset_title": "Jupyter notebook of a biophysically plausible decision-making model based on interacting cortical columns",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/record/7682309",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-04012636",
-              "title_s": "A biologically plausible decision-making model based on interacting neural populations",
-              "uri_s": "https://hal.science/hal-04012636v4",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 12
-            },
-            {
-              "halId_s": "hal-04012636",
-              "title_s": "A biologically plausible decision-making model based on interacting neural populations",
-              "uri_s": "https://hal.science/hal-04012636v4",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 12
-            }
-          ],
-          "month": 12
-        }
-      ],
-      "2026-07|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.20312978",
-          "dataset_title": "Appendices to the A&A article The SPHERE infrared survey for exoplanets (SHINE) V. Full sample characterization",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.20312978",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05855266",
-              "title_s": "The SPHERE infrared survey for exoplanets (SHINE)",
-              "uri_s": "https://hal.science/hal-05855266v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 7
-            }
-          ],
-          "month": 7
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.19255031",
-          "dataset_title": "Dataset for: Propagation of fluid-driven aseismic slip fronts under upper crustal conditions",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.19255031",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05689658",
-              "title_s": "Propagation of fluid-driven aseismic slip fronts under upper crustal conditions",
-              "uri_s": "https://minesparis-psl.hal.science/hal-05689658v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 7
-            }
-          ],
-          "month": 7
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.18675577",
-          "dataset_title": "Gaia FPR binary asteroids search dataset",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.18675577",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05764001",
-              "title_s": "Follow the wobble: Statistical methods to detect astrometric binary asteroids in Gaia FPR",
-              "uri_s": "https://hal.science/hal-05764001v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 7
-            }
-          ],
-          "month": 7
-        }
-      ],
-      "2026-05|Epos-France Seismological Data Center": [
-        {
-          "dataset_doi": "10.15778/RESIF.XT2018",
-          "dataset_title": "Seismic network XT: CIFALPS-2 temporary experiment (China-Italy-France Alps seismic transect #2)",
-          "repository": "Epos-France Seismological Data Center",
-          "landing_url": "https://seismology.epos-france.fr/networks/#/XT__2018",
-          "landing_host": "seismology.epos-france.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05658814",
-              "title_s": "A new-generation multiparameter elastic model of the crust and upper mantle of the Greater Alpine area and the Apennines using teleseismic Full Waveform Inversion: data, method and models",
-              "uri_s": "https://hal.science/hal-05658814v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 5
-            }
-          ],
-          "month": 5
-        },
-        {
-          "dataset_doi": "10.15778/RESIF.YP2012",
-          "dataset_title": "Seismic network YP: CIFALPS temporary experiment (China-Italy-France Alps seismic transect)",
-          "repository": "Epos-France Seismological Data Center",
-          "landing_url": "https://seismology.epos-france.fr/networks/#/YP__2012",
-          "landing_host": "seismology.epos-france.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05658814",
-              "title_s": "A new-generation multiparameter elastic model of the crust and upper mantle of the Greater Alpine area and the Apennines using teleseismic Full Waveform Inversion: data, method and models",
-              "uri_s": "https://hal.science/hal-05658814v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 5
-            }
-          ],
-          "month": 5
-        }
-      ],
-      "2026-05|ETH Zurich seismic networks": [
-        {
-          "dataset_doi": "10.12686/alparray/z3_2015",
-          "dataset_title": "AlpArray Seismic Network (AASN) temporary component",
-          "repository": "ETH Zurich seismic networks",
-          "landing_url": "http://networks.seismo.ethz.ch/networks/z3/",
-          "landing_host": "networks.seismo.ethz.ch",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05658814",
-              "title_s": "A new-generation multiparameter elastic model of the crust and upper mantle of the Greater Alpine area and the Apennines using teleseismic Full Waveform Inversion: data, method and models",
-              "uri_s": "https://hal.science/hal-05658814v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 5
-            }
-          ],
-          "month": 5
-        }
-      ],
-      "2026-02|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.17613276",
-          "dataset_title": "Distance to the Globular Cluster M 3 from the Infrared Surface Brightness Technique applied to RR Lyrae stars",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17613276",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05791671",
-              "title_s": "Distance to the globular cluster M 3 from the infrared surface brightness technique applied to RR Lyrae stars",
-              "uri_s": "https://hal.science/hal-05791671v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 2
-            }
-          ],
-          "month": 2
-        }
-      ],
-      "2026-10|Recherche Data Gouv": [
-        {
-          "dataset_doi": "10.57745/OLJYUQ",
-          "dataset_title": "Contenu des alertes diffusées en France via le dispositif FR-Alert (2022-2025) et évaluation de leur complétude",
-          "repository": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/OLJYUQ",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05739203",
-              "title_s": "Automatiser l’évaluation de la complétude des notifications d’alerte à la population : enjeux et applications",
-              "uri_s": "https://hal.science/hal-05739203v3",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 10
-            }
-          ],
-          "month": 10
-        }
-      ],
-      "2026-09|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.21775722",
-          "dataset_title": "Data : Tracking Mantle Melting on Mars Using Phobos Tides",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.21775722",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05753637",
-              "title_s": "Tracking Deep Mantle Melting on Mars Using Phobos Tides",
-              "uri_s": "https://hal.science/hal-05753637v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 9
-            }
-          ],
-          "month": 9
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.19349504",
-          "dataset_title": "Supporting Material for the article: \"Detection and Characterization of Normal Modes via Submarine Distributed Acoustic Sensing (DAS)\"",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.19349504",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05772744",
-              "title_s": "Characterizing the Modes of Earth’s Free Oscillations via Submarine Distributed Acoustic Sensing (DAS)",
-              "uri_s": "https://hal.science/hal-05772744v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 9
-            }
-          ],
-          "month": 9
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.21106113",
-          "dataset_title": "Target list of the ISSP binary programme",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.21106113",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05791665",
-              "title_s": "Interferometric Survey of Stellar Parameters: Mass of the metallic A-type binary β Aur",
-              "uri_s": "https://hal.science/hal-05791665v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 9
-            }
-          ],
-          "month": 9
-        }
-      ],
-      "2026-01|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.17294469",
-          "dataset_title": "ExoGRAVITY Spectral Library",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17294469",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05795661",
-              "title_s": "The ExoGRAVITY survey: A K -band spectral library of giant exoplanet and brown dwarf companions",
-              "uri_s": "https://hal.science/hal-05795661v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 1
-            }
-          ],
-          "month": 1
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.17508479",
-          "dataset_title": "ExoGRAVITY Spectral Library Supplementary Material",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17508479",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05795661",
-              "title_s": "The ExoGRAVITY survey: A K -band spectral library of giant exoplanet and brown dwarf companions",
-              "uri_s": "https://hal.science/hal-05795661v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 1
-            }
-          ],
-          "month": 1
-        }
-      ],
-      "2026-03|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.17449096",
-          "dataset_title": "50-km fiber interferometer for testing gravitational signatures in quantum interference",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17449096",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05781759",
-              "title_s": "50-km Fiber Interferometer for Testing Gravitational Signatures in Quantum Interference",
-              "uri_s": "https://hal.science/hal-05781759v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 3
-            }
-          ],
-          "month": 3
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.18503858",
-          "dataset_title": "Seismic cycle simulations and results for manuscript:  A rate-and-state friction based criterion for the probability of earthquake fault jumps",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.18503858",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05593448",
-              "title_s": "A Rate‐and‐State Friction Based Criterion for the Probability of Earthquake Fault Jumps",
-              "uri_s": "https://hal.science/hal-05593448v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 3
-            }
-          ],
-          "month": 3
-        }
-      ],
-      "2026-11|Mercator Ocean / Copernicus Marine": [
-        {
-          "dataset_doi": "10.48670/moi-00242",
-          "dataset_title": "Global Ocean Sea Surface Temperature time series and trend from Observations Reprocessing",
-          "repository": "Mercator Ocean / Copernicus Marine",
-          "landing_url": "https://data.marine.copernicus.eu/product/OMI_CLIMATE_SST_GLOBAL_area_averaged_anomalies/description",
-          "landing_host": "data.marine.copernicus.eu",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "obspm-05218404",
-              "title_s": "Towards 0.1mm/yr stability over decades for measuring sea level using tide gauges together with GNSS-based instruments?",
-              "uri_s": "https://hal-obspm.ccsd.cnrs.fr/obspm-05218404v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 11
-            }
-          ],
-          "month": 11
-        },
-        {
-          "dataset_doi": "10.48670/moi-00268",
-          "dataset_title": "Mediterranean Sea Surface Temperature time series and trend from Observations Reprocessing",
-          "repository": "Mercator Ocean / Copernicus Marine",
-          "landing_url": "https://data.marine.copernicus.eu/product/OMI_CLIMATE_SST_MEDSEA_area_averaged_anomalies/description",
-          "landing_host": "data.marine.copernicus.eu",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "obspm-05218404",
-              "title_s": "Towards 0.1mm/yr stability over decades for measuring sea level using tide gauges together with GNSS-based instruments?",
-              "uri_s": "https://hal-obspm.ccsd.cnrs.fr/obspm-05218404v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 11
-            }
-          ],
-          "month": 11
-        }
-      ],
-      "2026-05|Recherche Data Gouv": [
-        {
-          "dataset_doi": "10.57745/QM0BOR",
-          "dataset_title": "Untargeted metabolomic dataset of leaves from twenty four accessions of wild and cultivated tomato plants",
-          "repository": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/QM0BOR",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05633888",
-              "title_s": "Untargeted metabolomic dataset of leaves from twenty-four accessions of wild and cultivated tomato plants",
-              "uri_s": "https://hal.science/hal-05633888v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 5
-            }
-          ],
-          "month": 5
-        }
-      ],
-      "2026-12|Figshare": [
-        {
-          "dataset_doi": "10.6084/m9.figshare.30665321",
-          "dataset_title": "An archaeo-metabolomics approach for identifying cedar tar in archaeological samples: differentiating plant products and production processes (data set)",
-          "repository": "Figshare",
-          "landing_url": "https://figshare.com/articles/dataset/An_archaeo-metabolomics_approach_for_identifying_cedar_tar_in_archaeological_samples_differentiating_plant_products_and_production_processes_data_set_/30665321",
-          "landing_host": "figshare.com",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05621424",
-              "title_s": "An archaeo-metabolomics approach for identifying cedar tar in archaeological samples: differentiating plant products and production processes",
-              "uri_s": "https://hal.science/hal-05621424v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 12
-            }
-          ],
-          "month": 12
-        }
-      ],
-      "2026-04|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.18599125",
-          "dataset_title": "Fault volume digital twin to reproduce the full slip spectrum, scaling and statistical laws",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.18599125",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "insu-05620657",
-              "title_s": "Fault Volume Digital Twin to Reproduce the Full Slip Spectrum, Scaling, and Statistical Laws",
-              "uri_s": "https://insu.hal.science/insu-05620657v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 4
-            }
-          ],
-          "month": 4
-        }
-      ],
-      "2026-08|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.17379612",
-          "dataset_title": "Data and Code from : Semi-natural habitats buffer the context-dependent effects of crop diversification on pest control services in agricultural landscapes",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17379612",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05721920",
-              "title_s": "Semi‐Natural Habitats Buffer the Effects of Crop Diversification on Arthropod Pest Control Services in Agricultural Landscapes",
-              "uri_s": "https://hal.science/hal-05721920v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 8
-            }
-          ],
-          "month": 8
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.20446669",
-          "dataset_title": "MoDRE26 - Safety First! Modelling Requirements from GPT-5 System Card using Lightweight Safety Models",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.20446669",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05681913",
-              "title_s": "Safety First! Modelling Requirements from GPT-5 System Card using Lightweight Safety Models",
-              "uri_s": "https://hal.science/hal-05681913v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 8
-            }
-          ],
-          "month": 8
-        }
-      ],
-      "2026-09|NAKALA": [
-        {
-          "dataset_doi": "10.34847/nkl.6cae1i7s",
-          "dataset_title": "Inventaire des doctorats honoris causa en France",
-          "repository": "NAKALA",
-          "landing_url": "https://nakala.fr/10.34847/nkl.6cae1i7s",
-          "landing_host": "nakala.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05251997",
-              "title_s": "Hommages dans les universités. Constitution d’une base de données sur les doctorats honoris causa en France",
-              "uri_s": "https://hal.science/hal-05251997v3",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 9
-            }
-          ],
-          "month": 9
-        }
-      ],
-      "2026-08|Recherche Data Gouv": [
-        {
-          "dataset_doi": "10.57745/QHUQOP",
-          "dataset_title": "Data package for the manuscript \"The Asian ladybird Harmonia axyridis at the interface between biological control and invasion: insights from population and quantitative genetics\"",
-          "repository": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/QHUQOP",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05721890",
-              "title_s": "The Asian ladybird Harmonia axyridis at the interface between biological control and invasion: insights from population and quantitative genetics",
-              "uri_s": "https://hal.science/hal-05721890v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 8
-            }
-          ],
-          "month": 8
-        }
-      ],
-      "2026-12|NAKALA": [
-        {
-          "dataset_doi": "10.34847/nkl.f3e98xlq",
-          "dataset_title": "La céramique du début du Néolithique moyen en Provence occidentale : matériaux exploités et dégraissants",
-          "repository": "NAKALA",
-          "landing_url": "https://nakala.fr/10.34847/nkl.f3e98xlq",
-          "landing_host": "nakala.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05708417",
-              "title_s": "Le début du Néolithique moyen en Provence occidentale : vers un phasage chronologique des productions matérielles céramiques et lithiques du 5e millénaire avant notre ère",
-              "uri_s": "https://hal.science/hal-05708417v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 12
-            }
-          ],
-          "month": 12
-        }
-      ],
-      "2026-05|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.17672514",
-          "dataset_title": "Mercury's magnetosphere with laminar solar wind conditions using the Menura solver",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17672514",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "insu-05687170",
-              "title_s": "Effect of Solar Wind Turbulence on Temperature-Anisotropy-Driven Modes in Mercury's Magnetosheath",
-              "uri_s": "https://insu.hal.science/insu-05687170v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 5
-            }
-          ],
-          "month": 5
-        },
-        {
-          "dataset_doi": "10.5281/zenodo.17672619",
-          "dataset_title": "Mercury's magnetosphere with turbulent solar wind conditions using the Menura solver",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17672619",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "insu-05687170",
-              "title_s": "Effect of Solar Wind Turbulence on Temperature-Anisotropy-Driven Modes in Mercury's Magnetosheath",
-              "uri_s": "https://insu.hal.science/insu-05687170v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 5
-            }
-          ],
-          "month": 5
-        }
-      ],
-      "2026-06|NAKALA": [
-        {
-          "dataset_doi": "10.34847/nkl.0dee15ow",
-          "dataset_title": "The ExEco Corpus: A Textual Dataset of French Economic and Social Thought (1918–1960)",
-          "repository": "NAKALA",
-          "landing_url": "https://nakala.fr/10.34847/nkl.0dee15ow",
-          "landing_host": "nakala.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05662277",
-              "title_s": "The ExEco Dataset: A Textual Dataset of French Economic and Social Thought (1918–1960)",
-              "uri_s": "https://hal.science/hal-05662277v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 6
-            }
-          ],
-          "month": 6
-        }
-      ],
-      "2026-06|Zenodo": [
-        {
-          "dataset_doi": "10.5281/zenodo.17915024",
-          "dataset_title": "Materials for \"Harnessing converted phases for rapid magnitude estimation and early warning with distributed acoustic sensing offshore Chile\"",
-          "repository": "Zenodo",
-          "landing_url": "https://zenodo.org/doi/10.5281/zenodo.17915024",
-          "landing_host": "zenodo.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05456289",
-              "title_s": "Harnessing converted phases for rapid magnitude estimation and early warning with distributed acoustic sensing offshore Chile",
-              "uri_s": "https://hal.science/hal-05456289v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 6
-            }
-          ],
-          "month": 6
-        }
-      ],
-      "2026-03|Recherche Data Gouv": [
-        {
-          "dataset_doi": "10.57745/ENBAIS",
-          "dataset_title": "Replication Data for: Towards tsunami early-warning with Distributed Acoustic Sensing: expected seafloor strains induced by tsunamis",
-          "repository": "Recherche Data Gouv",
-          "landing_url": "https://entrepot.recherche.data.gouv.fr/citation?persistentId=doi:10.57745/ENBAIS",
-          "landing_host": "entrepot.recherche.data.gouv.fr",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05630218",
-              "title_s": "Towards Tsunami Early-Warning with Distributed Acoustic Sensing: Expected Seafloor Strains Induced by Tsunamis",
-              "uri_s": "https://hal.science/hal-05630218v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 3
-            }
-          ],
-          "month": 3
-        }
-      ],
-      "2026-12|SEANOE": [
-        {
-          "dataset_doi": "10.17882/90284",
-          "dataset_title": "AMORGOS-23 ME70 bathymetry and back-scatter data",
-          "repository": "SEANOE",
-          "landing_url": "https://www.seanoe.org/data/00791/90284/",
-          "landing_host": "seanoe.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-04770544",
-              "title_s": "Large seafloor rupture caused by the 1956 Amorgos tsunamigenic earthquake, Greece",
-              "uri_s": "https://hal.science/hal-04770544v1",
-              "producedDateY_i": 2024,
-              "producedDateM_i": 11
-            },
-            {
-              "halId_s": "hal-05897303",
-              "title_s": "Geometry, Segmentation, and Kinematics of the Active Amorgos Fault From High Resolution Multibeam Bathymetry",
-              "uri_s": "https://hal.science/hal-05897303v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 12
-            }
-          ],
-          "month": 12
-        },
-        {
-          "dataset_doi": "10.17882/99212",
-          "dataset_title": "Near-bottom bathymetry and back-scatter data acquired with AUV IDEFX during the AMORGOS-22 cruise",
-          "repository": "SEANOE",
-          "landing_url": "https://www.seanoe.org/data/00880/99212/",
-          "landing_host": "seanoe.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-04770544",
-              "title_s": "Large seafloor rupture caused by the 1956 Amorgos tsunamigenic earthquake, Greece",
-              "uri_s": "https://hal.science/hal-04770544v1",
-              "producedDateY_i": 2024,
-              "producedDateM_i": 11
-            },
-            {
-              "halId_s": "hal-05897303",
-              "title_s": "Geometry, Segmentation, and Kinematics of the Active Amorgos Fault From High Resolution Multibeam Bathymetry",
-              "uri_s": "https://hal.science/hal-05897303v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 12
-            }
-          ],
-          "month": 12
-        }
-      ],
-      "2026-05|FDSN / seismic network": [
-        {
-          "dataset_doi": "10.7914/sn/hy",
-          "dataset_title": "UEH Seismic Network",
-          "repository": "FDSN / seismic network",
-          "landing_url": "https://www.fdsn.org/networks/detail/HY/",
-          "landing_host": "fdsn.org",
-          "year": 2026,
-          "publications": [
-            {
-              "halId_s": "hal-05438311",
-              "title_s": "Precise relocation of the 14 August 2021 M<sub>w</sub> 7.2 Nippes, Haiti, earthquake sequence using broadband and citizen-hosted short-period seismometers",
-              "uri_s": "https://hal.science/hal-05438311v1",
-              "producedDateY_i": 2026,
-              "producedDateM_i": 5
-            }
-          ],
-          "month": 5
-        }
-      ]
-    },
-    "months_note": "Same dataset DOIs whose newest linking publication year is 2026, broken down by production month (producedDate_s / producedDateM_i; falls back to modifiedDate month when the notice only stores a year). 38 datasets in 2026. Click a segment to list datasets.",
+    "cell_details_months": {},
+    "months_note": "Same dataset DOIs whose newest linking publication year is 2027, broken down by production month (producedDate_s / producedDateM_i; falls back to modifiedDate month when the notice only stores a year). 0 datasets in 2027. Click a segment to list datasets.",
     "segment_hint": "newest linking publication year",
     "months_segment_hint": "newest linking publication month"
   }
