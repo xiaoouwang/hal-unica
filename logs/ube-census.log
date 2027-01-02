@@ -1,13 +1,13 @@
 university=ube collection=UNIV-BOURGOGNE site=docs/ube
 incremental census since=2026-12-25T22:24:12Z (existing pubs=375, doi cache=330)
-[2027-01-01T16:42:59Z] census start collection=UNIV-BOURGOGNE since=2026-12-25T22:24:12Z
+[2027-01-02T11:37:16Z] census start collection=UNIV-BOURGOGNE since=2026-12-25T22:24:12Z
 HAL publications with linked identifiers (merged): 375
   query: (relatedData_s:*) OR (relatedSoftware_s:*) OR (relatedPublication_s:10.*) OR (seeAlso_s:*)
   fetched this run: 1 (updated=1, inserted=0)
 link tokens: 515
 unique DOI candidates: 330
 DataCite cache hits: 330; to resolve: 0
-[2027-01-01T16:43:00Z] census done
+[2027-01-02T11:37:23Z] census done
 harvesting SOFTWARE deposits (full)
 listing publications with dataset + software (open science triptych)
 open science triptych publications=4
@@ -15,9 +15,9 @@ harvesting data papers (docSubType_s:DATAPAPER)
 updated dataset→publications index
 synced focus links → data/ube/links.jsonl (97 hits)
 harvesting institutional DataCite datasets (affiliation / ROR)
-[2027-01-01T16:43:07Z] datacite census start university=ube
+[2027-01-02T11:37:29Z] datacite census start university=ube
   query: (creators.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR contributors.affiliation.affiliationIdentifier:"https://ror.org/00g700j37" OR creators.affiliation.name:"Université Bourgogne Europe" OR contributors.affiliation.name:"Université Bourgogne Europe" OR creators.affiliation.name:"Universite Bourgogne Europe" OR contributors.affiliation.name:"Universite Bourgogne Europe" OR creators.affiliation.name:"Université de Bourgogne" OR contributors.affiliation.name:"Université de Bourgogne" OR creators.affiliation.name:"Universite de Bourgogne" OR contributors.affiliation.name:"Universite de Bourgogne" OR creators.affiliation.name:"University of Burgundy" OR contributors.affiliation.name:"University of Burgundy") AND types.resourceTypeGeneral:Dataset
   DataCite numFound≈912
-WARNING: DataCite institutional census failed: Server error '500 Internal Server Error' for url 'https://api.datacite.org/dois?query=%28creators.affiliation.affiliationIdentifier%3A%22https%3A%2F%2Fror.org%2F00g700j37%22+OR+contributors.affiliation.affiliationIdentifier%3A%22https%3A%2F%2Fror.org%2F00g700j37%22+OR+creators.affiliation.name%3A%22Universit%C3%A9+Bourgogne+Europe%22+OR+contributors.affiliation.name%3A%22Universit%C3%A9+Bourgogne+Europe%22+OR+creators.affiliation.name%3A%22Universite+Bourgogne+Europe%22+OR+contributors.affiliation.name%3A%22Universite+Bourgogne+Europe%22+OR+creators.affiliation.name%3A%22Universit%C3%A9+de+Bourgogne%22+OR+contributors.affiliation.name%3A%22Universit%C3%A9+de+Bourgogne%22+OR+creators.affiliation.name%3A%22Universite+de+Bourgogne%22+OR+contributors.affiliation.name%3A%22Universite+de+Bourgogne%22+OR+creators.affiliation.name%3A%22University+of+Burgundy%22+OR+contributors.affiliation.name%3A%22University+of+Burgundy%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=100&page%5Bcursor%5D=1'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  harvested unique DOIs=912
+DataCite datasets=912 also_on_hal=7 datacite_only=905
 wrote site → docs/ube/
